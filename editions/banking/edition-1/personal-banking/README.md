@@ -1,15 +1,15 @@
-# AI Authority Index: Personal Banking, Edition 1 (results)
+# AI Authority Index: Consumer Banking, Edition 1 (results)
 
-The published results of Third Hemisphere's AI Authority Index™ for personal banking, Edition 1, published on 3 November 2026 and updated on 12 November 2026. Each row is a company the edition names: every company on its Leaderboard, with the Star Chart cell it sits in, its CRISP™ score, and the readings the edition page prints for it, and every company Under the Radar, with the answers that named it. All are read from 829 AI answers from ChatGPT, Claude, Copilot, Gemini, and Perplexity. The full edition, with what each cell means, is at https://thirdhemisphere.agency/ai-authority-index/banking.
+The published results of Third Hemisphere's AI Authority Index™ for consumer banking, Edition 1, published on 3 November 2026 and updated on 12 November 2026. Each row is a company the edition names: every company on its Leaderboard, with the Star Chart cell it sits in, its CRISP™ score, and the readings the edition page prints for it, and every company Under the Radar, with the answers that named it. All are read from 829 AI answers from ChatGPT, Claude, Copilot, Gemini, and Perplexity. The full edition, with what each cell means, is at https://thirdhemisphere.agency/ai-authority-index/consumer-banking.
 
 ## The edition
 
 - Edition: Edition 1
-- Market: Personal Banking
+- Market: Consumer Banking
 - Published: 3 November 2026
 - Updated: 12 November 2026
 - Publisher: Third Hemisphere
-- The edition page: https://thirdhemisphere.agency/ai-authority-index/banking
+- The edition page: https://thirdhemisphere.agency/ai-authority-index/consumer-banking
 
 ## The file
 
@@ -32,7 +32,7 @@ These are results only. The data describes what AI engines said in the edition's
 
 This file is a snapshot. The current results, every market's Standing Reports, and each company's CRISP™ score and history are live at https://thirdhemisphere.agency/ai-authority-index/data, updated as each edition publishes and each market is measured again:
 
-- JSON API: https://thirdhemisphere.agency/api/public/v1 (OpenAPI 3.1: https://thirdhemisphere.agency/api/public/v1/openapi.json). This edition's results: https://thirdhemisphere.agency/api/public/v1/editions/banking/results?section=personal-banking
+- JSON API: https://thirdhemisphere.agency/api/public/v1 (OpenAPI 3.1: https://thirdhemisphere.agency/api/public/v1/openapi.json). This edition's results: https://thirdhemisphere.agency/api/public/v1/editions/consumer-banking/results?section=consumer-banking
 - Feeds of new editions, new markets, and score changes: https://thirdhemisphere.agency/ai-authority-index/feed.xml (RSS), https://thirdhemisphere.agency/ai-authority-index/feed.atom (Atom), https://thirdhemisphere.agency/ai-authority-index/feed.json (JSON Feed)
 - MCP server for AI agents (Claude, ChatGPT, Cursor): https://thirdhemisphere.agency/mcp
 
@@ -64,13 +64,13 @@ Jeremy Liddle, author of the AI Authority Index™: https://thirdhemisphere.agen
 
 ## About Third Hemisphere
 
-Third Hemisphere is the integrated PR, marketing, AI Authority & Visibility, and investor relations agency helping ambitious companies grow, from Sydney, Melbourne, and Singapore. Founded in Sydney in 2014, it is a Certified B Corporation, publishes the AI Authority Index™, and won Boutique/Small PR Agency of the Year at the 2023 Mumbrella CommsCon Awards.
+Third Hemisphere is the integrated PR, marketing, AI Authority & Visibility, and investor relations agency helping ambitious companies grow, from Sydney, Melbourne, and Singapore. Founded in Sydney in 2014, it is a Certified B Corporation, publishes the AI Authority Index™, and won Boutique/Small PR Agency of the Year at the Mumbrella CommsCon Awards.
 
 Third Hemisphere: https://thirdhemisphere.agency/
 
 ## Keywords
 
-AI Authority Index, AI visibility, AI SEO, generative engine optimisation, AI search, CRISP, Personal Banking
+AI Authority Index, AI visibility, AI SEO, generative engine optimisation, AI search, CRISP, Consumer Banking
 
 ## Licence
 
@@ -78,9 +78,9 @@ Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecomm
 
 ## How to cite
 
-Third Hemisphere, AI Authority Index™, Personal Banking, Edition 1. https://doi.org/10.5281/zenodo.24146538
+Third Hemisphere, AI Authority Index™, Consumer Banking, Edition 1. https://doi.org/10.5281/zenodo.24146538
 
-For example: Third Hemisphere, AI Authority Index™, Personal Banking, Edition 1, published 3 November 2026, https://doi.org/10.5281/zenodo.24146538.
+For example: Third Hemisphere, AI Authority Index™, Consumer Banking, Edition 1, published 3 November 2026, https://doi.org/10.5281/zenodo.24146538.
 
 ## Trade marks
 

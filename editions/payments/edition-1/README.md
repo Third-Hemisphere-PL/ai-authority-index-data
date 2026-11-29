@@ -1,13 +1,13 @@
 # AI Authority Index: Payments, Edition 1 (results)
 
-The published results of Third Hemisphere's AI Authority Index™ for payments, Edition 1, published on 3 November 2026 and updated on 12 November 2026. Each row is a company the edition names: every company on its Leaderboard, with the Star Chart cell it sits in, its CRISP™ score, and the readings the edition page prints for it, and every company Under the Radar, with the answers that named it. All are read from 830 AI answers from ChatGPT, Claude, Copilot, Gemini, and Perplexity. The full edition, with what each cell means, is at https://thirdhemisphere.agency/ai-authority-index/payments.
+The published results of Third Hemisphere's AI Authority Index™ for payments, Edition 1, published on 3 November 2026 and updated on 28 November 2026. Each row is a company the edition names: every company on its Leaderboard, with the Star Chart cell it sits in, its CRISP™ score, and the readings the edition page prints for it, and every company Under the Radar, with the answers that named it. All are read from 830 AI answers from ChatGPT, Claude, Copilot, Gemini, and Perplexity. The full edition, with what each cell means, is at https://thirdhemisphere.agency/ai-authority-index/payments.
 
 ## The edition
 
 - Edition: Edition 1
 - Market: Payments
 - Published: 3 November 2026
-- Updated: 12 November 2026
+- Updated: 28 November 2026
 - Publisher: Third Hemisphere
 - The edition page: https://thirdhemisphere.agency/ai-authority-index/payments
 
@@ -64,7 +64,7 @@ Jeremy Liddle, author of the AI Authority Index™: https://thirdhemisphere.agen
 
 ## About Third Hemisphere
 
-Third Hemisphere is the integrated PR, marketing, AI Authority & Visibility, and investor relations agency helping ambitious companies grow, from Sydney, Melbourne, and Singapore. Founded in Sydney in 2014, it is a Certified B Corporation, publishes the AI Authority Index™, and won Boutique/Small PR Agency of the Year at the 2023 Mumbrella CommsCon Awards.
+Third Hemisphere is the integrated PR, marketing, AI Authority & Visibility, and investor relations agency helping ambitious companies grow, from Sydney, Melbourne, and Singapore. Founded in Sydney in 2014, it is a Certified B Corporation, publishes the AI Authority Index™, and won Boutique/Small PR Agency of the Year at the Mumbrella CommsCon Awards.
 
 Third Hemisphere: https://thirdhemisphere.agency/
 

@@ -64,7 +64,7 @@ Jeremy Liddle, author of the AI Authority Index™: https://thirdhemisphere.agen
 
 ## About Third Hemisphere
 
-Third Hemisphere is the integrated PR, marketing, AI Authority & Visibility, and investor relations agency helping ambitious companies grow, from Sydney, Melbourne, and Singapore. Founded in Sydney in 2014, it is a Certified B Corporation, publishes the AI Authority Index™, and won Boutique/Small PR Agency of the Year at the 2023 Mumbrella CommsCon Awards.
+Third Hemisphere is the integrated PR, marketing, AI Authority & Visibility, and investor relations agency helping ambitious companies grow, from Sydney, Melbourne, and Singapore. Founded in Sydney in 2014, it is a Certified B Corporation, publishes the AI Authority Index™, and won Boutique/Small PR Agency of the Year at the Mumbrella CommsCon Awards.
 
 Third Hemisphere: https://thirdhemisphere.agency/
 
