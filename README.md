@@ -24,6 +24,7 @@ Every edition is published under CC BY 4.0. You may share and adapt the data for
 | Hydrogen | Edition 1 | 10 November 2026 | [results.csv](editions/hydrogen/edition-1/results.csv) | [10.5281/zenodo.24146534](https://doi.org/10.5281/zenodo.24146534) | [thirdhemisphere.agency/ai-authority-index/hydrogen](https://thirdhemisphere.agency/ai-authority-index/hydrogen) |
 | Solar and Batteries | Edition 1 | 10 November 2026 | [results.csv](editions/solar-and-batteries/edition-1/results.csv) | [10.5281/zenodo.24146542](https://doi.org/10.5281/zenodo.24146542) | [thirdhemisphere.agency/ai-authority-index/solar-and-batteries](https://thirdhemisphere.agency/ai-authority-index/solar-and-batteries) |
 | Construction Software | Edition 1 | 10 November 2026 | [results.csv](editions/construction-software/edition-1/results.csv) | [10.5281/zenodo.24146524](https://doi.org/10.5281/zenodo.24146524) | [thirdhemisphere.agency/ai-authority-index/construction-software](https://thirdhemisphere.agency/ai-authority-index/construction-software) |
+| Superannuation | Edition 1 | 28 November 2026 | [results.csv](editions/superannuation/edition-1/results.csv) | To come | [thirdhemisphere.agency/ai-authority-index/superannuation](https://thirdhemisphere.agency/ai-authority-index/superannuation) |
 
 Each edition folder has its own README describing every column.
 
