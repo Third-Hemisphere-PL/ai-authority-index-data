@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       sections:
-        description: "Sections, separated by commas, or all"
+        description: "Sections, separated by commas, all-markets, or all"
         type: string
         required: true
 
@@ -28,7 +28,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "live-files-$GITHUB_RUN_ID"
-          git add editions
+          git add -A editions all-markets 2>/dev/null || git add editions
           git diff --cached --quiet && { echo "Nothing changed."; exit 0; }
           git commit -m "Copy the live files, $(TZ=Australia/Sydney date +%Y-%m-%d)"
           git push origin "live-files-$GITHUB_RUN_ID"

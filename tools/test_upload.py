@@ -43,6 +43,10 @@ class T(unittest.TestCase):
         self.assertEqual(set(files), set(u.DATA) | {"README.md"})
         self.assertIn("updated 2026-12-31", said)
 
+    def test_the_all_markets_files_are_copied_whole(self):
+        with mock.patch.object(f, "call", live("company,market,credit,source_url", "A,X,c,l")): files, said = f.fetch_all_markets()
+        self.assertEqual(len(files), 4); self.assertIn("1 companies in 1 markets", said)
+
     def test_a_fetch_stops_at_an_older_copy_or_a_row_with_no_credit(self):
         for old in (live("company,updated,credit,source_url,licence", "A,2026-12-31,c,l,CC"), live(row="A,p,2026-12-31,,l,CC")):
             with mock.patch.object(f, "call", old), self.assertRaises(u.Stop): f.fetch(S)
