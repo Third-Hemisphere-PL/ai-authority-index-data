@@ -106,7 +106,7 @@ def listing(key, name, want):
 def same_as_live(s, files):
     """Every data file is the one the live edition page serves, byte for byte."""
     for name in DATA:
-        live = call("GET", f"{LIVE}/{s['slug']}/data/{s['market']}/{name}")
+        live = call("GET", f"{LIVE}/{s['slug']}/data/{s['slug']}/{name}")
         if live != files[name]: raise Stop(f"{name} is not the file the live site serves")
 
 
