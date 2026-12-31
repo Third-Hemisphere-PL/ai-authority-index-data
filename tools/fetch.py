@@ -8,7 +8,7 @@ SHA256SUMS are written after, once the files have been checked.
 """
 import csv, io, json, sys
 
-from upload import DATA, LIVE, ROOT, Stop, call
+from upload import DATA, FRESH, LIVE, ROOT, Stop, call
 
 COLUMNS = {"company_page", "credit", "source_url", "licence"}
 
@@ -20,7 +20,7 @@ def rows(name, body):
 
 
 def fetch(s):
-    files = {n: call("GET", f"{LIVE}/{s['slug']}/data/{s['slug']}/{n}") for n in DATA + ["README.md"]}
+    files = {n: call("GET", f"{LIVE}/{s['slug']}/data/{s['slug']}/{n}{FRESH}") for n in DATA + ["README.md"]}
     got = {n: rows(n, files[n]) for n in DATA}
     missing = COLUMNS - set(got["results.csv"][0])
     if missing: raise Stop(f"results.csv is an older copy, without {', '.join(sorted(missing))}")

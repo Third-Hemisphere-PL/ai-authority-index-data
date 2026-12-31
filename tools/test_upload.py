@@ -33,7 +33,7 @@ def run(site, action, fake, s=S, words=META):
 
 
 def live(header="company,company_page,updated,credit,source_url,licence", row="A,p,2026-12-31,c,l,CC BY 4.0"):
-    return lambda method, url, **k: b"words" if url.endswith(".md") else f"{header}\r\n{row}\r\n".encode()
+    return lambda method, url, **k: b"words" if ".md" in url else f"{header}\r\n{row}\r\n".encode()
 
 
 class T(unittest.TestCase):

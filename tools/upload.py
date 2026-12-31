@@ -22,6 +22,8 @@ import urllib.error, urllib.parse, urllib.request, uuid
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LIVE = "https://thirdhemisphere.agency/ai-authority-index"
+# The edge keeps a CSV for an hour, so a file is asked for afresh: what is copied is what the site serves now.
+FRESH = f"?fresh={int(time.time())}"
 DATA = ["results.csv", "topics.csv", "topics-by-engine.csv", "topics-by-source.csv", "quotable-findings.csv"]
 SITES = ("kaggle", "huggingface", "dataverse", "zenodo")
 ACTIONS = ("key", "check", "upload", "publish-zenodo")
@@ -106,7 +108,7 @@ def listing(key, name, want):
 def same_as_live(s, files):
     """Every data file is the one the live edition page serves, byte for byte."""
     for name in DATA:
-        live = call("GET", f"{LIVE}/{s['slug']}/data/{s['slug']}/{name}")
+        live = call("GET", f"{LIVE}/{s['slug']}/data/{s['slug']}/{name}{FRESH}")
         if live != files[name]: raise Stop(f"{name} is not the file the live site serves")
 
 
