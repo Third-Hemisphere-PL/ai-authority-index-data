@@ -1,88 +1,88 @@
-company,star_chart_cell,group,crisp_score,consensus,reputation,influence,source,presence,named_in_answers
-Hyundai,AI Famous,leaderboard,47,50,60,27,82,30,250
-Toyota,AI Famous,leaderboard,47,57,72,25,44,43,356
-Kia,Rising Star,leaderboard,48,47,71,28,79,27,226
-Mazda,Rising Star,leaderboard,42,40,61,22,80,22,180
-BYD,Rising Star,leaderboard,41,45,56,34,64,18,151
-MG,Rising Star,leaderboard,40,39,52,37,67,17,137
-Von Bibra,Cult Favourite,leaderboard,43,26,67,42,84,4,37
-Tesla,Cult Favourite,leaderboard,42,39,58,35,80,10,87
-John Hughes,Cult Favourite,leaderboard,41,25,75,44,49,7,55
-Subaru,Cult Favourite,leaderboard,41,31,69,24,80,9,75
-Carma,Cult Favourite,leaderboard,40,38,76,24,53,11,89
-Cars24,Cult Favourite,leaderboard,40,39,62,30,77,7,58
-Chery,Cult Favourite,leaderboard,40,33,51,35,85,9,77
-Isuzu,Cult Favourite,leaderboard,39,32,64,22,81,8,69
-GWM,Cult Favourite,leaderboard,35,33,54,32,51,12,101
-Lexus,Cult Favourite,leaderboard,34,26,69,27,42,5,41
-Suzuki,Cult Favourite,leaderboard,34,28,55,30,58,5,39
-Geely,Cult Favourite,leaderboard,33,27,55,38,42,4,30
-Mitsubishi,Cult Favourite,leaderboard,32,30,56,19,49,11,90
-Westside Auto Wholesale,Cult Favourite,leaderboard,31,32,65,13,50,5,42
-Honda,Cult Favourite,leaderboard,30,29,51,19,51,6,52
-Peter Warren Automotive,Cult Favourite,leaderboard,28,24,53,19,43,4,31
-RACQ,Cult Favourite,leaderboard,28,22,59,13,41,5,40
-Eagers Automotive,Cult Favourite,leaderboard,27,25,54,13,39,8,66
-Inchcape,Cult Favourite,leaderboard,25,20,53,12,40,4,31
-Ford,Bad Press,leaderboard,33,40,43,30,37,20,162
-OzCar,Bad Press,leaderboard,33,34,17,54,54,16,131
-Volkswagen,Off the Guest List,leaderboard,34,29,42,22,83,10,82
-Suttons,Off the Guest List,leaderboard,32,27,44,44,36,6,50
-LDV,Off the Guest List,leaderboard,31,37,40,29,57,5,41
-BMW,Off the Guest List,leaderboard,30,29,33,25,71,8,70
-Jeep,Off the Guest List,leaderboard,30,40,32,24,69,7,58
-Nissan,Off the Guest List,leaderboard,30,29,43,22,49,12,99
-easyauto123,Off the Guest List,leaderboard,28,22,42,25,53,4,33
-Land Rover,Off the Guest List,leaderboard,28,32,34,26,61,4,37
-Mercedes-Benz,Off the Guest List,leaderboard,26,26,44,16,43,8,64
-Audi,Off the Guest List,leaderboard,25,29,37,22,38,6,53
-Peugeot,Off the Guest List,leaderboard,24,29,39,10,51,4,33
-Porsche,,under_the_radar,,,,,,,23
-Diamond Wheels,,under_the_radar,,,,,,,22
-Carbarn,,under_the_radar,,,,,,,21
-CARCO,,under_the_radar,,,,,,,21
-Polestar,,under_the_radar,,,,,,,21
-Volvo,,under_the_radar,,,,,,,21
-United Automotive,,under_the_radar,,,,,,,20
-Buy Carz Australia,,under_the_radar,,,,,,,19
-Australian Vehicle Locators,,under_the_radar,,,,,,,18
-Autosports Group,,under_the_radar,,,,,,,17
-Mahindra,,under_the_radar,,,,,,,17
-Zeekr,,under_the_radar,,,,,,,16
-Renault,,under_the_radar,,,,,,,15
-Big Box Cars,,under_the_radar,,,,,,,14
-Melbourne's Cheapest Cars,,under_the_radar,,,,,,,14
-Škoda,,under_the_radar,,,,,,,14
-Fiat,,under_the_radar,,,,,,,13
-Top Used Cars,,under_the_radar,,,,,,,12
-My Car Choice,,under_the_radar,,,,,,,11
-Cars4us,,under_the_radar,,,,,,,10
-Cheap Car Co.,,under_the_radar,,,,,,,10
-DEEPAL,,under_the_radar,,,,,,,10
-EVDealer Group,,under_the_radar,,,,,,,10
-GAC,,under_the_radar,,,,,,,10
-Leapmotor,,under_the_radar,,,,,,,10
-Stellantis,,under_the_radar,,,,,,,10
-Cars of Melbourne,,under_the_radar,,,,,,,9
-Cupra,,under_the_radar,,,,,,,9
-Foton,,under_the_radar,,,,,,,9
-Norris Motor Group,,under_the_radar,,,,,,,8
-Ventura Autos,,under_the_radar,,,,,,,8
-Maserati,,under_the_radar,,,,,,,7
-Motorama,,under_the_radar,,,,,,,7
-Mr Car Sydney,,under_the_radar,,,,,,,7
-RAM,,under_the_radar,,,,,,,7
-Sky Motors,,under_the_radar,,,,,,,7
-XPENG,,under_the_radar,,,,,,,7
-Evolve Motors,,under_the_radar,,,,,,,6
-Jarvis,,under_the_radar,,,,,,,6
-Prestige Auto Traders,,under_the_radar,,,,,,,6
-Tradies Heaven,,under_the_radar,,,,,,,6
-Alfa Romeo,,under_the_radar,,,,,,,5
-Carizma Motors,,under_the_radar,,,,,,,5
-Genesis,,under_the_radar,,,,,,,5
-Kilowatt Cars,,under_the_radar,,,,,,,5
-Purely Commercials,,under_the_radar,,,,,,,5
-Tony Lahood Motors,,under_the_radar,,,,,,,5
-Topcar Rez Autosales,,under_the_radar,,,,,,,5
-Vehicle Connect,,under_the_radar,,,,,,,5
+company,star_chart_cell,group,crisp_score,consensus,reputation,influence,source,presence,named_in_answers,named_percent,company_page,market,edition,published,updated,credit,source_url,doi,licence
+Hyundai,AI Famous,leaderboard,47,50,60,27,82,30,250,30.1,https://thirdhemisphere.agency/ai-authority-index/companies/hyundai-d00181fa,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Toyota,AI Famous,leaderboard,47,57,72,25,44,43,356,42.9,https://thirdhemisphere.agency/ai-authority-index/companies/toyota-4b036937,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Kia,Rising Star,leaderboard,48,47,71,28,79,27,226,27.2,https://thirdhemisphere.agency/ai-authority-index/companies/kia-ff08762e,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Mazda,Rising Star,leaderboard,42,40,61,22,80,22,180,21.7,https://thirdhemisphere.agency/ai-authority-index/companies/mazda-606b2ba9,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+BYD,Rising Star,leaderboard,41,45,56,34,64,18,146,17.6,https://thirdhemisphere.agency/ai-authority-index/companies/byd-8002549e,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+MG,Rising Star,leaderboard,40,39,52,37,67,17,137,16.5,https://thirdhemisphere.agency/ai-authority-index/companies/mg-93202e84,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Von Bibra,Cult Favourite,leaderboard,43,26,67,42,84,4,37,4.5,https://thirdhemisphere.agency/ai-authority-index/companies/von-bibra-9b8de4b0,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Tesla,Cult Favourite,leaderboard,42,39,58,35,80,10,87,10.5,,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+John Hughes,Cult Favourite,leaderboard,41,25,75,44,49,7,55,6.6,https://thirdhemisphere.agency/ai-authority-index/companies/john-hughes-c5a90f76,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Subaru,Cult Favourite,leaderboard,41,31,69,24,80,9,75,9.0,https://thirdhemisphere.agency/ai-authority-index/companies/subaru-b40cd0af,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Carma,Cult Favourite,leaderboard,40,38,76,24,53,11,89,10.7,https://thirdhemisphere.agency/ai-authority-index/companies/carma-e089c30e,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Cars24,Cult Favourite,leaderboard,40,39,62,30,77,7,58,7.0,https://thirdhemisphere.agency/ai-authority-index/companies/cars24-55584763,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Chery,Cult Favourite,leaderboard,40,33,51,35,85,9,77,9.3,https://thirdhemisphere.agency/ai-authority-index/companies/chery-78669eab,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Isuzu,Cult Favourite,leaderboard,39,32,64,22,81,8,69,8.3,https://thirdhemisphere.agency/ai-authority-index/companies/isuzu-3632dd0a,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+GWM,Cult Favourite,leaderboard,35,33,54,32,51,12,101,12.2,https://thirdhemisphere.agency/ai-authority-index/companies/gwm-71730663,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Lexus,Cult Favourite,leaderboard,34,26,69,27,42,5,41,4.9,https://thirdhemisphere.agency/ai-authority-index/companies/lexus-b3e94088,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Suzuki,Cult Favourite,leaderboard,34,28,55,30,58,5,39,4.7,https://thirdhemisphere.agency/ai-authority-index/companies/suzuki-70538c3d,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Geely,Cult Favourite,leaderboard,33,27,55,38,42,4,30,3.6,https://thirdhemisphere.agency/ai-authority-index/companies/geely-62699f6a,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Mitsubishi,Cult Favourite,leaderboard,32,30,56,19,49,11,90,10.8,https://thirdhemisphere.agency/ai-authority-index/companies/mitsubishi-1b0d21e7,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Westside Auto Wholesale,Cult Favourite,leaderboard,31,32,65,13,50,5,42,5.1,https://thirdhemisphere.agency/ai-authority-index/companies/westside-auto-wholesale-1ffc2eda,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Honda,Cult Favourite,leaderboard,30,29,51,19,51,6,52,6.3,https://thirdhemisphere.agency/ai-authority-index/companies/honda-d9a4eb75,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Peter Warren Automotive,Cult Favourite,leaderboard,28,24,53,19,43,4,31,3.7,https://thirdhemisphere.agency/ai-authority-index/companies/peter-warren-automotive-group-b51539a1,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+RACQ,Cult Favourite,leaderboard,28,22,59,13,41,5,40,4.8,,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Eagers Automotive,Cult Favourite,leaderboard,27,25,54,13,39,8,66,8.0,https://thirdhemisphere.agency/ai-authority-index/companies/eagers-automotive-6d782b1d,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Inchcape,Cult Favourite,leaderboard,25,20,53,12,40,4,31,3.7,https://thirdhemisphere.agency/ai-authority-index/companies/inchcape-7ffe57ec,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Ford,Bad Press,leaderboard,33,40,43,30,37,20,162,19.5,https://thirdhemisphere.agency/ai-authority-index/companies/ford-34aeb5ec,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+OzCar,Bad Press,leaderboard,33,34,17,54,54,16,131,15.8,https://thirdhemisphere.agency/ai-authority-index/companies/ozcar-693f92f3,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Volkswagen,Off the Guest List,leaderboard,34,29,42,22,83,10,82,9.9,https://thirdhemisphere.agency/ai-authority-index/companies/volkswagen-75f28e40,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Suttons,Off the Guest List,leaderboard,32,27,44,44,36,6,50,6.0,https://thirdhemisphere.agency/ai-authority-index/companies/suttons-60c2cd66,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+LDV,Off the Guest List,leaderboard,31,37,40,29,57,5,41,4.9,https://thirdhemisphere.agency/ai-authority-index/companies/ldv-d66a4dfe,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+BMW,Off the Guest List,leaderboard,30,29,33,25,71,8,70,8.4,https://thirdhemisphere.agency/ai-authority-index/companies/bmw-a5970e66,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Jeep,Off the Guest List,leaderboard,30,40,32,24,69,7,58,7.0,https://thirdhemisphere.agency/ai-authority-index/companies/jeep-7f4c0f0b,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Nissan,Off the Guest List,leaderboard,30,29,43,22,49,12,99,11.9,https://thirdhemisphere.agency/ai-authority-index/companies/nissan-f04f9258,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+easyauto123,Off the Guest List,leaderboard,28,22,42,25,53,4,33,4.0,https://thirdhemisphere.agency/ai-authority-index/companies/easyauto123-8d50bd78,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Land Rover,Off the Guest List,leaderboard,28,32,34,26,61,4,37,4.5,https://thirdhemisphere.agency/ai-authority-index/companies/land-rover-d0266ab0,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Mercedes-Benz,Off the Guest List,leaderboard,26,26,44,16,43,8,64,7.7,https://thirdhemisphere.agency/ai-authority-index/companies/mercedes-benz-99d029aa,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Audi,Off the Guest List,leaderboard,25,29,37,22,38,6,53,6.4,https://thirdhemisphere.agency/ai-authority-index/companies/audi-a2e61666,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Peugeot,Off the Guest List,leaderboard,24,29,39,10,51,4,33,4.0,https://thirdhemisphere.agency/ai-authority-index/companies/peugeot-c0272edc,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Porsche,,under_the_radar,,,,,,,23,2.8,https://thirdhemisphere.agency/ai-authority-index/companies/porsche-8aa2fd9f,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Diamond Wheels,,under_the_radar,,,,,,,22,2.7,https://thirdhemisphere.agency/ai-authority-index/companies/diamond-wheels-41d23349,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Carbarn,,under_the_radar,,,,,,,21,2.5,https://thirdhemisphere.agency/ai-authority-index/companies/carbarn-679cea7a,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+CARCO,,under_the_radar,,,,,,,21,2.5,https://thirdhemisphere.agency/ai-authority-index/companies/carco-a5dc832c,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Polestar,,under_the_radar,,,,,,,21,2.5,https://thirdhemisphere.agency/ai-authority-index/companies/polestar-7a955307,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Volvo,,under_the_radar,,,,,,,21,2.5,https://thirdhemisphere.agency/ai-authority-index/companies/volvo-54e892b4,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+United Automotive,,under_the_radar,,,,,,,20,2.4,https://thirdhemisphere.agency/ai-authority-index/companies/cmg-automotive-422d3c74,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Buy Carz Australia,,under_the_radar,,,,,,,19,2.3,https://thirdhemisphere.agency/ai-authority-index/companies/buy-carz-australia-27382f77,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Australian Vehicle Locators,,under_the_radar,,,,,,,18,2.2,https://thirdhemisphere.agency/ai-authority-index/companies/australian-vehicle-locators-b96255d7,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Autosports Group,,under_the_radar,,,,,,,17,2.0,https://thirdhemisphere.agency/ai-authority-index/companies/autosports-16b72cc8,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Mahindra,,under_the_radar,,,,,,,17,2.0,https://thirdhemisphere.agency/ai-authority-index/companies/mahindra-6898005f,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Zeekr,,under_the_radar,,,,,,,16,1.9,https://thirdhemisphere.agency/ai-authority-index/companies/zeekr-19120682,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Renault,,under_the_radar,,,,,,,15,1.8,https://thirdhemisphere.agency/ai-authority-index/companies/renault-5ce65057,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Big Box Cars,,under_the_radar,,,,,,,14,1.7,https://thirdhemisphere.agency/ai-authority-index/companies/big-box-cars-8456cab6,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Melbourne's Cheapest Cars,,under_the_radar,,,,,,,14,1.7,https://thirdhemisphere.agency/ai-authority-index/companies/melbourne-s-cheapest-cars-a287e553,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Škoda,,under_the_radar,,,,,,,14,1.7,https://thirdhemisphere.agency/ai-authority-index/companies/skoda-814fd4aa,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Fiat,,under_the_radar,,,,,,,13,1.6,https://thirdhemisphere.agency/ai-authority-index/companies/fiat-92bedfe3,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Top Used Cars,,under_the_radar,,,,,,,12,1.4,https://thirdhemisphere.agency/ai-authority-index/companies/top-used-cars-7756f760,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+My Car Choice,,under_the_radar,,,,,,,11,1.3,https://thirdhemisphere.agency/ai-authority-index/companies/my-car-choice-fbfac191,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Cars4us,,under_the_radar,,,,,,,10,1.2,https://thirdhemisphere.agency/ai-authority-index/companies/cars4us-a4ffd991,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Cheap Car Co.,,under_the_radar,,,,,,,10,1.2,https://thirdhemisphere.agency/ai-authority-index/companies/cheap-car-co-5d6d91f3,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+DEEPAL,,under_the_radar,,,,,,,10,1.2,https://thirdhemisphere.agency/ai-authority-index/companies/deepal-d92a3ec0,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+EVDealer Group,,under_the_radar,,,,,,,10,1.2,https://thirdhemisphere.agency/ai-authority-index/companies/evdealer-group-0ecb6c4a,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+GAC,,under_the_radar,,,,,,,10,1.2,https://thirdhemisphere.agency/ai-authority-index/companies/gac-ff58b158,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Leapmotor,,under_the_radar,,,,,,,10,1.2,https://thirdhemisphere.agency/ai-authority-index/companies/leapmotor-3f4975c6,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Stellantis,,under_the_radar,,,,,,,10,1.2,https://thirdhemisphere.agency/ai-authority-index/companies/stellantis-f7d65a6c,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Cars of Melbourne,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/cars-of-melbourne-51c6b67d,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Cupra,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/cupra-f91f618c,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Foton,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/foton-55b73754,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Norris Motor Group,,under_the_radar,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/norris-motor-group-186dbe53,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Ventura Autos,,under_the_radar,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/ventura-autos-4ddb222d,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Maserati,,under_the_radar,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/maserati-3bbae76c,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Motorama,,under_the_radar,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/motorama-48529e06,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Mr Car Sydney,,under_the_radar,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/mr-car-sydney-f4208f78,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+RAM,,under_the_radar,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/ram-354fd9bc,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Sky Motors,,under_the_radar,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/sky-motors-8f896ca3,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+XPENG,,under_the_radar,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/xpeng-8e6abe81,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Evolve Motors,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/evolve-763f8dbf,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Jarvis,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/jarvis-6410d40e,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Prestige Auto Traders,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/prestige-auto-traders-56d98298,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Tradies Heaven,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/tradies-heaven-d86bb9b5,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Alfa Romeo,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/alfa-romeo-88197bea,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Carizma Motors,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/carizma-motors-1d466c23,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Genesis,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/genesis-2fd0737b,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Kilowatt Cars,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/kilowatt-cars-d0de3fcb,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Purely Commercials,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/purely-commercials-a2073dcb,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Tony Lahood Motors,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/tony-lahood-motors-986e1dbf,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Topcar Rez Autosales,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/topcar-rez-autosales-3e49df72,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
+Vehicle Connect,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/vehicle-connect-4e50c5ae,Automotive,Edition 1,2026-11-10,2026-12-31,"Third Hemisphere, AI Authority Index™, Automotive, Edition 1",https://thirdhemisphere.agency/ai-authority-index/automotive,https://doi.org/10.5281/zenodo.24146520,CC BY 4.0
