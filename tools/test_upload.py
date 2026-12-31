@@ -2,6 +2,7 @@
 import base64, json, os, sys, unittest
 from unittest import mock
 sys.path.insert(0, os.path.dirname(__file__)); sys.dont_write_bytecode = True
+import fetch as f
 import upload as u
 
 FILES = {**{n: n.encode() for n in u.DATA}, "README.md": b"words"}
@@ -31,7 +32,21 @@ def run(site, action, fake, s=S, words=META):
         return list(getattr(u, site)("x", s, FILES, {}, action))
 
 
+def live(header="company,company_page,updated,credit,source_url,licence", row="A,p,2026-12-31,c,l,CC BY 4.0"):
+    return lambda method, url, **k: b"words" if url.endswith(".md") else f"{header}\r\n{row}\r\n".encode()
+
+
 class T(unittest.TestCase):
+    def test_a_fetch_keeps_the_live_bytes(self):
+        with mock.patch.object(f, "call", live()): files, said = f.fetch(S)
+        self.assertEqual(files["results.csv"], live()("GET", "results.csv"))
+        self.assertEqual(set(files), set(u.DATA) | {"README.md"})
+        self.assertIn("updated 2026-12-31", said)
+
+    def test_a_fetch_stops_at_an_older_copy_or_a_row_with_no_credit(self):
+        for old in (live("company,updated,credit,source_url,licence", "A,2026-12-31,c,l,CC"), live(row="A,p,2026-12-31,,l,CC")):
+            with mock.patch.object(f, "call", old), self.assertRaises(u.Stop): f.fetch(S)
+
     def test_check_only_reads(self):
         z = Zenodo(); run("zenodo", "check", z)
         self.assertEqual({m for m, _ in z.log}, {"GET"})
