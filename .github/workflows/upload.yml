@@ -13,11 +13,11 @@ on:
         required: true
         options: [kaggle, huggingface, dataverse, zenodo]
       action:
-        description: "check changes nothing. upload sends the files. publish-zenodo is permanent."
+        description: "key and check change nothing. upload sends the files. publish-zenodo is permanent."
         type: choice
         required: true
-        default: check
-        options: [check, upload, publish-zenodo]
+        default: key
+        options: [key, check, upload, publish-zenodo]
       sections:
         description: "Sections, separated by commas, or all"
         type: string

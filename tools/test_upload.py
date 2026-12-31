@@ -94,6 +94,29 @@ class T(unittest.TestCase):
                 self.assertFalse([x for x in log if ":publish" in x])
             else: self.assertIn("every checksum matches", run("dataverse", "upload", fake)[-1])
 
+    def test_a_key_is_proved_by_reading_alone(self):
+        for site, good, bad in (
+            ("huggingface", {"whoami": {"name": "me", "orgs": [], "auth": {"accessToken": {"role": "write"}}}, "api/datasets": [{"id": "me/x"}]}, {"whoami": {"name": "other", "orgs": []}, "api/datasets": []}),
+            ("dataverse", {":me": {"data": {"identifier": "@me", "email": "a@b.test"}}, "userPermissions": {"data": {"canEditDraft": True, "canPublishDataset": True}}}, {":me": {"data": {"identifier": "@me"}}, "userPermissions": {"data": {"canEditDraft": True, "canPublishDataset": False}}}),
+            ("zenodo", {"depositions": [{"conceptrecid": "1"}]}, {"depositions": []}),
+        ):
+            for answers, fine in ((good, True), (bad, False)):
+                seen = []
+                def fake(method, url, headers=None, body=None, ok=(), tries=3):
+                    seen.append(method); return json.dumps(next(v for k, v in answers.items() if k in url)).encode()
+                with mock.patch.object(u, "call", fake), mock.patch.object(u, "token", lambda n: "SECRET"):
+                    if fine:
+                        out = "\n".join(u.prove(site, {"x": S}))
+                        self.assertIn("1 of 1", out); self.assertNotIn("SECRET", out); self.assertNotIn("@b.test", out)
+                    else:
+                        with self.assertRaises(u.Stop): list(u.prove(site, {"x": S}))
+                self.assertEqual(set(seen), {"GET"})
+        for rows, fine in (("ref,title\nme/x,T\n", True), ("ref,title\nother/y,T\n", False)):
+            with mock.patch.object(u, "kaggle_run", lambda *a: rows), mock.patch.object(u, "token", lambda n: "SECRET"):
+                if fine: self.assertIn("1 of 1", list(u.prove("kaggle", {"x": {**S, "kaggle": "me/x"}}))[-1])
+                else:
+                    with self.assertRaises(u.Stop): list(u.prove("kaggle", {"x": {**S, "kaggle": "me/x"}}))
+
     def test_all_is_refused_for_the_permanent_step(self):
         with self.assertRaises(SystemExit): u.main(["zenodo", "publish-zenodo", "all"])
 

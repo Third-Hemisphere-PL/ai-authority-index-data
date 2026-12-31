@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Copy each section's files to one outside data site, and prove they arrived.
 
-    python3 tools/upload.py <site> <check|upload|publish-zenodo> <sections|all>
+    python3 tools/upload.py <site> <key|check|upload|publish-zenodo> <sections|all>
 
+key             reads only: the site accepts the key, and its account owns each record.
 check           reads only: the local files, the live site, and the outside copy.
 upload          sends what differs. On Zenodo it stops at a private draft.
 publish-zenodo  publishes the Zenodo drafts that already hold these exact files.
@@ -23,7 +24,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 LIVE = "https://thirdhemisphere.agency/ai-authority-index"
 DATA = ["results.csv", "topics.csv", "topics-by-engine.csv", "topics-by-source.csv", "quotable-findings.csv"]
 SITES = ("kaggle", "huggingface", "dataverse", "zenodo")
-ACTIONS = ("check", "upload", "publish-zenodo")
+ACTIONS = ("key", "check", "upload", "publish-zenodo")
 
 
 class Stop(Exception):
@@ -289,6 +290,41 @@ def zenodo(key, s, files, want, action):
     yield f"draft {d['id']} holds every file with a matching checksum. NOT published."
 
 
+# --- the key ---------------------------------------------------------------
+
+def prove(site, known):
+    """The site accepts the key, and its account may change every record the files belong to. Reads only, and prints no key and no address."""
+    held = {k: s for k, s in known.items() if s.get(site) and not s.get("new")}
+    if site == "huggingface":
+        h = {"Authorization": f"Bearer {token('HF_TOKEN')}"}
+        who = get_json(f"{HF}/api/whoami-v2", h); access = (who.get("auth") or {}).get("accessToken") or {}
+        yield f"accepted, for the account {who.get('name')}, with {access.get('role') or 'unknown'} access"
+        mine = {who.get("name"), *(o.get("name") for o in who.get("orgs", []))}
+        wrong = [k for k, s in known.items() if s.get(site) and s[site].split("/")[0] not in mine]
+        there = {d["id"] for d in get_json(f"{HF}/api/datasets?author={urllib.parse.quote(who.get('name') or '')}&limit=500", h)}
+        wrong += [k for k, s in held.items() if s[site] not in there and k not in wrong]
+    elif site == "kaggle":
+        token("KAGGLE_API_TOKEN"); there = set()
+        for page in range(1, 11):
+            rows = [r.split(",")[0] for r in kaggle_run("datasets", "list", "--mine", "--csv", "-p", str(page)).splitlines()[1:] if "/" in r.split(",")[0]]
+            if not set(rows) - there: break
+            there |= set(rows)
+        yield f"accepted, for the account {', '.join(sorted({r.split('/')[0] for r in there})) or 'unknown'}, which has {len(there)} datasets"
+        wrong = [k for k, s in held.items() if s[site] not in there]
+    elif site == "dataverse":
+        h = {"X-Dataverse-key": token("DATAVERSE_API_TOKEN")}
+        who = get_json(f"{DV}/users/:me", h)["data"]
+        yield f"accepted, for the account {who.get('identifier') or 'unknown'}"
+        may = lambda s: get_json(f"{DV}/datasets/:persistentId/userPermissions?persistentId={urllib.parse.quote(s['dataverse'], safe='')}", h)["data"]
+        wrong = [k for k, s in held.items() if not all(may(s).get(p) for p in ("canEditDraft", "canPublishDataset"))]
+    else:
+        ours = {str(d.get("conceptrecid")) for d in get_json(f"{ZN}/deposit/depositions?size=100&all_versions=false", {"Authorization": f"Bearer {token('ZENODO_TOKEN')}"})}
+        yield f"accepted, for an account with {len(ours)} records"
+        wrong = [k for k, s in held.items() if str(s[site]) not in ours]
+    yield f"{len(held) - len(set(held) & set(wrong))} of {len(held)} existing records are this account's to change"
+    if wrong: raise Stop(f"not this account's: {', '.join(wrong)}")
+
+
 # --- the run ---------------------------------------------------------------
 
 def main(argv):
@@ -301,6 +337,11 @@ def main(argv):
     if unknown or not keys: raise SystemExit(f"Not a section: {unknown or chosen}")
     # Nothing permanent happens to every section at once by leaving a box as it was.
     if action == "publish-zenodo" and chosen.strip() == "all": raise SystemExit("Name the sections to publish on Zenodo.")
+    if action == "key":
+        try:
+            for line in prove(site, {k: known[k] for k in keys}): print(line)
+        except Stop as e: print(f"STOPPED: {e}"); return 1
+        return 0
     want, failed = sums(), []
     for key in keys:
         s = known[key]
