@@ -1,0 +1,90 @@
+# Copies the files in this repository to one outside data site.
+#
+# Started by hand only, on main. Each job is given one site's token and no
+# other. Nothing here runs for a pull request or a fork.
+name: Upload the data
+
+on:
+  workflow_dispatch:
+    inputs:
+      site:
+        description: "Which site"
+        type: choice
+        required: true
+        options: [kaggle, huggingface, dataverse, zenodo]
+      action:
+        description: "key and check change nothing. upload sends the files. publish-zenodo is permanent."
+        type: choice
+        required: true
+        default: key
+        options: [key, check, upload, publish-zenodo]
+      sections:
+        description: "Sections, separated by commas, or all"
+        type: string
+        required: true
+        default: all
+
+permissions:
+  contents: read
+
+concurrency:
+  group: upload-${{ inputs.site }}
+  cancel-in-progress: false
+
+env:
+  ACTION: ${{ inputs.action }}
+  SECTIONS: ${{ inputs.sections }}
+
+jobs:
+  kaggle:
+    if: inputs.site == 'kaggle' && inputs.action != 'publish-zenodo' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - name: Install Kaggle's own client
+        run: |
+          python3 -m venv "$RUNNER_TEMP/kaggle"
+          "$RUNNER_TEMP/kaggle/bin/pip" install --quiet --disable-pip-version-check --require-hashes --only-binary=:all: -r tools/kaggle-requirements.txt
+      - env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: PATH="$RUNNER_TEMP/kaggle/bin:$PATH" python3 tools/upload.py kaggle "$ACTION" "$SECTIONS"
+
+  huggingface:
+    if: inputs.site == 'huggingface' && inputs.action != 'publish-zenodo' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python3 tools/upload.py huggingface "$ACTION" "$SECTIONS"
+
+  dataverse:
+    if: inputs.site == 'dataverse' && inputs.action != 'publish-zenodo' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - env:
+          DATAVERSE_API_TOKEN: ${{ secrets.DATAVERSE_API_TOKEN }}
+        run: python3 tools/upload.py dataverse "$ACTION" "$SECTIONS"
+
+  zenodo:
+    # upload stops at a private draft. Only publish-zenodo makes a record public.
+    if: inputs.site == 'zenodo' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 tools/upload.py zenodo "$ACTION" "$SECTIONS"

@@ -1,0 +1,124 @@
+"""The upload job, against a pretend Zenodo, Dataverse, and Hugging Face. python3 tools/test_upload.py"""
+import base64, json, os, sys, unittest
+from unittest import mock
+sys.path.insert(0, os.path.dirname(__file__)); sys.dont_write_bytecode = True
+import upload as u
+
+FILES = {**{n: n.encode() for n in u.DATA}, "README.md": b"words"}
+META = {"metadata": {"title": "T", "creators": [{"name": "Liddle, Jeremy"}], "description": "new"}}
+S = {"slug": "x", "market": "x", "zenodo": "1", "dataverse": "doi:1/A", "huggingface": "me/x", "note": "n"}
+
+
+class Zenodo:
+    """One public record (2), and a draft (3) once a new version is asked for."""
+    def __init__(self): self.files, self.draft, self.meta, self.log = {}, False, {"creators": [{"name": "Liddle, Jeremy", "orcid": "0"}], "communities": [{"identifier": "c"}], "doi": "old"}, []
+    def dep(self): return {"id": 3, "title": "T", "conceptrecid": "1", "submitted": False, "metadata": self.meta, "links": {"bucket": "B"}, "files": [{"id": n, "filename": n, "checksum": u.md5(b)} for n, b in self.files.items()]}
+    def __call__(self, method, url, headers=None, body=None, ok=(), tries=3):
+        self.log.append((method, url))
+        if "?size=100" in url: return json.dumps([self.dep()] if self.draft else []).encode()
+        if url.endswith("versions/latest"): return json.dumps({"id": 2, "files": [{"key": "results.csv", "checksum": "md5:old"}]}).encode()
+        if url.endswith("newversion"): self.draft = True; self.files = {"results.csv": b"old"}; return json.dumps({"links": {"latest_draft": "D/3"}}).encode()
+        if method == "DELETE": self.files.pop(url.rsplit("/", 1)[1]); return b""
+        if url.startswith("B/"): self.files[url[2:]] = body; return b""
+        if method == "PUT": self.meta = json.loads(body)["metadata"]; return b""
+        if url.endswith("publish"): return json.dumps({"id": 3, "doi": "d"}).encode()
+        return json.dumps(self.dep()).encode()
+
+
+def run(site, action, fake, s=S, words=META):
+    with mock.patch.object(u, "call", fake), mock.patch.object(u, "token", lambda n: "SECRET"), mock.patch.object(u.time, "sleep", lambda n: None), \
+         mock.patch.object(u, "listing", lambda k, n, w: b"card" if n.endswith(".md") else json.dumps(words).encode()):
+        return list(getattr(u, site)("x", s, FILES, {}, action))
+
+
+class T(unittest.TestCase):
+    def test_check_only_reads(self):
+        z = Zenodo(); run("zenodo", "check", z)
+        self.assertEqual({m for m, _ in z.log}, {"GET"})
+
+    def test_upload_stops_at_a_draft_and_keeps_what_the_record_says(self):
+        z = Zenodo(); out = run("zenodo", "upload", z)
+        self.assertIn("NOT published", out[-1])
+        self.assertFalse([x for x in z.log if x[1].endswith("publish")])
+        self.assertEqual(z.files, FILES)
+        self.assertEqual(z.meta["creators"], [{"name": "Liddle, Jeremy", "orcid": "0"}])
+        self.assertEqual(z.meta["communities"], [{"identifier": "c"}])
+        self.assertNotIn("doi", z.meta)
+
+    def test_publish_needs_a_draft_with_exactly_these_files(self):
+        z = Zenodo()
+        with self.assertRaises(u.Stop): run("zenodo", "publish-zenodo", z)
+        run("zenodo", "upload", z); z.files["results.csv"] = b"changed"
+        with self.assertRaises(u.Stop): run("zenodo", "publish-zenodo", z)
+        self.assertFalse([x for x in z.log if x[1].endswith("publish")])
+        z.files["results.csv"] = FILES["results.csv"]
+        self.assertIn("PUBLISHED", run("zenodo", "publish-zenodo", z)[-1])
+
+    def test_a_write_is_never_sent_twice(self):
+        n = []
+        with mock.patch.object(u.OPENER, "open", side_effect=lambda *a, **k: n.append(1) or (_ for _ in ()).throw(u.urllib.error.URLError("down"))):
+            with self.assertRaises(u.Stop): u.call("POST", "https://a.test/x")
+        self.assertEqual(len(n), 1)
+
+    def test_a_token_does_not_follow_a_redirect_to_another_host(self):
+        req = u.urllib.request.Request("https://a.test/x", headers={"Authorization": "Bearer SECRET"})
+        self.assertNotIn("Authorization", u.KeepOnHost().redirect_request(req, None, 302, "", {}, "https://b.test/y").headers)
+        self.assertIn("Authorization", u.KeepOnHost().redirect_request(req, None, 302, "", {}, "https://a.test/y").headers)
+
+    def test_hugging_face_sends_only_what_differs_and_reads_it_back(self):
+        repo, sent = {"results.csv": FILES["results.csv"]}, []
+        def fake(method, url, headers=None, body=None, ok=(), tries=3):
+            if url.endswith("whoami-v2"): return b'{"name": "me"}'
+            if "/resolve/" in url:
+                n = url.rsplit("/", 1)[1]
+                if n not in repo: raise u.Stop("GET x answered 404: no")
+                return repo[n]
+            for line in body.decode().split("\n")[1:]:
+                f = json.loads(line)["value"]; sent.append(f["path"]); repo[f["path"]] = base64.b64decode(f["content"])
+            return b"{}"
+        self.assertIn("read back", run("huggingface", "upload", fake)[-1])
+        self.assertNotIn("results.csv", sent); self.assertEqual(repo["README.md"], b"card")
+
+    def test_dataverse_publishes_only_when_every_checksum_matches(self):
+        for broken in (False, True):
+            st = {"files": {"results.csv": b"old"}, "state": "RELEASED"}; log = []
+            def fake(method, url, headers=None, body=None, ok=(), tries=3):
+                log.append(url)
+                if method == "GET": return json.dumps({"data": {"versionNumber": 2, "versionState": st["state"], "files": [{"dataFile": {"id": n, "filename": n, "md5": u.md5(b)}} for n, b in st["files"].items()]}}).encode()
+                if ":publish" in url: st["state"] = "RELEASED"; return b"{}"
+                name = body.split(b'filename="')[1].split(b'"')[0].decode(); blob = body.split(b"octet-stream\r\n\r\n")[1].rsplit(b"\r\n--", 1)[0]
+                self.assertIn(b'"tabIngest": "false"', body)
+                st["files"][name] = blob + (b"!" if broken else b""); st["state"] = "DRAFT"; return b"{}"
+            if broken:
+                with self.assertRaises(u.Stop): run("dataverse", "upload", fake)
+                self.assertFalse([x for x in log if ":publish" in x])
+            else: self.assertIn("every checksum matches", run("dataverse", "upload", fake)[-1])
+
+    def test_a_key_is_proved_by_reading_alone(self):
+        for site, good, bad in (
+            ("huggingface", {"whoami": {"name": "me", "orgs": [], "auth": {"accessToken": {"role": "write"}}}, "api/datasets": [{"id": "me/x"}]}, {"whoami": {"name": "other", "orgs": []}, "api/datasets": []}),
+            ("dataverse", {":me": {"data": {"identifier": "@me", "email": "a@b.test"}}, "userPermissions": {"data": {"canEditDraft": True, "canPublishDataset": True}}}, {":me": {"data": {"identifier": "@me"}}, "userPermissions": {"data": {"canEditDraft": True, "canPublishDataset": False}}}),
+            ("zenodo", {"depositions": [{"conceptrecid": "1"}]}, {"depositions": []}),
+        ):
+            for answers, fine in ((good, True), (bad, False)):
+                seen = []
+                def fake(method, url, headers=None, body=None, ok=(), tries=3):
+                    seen.append(method); return json.dumps(next(v for k, v in answers.items() if k in url)).encode()
+                with mock.patch.object(u, "call", fake), mock.patch.object(u, "token", lambda n: "SECRET"):
+                    if fine:
+                        out = "\n".join(u.prove(site, {"x": S}))
+                        self.assertIn("1 of 1", out); self.assertNotIn("SECRET", out); self.assertNotIn("@b.test", out)
+                    else:
+                        with self.assertRaises(u.Stop): list(u.prove(site, {"x": S}))
+                self.assertEqual(set(seen), {"GET"})
+        for rows, fine in (("ref,title\nme/x,T\n", True), ("ref,title\nother/y,T\n", False)):
+            with mock.patch.object(u, "kaggle_run", lambda *a: rows), mock.patch.object(u, "token", lambda n: "SECRET"):
+                if fine: self.assertIn("1 of 1", list(u.prove("kaggle", {"x": {**S, "kaggle": "me/x"}}))[-1])
+                else:
+                    with self.assertRaises(u.Stop): list(u.prove("kaggle", {"x": {**S, "kaggle": "me/x"}}))
+
+    def test_all_is_refused_for_the_permanent_step(self):
+        with self.assertRaises(SystemExit): u.main(["zenodo", "publish-zenodo", "all"])
+
+
+if __name__ == "__main__": unittest.main()

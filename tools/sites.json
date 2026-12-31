@@ -1,0 +1,188 @@
+{
+ "aged-care-and-home-care": {
+  "slug": "aged-care-and-home-care",
+  "market": "aged-care-and-home-care",
+  "folder": "editions/aged-care-and-home-care/edition-1",
+  "kaggle": "jeremyliddle/ai-authority-index-aged-care-and-home-care-ed1",
+  "huggingface": "jjliddle/ai-authority-index-aged-care-and-home-care-edition-1",
+  "new": true,
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "automotive": {
+  "slug": "automotive",
+  "market": "automotive-retail",
+  "folder": "editions/automotive/edition-1",
+  "zenodo": "24146520",
+  "dataverse": "doi:10.7910/DVN/O4GOPY",
+  "kaggle": "jeremyliddle/ai-authority-index-automotive-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-automotive-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "business-banking": {
+  "slug": "business-banking",
+  "market": "business-banking",
+  "folder": "editions/banking/edition-1/business-banking",
+  "zenodo": "24146522",
+  "dataverse": "doi:10.7910/DVN/FNDIXS",
+  "kaggle": "jeremyliddle/ai-authority-index-business-banking-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-business-banking-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "construction-software": {
+  "slug": "construction-software",
+  "market": "construction-software",
+  "folder": "editions/construction-software/edition-1",
+  "zenodo": "24146524",
+  "dataverse": "doi:10.7910/DVN/MVY4ZJ",
+  "kaggle": "jeremyliddle/ai-authority-index-construction-software-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-construction-software-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "consumer-banking": {
+  "slug": "consumer-banking",
+  "market": "personal-banking",
+  "folder": "editions/banking/edition-1/personal-banking",
+  "zenodo": "24146538",
+  "dataverse": "doi:10.7910/DVN/CBU1M4",
+  "kaggle": "jeremyliddle/ai-authority-index-personal-banking-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-personal-banking-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "cyber-security-services": {
+  "slug": "cyber-security-services",
+  "market": "cyber-security-services",
+  "folder": "editions/cyber-security/edition-1/cyber-security-services",
+  "zenodo": "24146526",
+  "dataverse": "doi:10.7910/DVN/WMCUSN",
+  "kaggle": "jeremyliddle/ai-authority-index-cyber-security-services-ed1",
+  "huggingface": "jjliddle/ai-authority-index-cyber-security-services-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "cyber-security-software": {
+  "slug": "cyber-security-software",
+  "market": "cyber-security-software",
+  "folder": "editions/cyber-security/edition-1/cyber-security-software",
+  "zenodo": "24146528",
+  "dataverse": "doi:10.7910/DVN/OTB6KF",
+  "kaggle": "jeremyliddle/ai-authority-index-cyber-security-software-ed1",
+  "huggingface": "jjliddle/ai-authority-index-cyber-security-software-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "digital-health": {
+  "slug": "digital-health",
+  "market": "digital-health-platforms",
+  "folder": "editions/digital-health/edition-1",
+  "zenodo": "24146532",
+  "dataverse": "doi:10.7910/DVN/R5YHUT",
+  "kaggle": "jeremyliddle/ai-authority-index-digital-health-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-digital-health-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "higher-education": {
+  "slug": "higher-education",
+  "market": "higher-education",
+  "folder": "editions/higher-education/edition-1",
+  "kaggle": "jeremyliddle/ai-authority-index-higher-education-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-higher-education-edition-1",
+  "new": true,
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "home-loans": {
+  "slug": "home-loans",
+  "market": "home-lending",
+  "folder": "editions/home-loans/edition-1",
+  "zenodo": "24146507",
+  "dataverse": "doi:10.7910/DVN/0LP5VE",
+  "kaggle": "jeremyliddle/ai-authority-index-home-loans-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-home-loans-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "hydrogen": {
+  "slug": "hydrogen",
+  "market": "hydrogen-and-fuel-cells",
+  "folder": "editions/hydrogen/edition-1",
+  "zenodo": "24146534",
+  "dataverse": "doi:10.7910/DVN/D19G9E",
+  "kaggle": "jeremyliddle/ai-authority-index-hydrogen-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-hydrogen-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "payments": {
+  "slug": "payments",
+  "market": "payments-and-money-movement",
+  "folder": "editions/payments/edition-1",
+  "zenodo": "24146536",
+  "dataverse": "doi:10.7910/DVN/P1VSH3",
+  "kaggle": "jeremyliddle/ai-authority-index-payments-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-payments-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "personal-lending": {
+  "slug": "personal-lending",
+  "market": "consumer-lending-and-credit",
+  "folder": "editions/personal-lending/edition-1",
+  "zenodo": "23809586",
+  "dataverse": "doi:10.7910/DVN/ADFWAT",
+  "kaggle": "jeremyliddle/ai-authority-index-personal-lending-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-personal-lending-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "private-health-insurance": {
+  "slug": "private-health-insurance",
+  "market": "private-health-insurance",
+  "folder": "editions/private-health-insurance/edition-1",
+  "kaggle": "jeremyliddle/ai-authority-index-private-health-insurance-ed1",
+  "huggingface": "jjliddle/ai-authority-index-private-health-insurance-edition-1",
+  "new": true,
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "property-development": {
+  "slug": "property-development",
+  "market": "property-development",
+  "folder": "editions/property-development/edition-1",
+  "zenodo": "24146540",
+  "dataverse": "doi:10.7910/DVN/2IZULX",
+  "kaggle": "jeremyliddle/ai-authority-index-property-development-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-property-development-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "property-valuation": {
+  "slug": "property-valuation",
+  "market": "property-valuation-and-advisory",
+  "folder": "editions/property-valuation/edition-1",
+  "kaggle": "jeremyliddle/ai-authority-index-property-valuation-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-property-valuation-edition-1",
+  "new": true,
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "solar-and-batteries": {
+  "slug": "solar-and-batteries",
+  "market": "residential-solar-and-batteries",
+  "folder": "editions/solar-and-batteries/edition-1",
+  "zenodo": "24146542",
+  "dataverse": "doi:10.7910/DVN/NOYFQU",
+  "kaggle": "jeremyliddle/ai-authority-index-solar-and-batteries-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-solar-and-batteries-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "superannuation": {
+  "slug": "superannuation",
+  "market": "superannuation",
+  "folder": "editions/superannuation/edition-1",
+  "zenodo": "24668186",
+  "dataverse": "doi:10.7910/DVN/D9OM6P",
+  "kaggle": "jeremyliddle/ai-authority-index-superannuation-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-superannuation-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ },
+ "supermarkets": {
+  "slug": "supermarkets",
+  "market": "supermarkets-and-grocery-retail",
+  "folder": "editions/supermarkets/edition-1",
+  "zenodo": "24146544",
+  "dataverse": "doi:10.7910/DVN/VT2VDG",
+  "kaggle": "jeremyliddle/ai-authority-index-supermarkets-edition-1",
+  "huggingface": "jjliddle/ai-authority-index-supermarkets-edition-1",
+  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+ }
+}
