@@ -1,93 +1,93 @@
-company,star_chart_cell,group,crisp_score,consensus,reputation,influence,source,presence,named_in_answers
-Best Practice,AI Famous,leaderboard,50,42,76,15,84,41,343
-MedicalDirector,AI Famous,leaderboard,49,50,74,17,76,38,317
-Telstra Health,Rising Star,leaderboard,54,37,86,39,87,24,198
-MediRecords,Rising Star,leaderboard,46,35,87,13,85,19,157
-Magentus,Rising Star,leaderboard,45,38,73,20,82,22,183
-Hotdoc,Rising Star,leaderboard,43,40,74,23,72,15,127
-Cliniko,Rising Star,leaderboard,42,44,82,19,36,26,215
-Halaxy,Rising Star,leaderboard,42,37,74,13,78,18,152
-Zedmed,Rising Star,leaderboard,41,34,78,17,64,16,136
-Oracle Health,Rising Star,leaderboard,40,36,85,25,34,17,139
-Dedalus,Cult Favourite,leaderboard,53,38,84,50,87,11,94
-Coviu,Cult Favourite,leaderboard,52,47,86,45,80,10,84
-Global Health,Cult Favourite,leaderboard,48,24,81,43,87,6,47
-CareMonitor,Cult Favourite,leaderboard,46,32,86,30,78,8,68
-Healthengine,Cult Favourite,leaderboard,44,40,67,33,78,12,101
-Epic,Cult Favourite,leaderboard,43,31,82,19,77,11,92
-Alcidion,Cult Favourite,leaderboard,40,30,82,23,55,8,70
-InterSystems,Cult Favourite,leaderboard,39,38,76,30,33,13,112
-Pabau,Cult Favourite,leaderboard,39,30,76,10,91,4,30
-Nookal,Cult Favourite,leaderboard,38,38,75,15,62,10,80
-Zanda,Cult Favourite,leaderboard,37,40,84,14,38,12,101
-Orion Health,Cult Favourite,leaderboard,36,33,82,19,39,6,53
-CorePlus,Cult Favourite,leaderboard,35,33,74,8,58,8,68
-Heidi Health,Cult Favourite,leaderboard,35,26,70,32,38,5,38
-Personify Care,Cult Favourite,leaderboard,35,25,80,22,37,4,34
-Splose,Cult Favourite,leaderboard,34,37,79,13,42,4,37
-Clinic to Cloud,Cult Favourite,leaderboard,32,31,79,10,28,10,84
-HealthLink,Cult Favourite,leaderboard,32,24,72,18,42,5,43
-MIMS,Cult Favourite,leaderboard,30,28,64,13,45,4,37
-MEDITECH,,under_the_radar,,,,,,,29
-AlayaCare,,under_the_radar,,,,,,,25
-Fred IT,,under_the_radar,,,,,,,24
-Data Capture Experts,,under_the_radar,,,,,,,22
-Clintel,,under_the_radar,,,,,,,20
-Updoc,,under_the_radar,,,,,,,20
-Altera Digital Health,,under_the_radar,,,,,,,19
-Leecare Solutions,,under_the_radar,,,,,,,18
-Shexie,,under_the_radar,,,,,,,18
-Doxy.me,,under_the_radar,,,,,,,17
-Hola Health,,under_the_radar,,,,,,,17
-Medical-Objects,,under_the_radar,,,,,,,17
-Medmate,,under_the_radar,,,,,,,17
-Wolters Kluwer,,under_the_radar,,,,,,,17
-Episoft,,under_the_radar,,,,,,,16
-PracSuite,,under_the_radar,,,,,,,16
-Smile Digital Health,,under_the_radar,,,,,,,16
-Xestro,,under_the_radar,,,,,,,16
-Lyrebird Health,,under_the_radar,,,,,,,15
-InstantScripts,,under_the_radar,,,,,,,14
-Cubiko,,under_the_radar,,,,,,,13
-Telecare,,under_the_radar,,,,,,,13
-Visionflex,,under_the_radar,,,,,,,13
-Lumary,,under_the_radar,,,,,,,11
-MyHealth1st,,under_the_radar,,,,,,,11
-Propell Health,,under_the_radar,,,,,,,11
-ShiftCare,,under_the_radar,,,,,,,11
-Elsevier,,under_the_radar,,,,,,,10
-ScriptPad,,under_the_radar,,,,,,,10
-13SICK,,under_the_radar,,,,,,,9
-BESTMED,,under_the_radar,,,,,,,9
-Health Metrics,,under_the_radar,,,,,,,9
-Instant Consult,,under_the_radar,,,,,,,9
-Qoctor,,under_the_radar,,,,,,,9
-Zoom,,under_the_radar,,,,,,,9
-AutoMed Systems,,under_the_radar,,,,,,,8
-Doctors on Demand,,under_the_radar,,,,,,,8
-Mirus Australia,,under_the_radar,,,,,,,8
-Teladoc Health,,under_the_radar,,,,,,,8
-Carepatron,,under_the_radar,,,,,,,7
-D4W,,under_the_radar,,,,,,,7
-DynaMed,,under_the_radar,,,,,,,7
-Medilink,,under_the_radar,,,,,,,7
-PenCS,,under_the_radar,,,,,,,7
-Abby Health,,under_the_radar,,,,,,,6
-Clevero,,under_the_radar,,,,,,,6
-FlowLogic,,under_the_radar,,,,,,,6
-GP Consults,,under_the_radar,,,,,,,6
-Halo Connect,,under_the_radar,,,,,,,6
-hub.health,,under_the_radar,,,,,,,6
-Philips,,under_the_radar,,,,,,,6
-Therapeutic Guidelines,,under_the_radar,,,,,,,6
-BookedSolid,,under_the_radar,,,,,,,5
-Civica,,under_the_radar,,,,,,,5
-Clinimetrix,,under_the_radar,,,,,,,5
-Eucalyptus,,under_the_radar,,,,,,,5
-GP2U,,under_the_radar,,,,,,,5
-iinsight,,under_the_radar,,,,,,,5
-InfoMedix,,under_the_radar,,,,,,,5
-MedAdvisor,,under_the_radar,,,,,,,5
-Minfos,,under_the_radar,,,,,,,5
-MYP,,under_the_radar,,,,,,,5
-Upvio,,under_the_radar,,,,,,,5
+company,star_chart_cell,group,crisp_score,consensus,reputation,influence,source,presence,named_in_answers,named_percent,company_page,market,edition,published,updated,credit,source_url,doi,licence
+Best Practice,AI Famous,leaderboard,50,42,76,15,84,41,343,41.3,https://thirdhemisphere.agency/ai-authority-index/companies/best-practice-f5bc5ea2,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+MedicalDirector,AI Famous,leaderboard,49,50,74,17,76,38,317,38.2,https://thirdhemisphere.agency/ai-authority-index/companies/medicaldirector-d993482e,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Telstra Health,Rising Star,leaderboard,54,37,86,39,87,24,198,23.9,https://thirdhemisphere.agency/ai-authority-index/companies/telstra-health-8f4f7021,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+MediRecords,Rising Star,leaderboard,46,35,87,13,85,19,157,18.9,https://thirdhemisphere.agency/ai-authority-index/companies/medirecords-d406bb6e,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Magentus,Rising Star,leaderboard,45,38,73,20,82,22,183,22.0,https://thirdhemisphere.agency/ai-authority-index/companies/magentus-acfe1699,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Hotdoc,Rising Star,leaderboard,43,40,74,23,72,15,127,15.3,https://thirdhemisphere.agency/ai-authority-index/companies/hotdoc-00faf38c,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Cliniko,Rising Star,leaderboard,42,44,82,19,36,26,215,25.9,https://thirdhemisphere.agency/ai-authority-index/companies/cliniko-c1c19047,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Halaxy,Rising Star,leaderboard,42,37,74,13,78,18,152,18.3,https://thirdhemisphere.agency/ai-authority-index/companies/halaxy-e3718c69,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Zedmed,Rising Star,leaderboard,41,34,78,17,64,16,136,16.4,https://thirdhemisphere.agency/ai-authority-index/companies/zedmed-8c031ac7,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Oracle Health,Rising Star,leaderboard,40,36,85,25,34,17,139,16.7,https://thirdhemisphere.agency/ai-authority-index/companies/oracle-health-edbf91f1,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Dedalus,Cult Favourite,leaderboard,53,38,84,50,87,11,94,11.3,https://thirdhemisphere.agency/ai-authority-index/companies/dedalus-5fa6964d,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Coviu,Cult Favourite,leaderboard,52,47,86,45,80,10,84,10.1,https://thirdhemisphere.agency/ai-authority-index/companies/coviu-254871e7,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Global Health,Cult Favourite,leaderboard,48,24,81,43,87,6,47,5.7,https://thirdhemisphere.agency/ai-authority-index/companies/global-health-eeb047b9,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+CareMonitor,Cult Favourite,leaderboard,46,32,86,30,78,8,68,8.2,https://thirdhemisphere.agency/ai-authority-index/companies/caremonitor-291b1ad1,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Healthengine,Cult Favourite,leaderboard,44,40,67,33,78,12,101,12.2,https://thirdhemisphere.agency/ai-authority-index/companies/healthengine-be921f69,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Epic,Cult Favourite,leaderboard,43,31,82,19,77,11,92,11.1,https://thirdhemisphere.agency/ai-authority-index/companies/epic-bdb50ceb,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Alcidion,Cult Favourite,leaderboard,40,30,82,23,55,8,70,8.4,https://thirdhemisphere.agency/ai-authority-index/companies/alcidion-85f8c3f3,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+InterSystems,Cult Favourite,leaderboard,39,38,76,30,33,13,112,13.5,https://thirdhemisphere.agency/ai-authority-index/companies/intersystems-57974fdb,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Pabau,Cult Favourite,leaderboard,39,30,76,10,91,4,30,3.6,https://thirdhemisphere.agency/ai-authority-index/companies/pabau-7fe605de,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Nookal,Cult Favourite,leaderboard,38,38,75,15,62,10,80,9.6,https://thirdhemisphere.agency/ai-authority-index/companies/nookal-ed53f22c,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Zanda,Cult Favourite,leaderboard,37,40,84,14,38,12,101,12.2,https://thirdhemisphere.agency/ai-authority-index/companies/zanda-f74237df,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Orion Health,Cult Favourite,leaderboard,36,33,82,19,39,6,53,6.4,https://thirdhemisphere.agency/ai-authority-index/companies/orion-health-7aba9a55,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+CorePlus,Cult Favourite,leaderboard,35,33,74,8,58,8,68,8.2,https://thirdhemisphere.agency/ai-authority-index/companies/coreplus-fc11e684,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Heidi Health,Cult Favourite,leaderboard,35,26,70,32,38,5,38,4.6,https://thirdhemisphere.agency/ai-authority-index/companies/heidi-health-27bb39dc,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Personify Care,Cult Favourite,leaderboard,35,25,80,22,37,4,34,4.1,https://thirdhemisphere.agency/ai-authority-index/companies/personify-care-1db80ed3,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Splose,Cult Favourite,leaderboard,34,37,79,13,42,4,37,4.5,https://thirdhemisphere.agency/ai-authority-index/companies/splose-3362e17e,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Clinic to Cloud,Cult Favourite,leaderboard,32,31,79,10,28,10,84,10.1,https://thirdhemisphere.agency/ai-authority-index/companies/clinic-to-cloud-3cdd6a4d,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+HealthLink,Cult Favourite,leaderboard,32,24,72,18,42,5,43,5.2,https://thirdhemisphere.agency/ai-authority-index/companies/healthlink-afa2c998,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+MIMS,Cult Favourite,leaderboard,30,28,64,13,45,4,37,4.5,https://thirdhemisphere.agency/ai-authority-index/companies/mims-c62fbb6c,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+MEDITECH,,under_the_radar,,,,,,,29,3.5,https://thirdhemisphere.agency/ai-authority-index/companies/meditech-2fa49030,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+AlayaCare,,under_the_radar,,,,,,,25,3.0,https://thirdhemisphere.agency/ai-authority-index/companies/alayacare-d51f380b,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Fred IT,,under_the_radar,,,,,,,24,2.9,https://thirdhemisphere.agency/ai-authority-index/companies/fred-it-19af45cb,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Data Capture Experts,,under_the_radar,,,,,,,22,2.7,https://thirdhemisphere.agency/ai-authority-index/companies/data-capture-experts-dd6e3f07,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Clintel,,under_the_radar,,,,,,,20,2.4,https://thirdhemisphere.agency/ai-authority-index/companies/clintel-3b131d20,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Updoc,,under_the_radar,,,,,,,20,2.4,https://thirdhemisphere.agency/ai-authority-index/companies/updoc-72ce143d,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Altera Digital Health,,under_the_radar,,,,,,,19,2.3,https://thirdhemisphere.agency/ai-authority-index/companies/altera-digital-health-be988dae,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Leecare Solutions,,under_the_radar,,,,,,,18,2.2,https://thirdhemisphere.agency/ai-authority-index/companies/leecare-solutions-9d639b2b,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Shexie,,under_the_radar,,,,,,,18,2.2,https://thirdhemisphere.agency/ai-authority-index/companies/shexie-eb23b922,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Doxy.me,,under_the_radar,,,,,,,17,2.0,https://thirdhemisphere.agency/ai-authority-index/companies/doxy-me-aac840a9,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Hola Health,,under_the_radar,,,,,,,17,2.0,https://thirdhemisphere.agency/ai-authority-index/companies/hola-health-f49d3c45,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Medical-Objects,,under_the_radar,,,,,,,17,2.0,https://thirdhemisphere.agency/ai-authority-index/companies/medical-objects-ecd65b55,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Medmate,,under_the_radar,,,,,,,17,2.0,https://thirdhemisphere.agency/ai-authority-index/companies/medmate-2eb62806,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Wolters Kluwer,,under_the_radar,,,,,,,17,2.0,https://thirdhemisphere.agency/ai-authority-index/companies/wolters-kluwer-b8867eaa,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Episoft,,under_the_radar,,,,,,,16,1.9,https://thirdhemisphere.agency/ai-authority-index/companies/episoft-9528c98c,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+PracSuite,,under_the_radar,,,,,,,16,1.9,https://thirdhemisphere.agency/ai-authority-index/companies/pracsuite-1e02e7c7,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Smile Digital Health,,under_the_radar,,,,,,,16,1.9,https://thirdhemisphere.agency/ai-authority-index/companies/smile-digital-health-d13c7bbf,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Xestro,,under_the_radar,,,,,,,16,1.9,https://thirdhemisphere.agency/ai-authority-index/companies/xestro-da2537ab,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Lyrebird Health,,under_the_radar,,,,,,,15,1.8,https://thirdhemisphere.agency/ai-authority-index/companies/lyrebird-health-09254a41,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+InstantScripts,,under_the_radar,,,,,,,14,1.7,https://thirdhemisphere.agency/ai-authority-index/companies/instantscripts-e4f2744e,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Cubiko,,under_the_radar,,,,,,,13,1.6,https://thirdhemisphere.agency/ai-authority-index/companies/cubiko-48a17f9d,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Telecare,,under_the_radar,,,,,,,13,1.6,https://thirdhemisphere.agency/ai-authority-index/companies/telecare-a1cb196e,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Visionflex,,under_the_radar,,,,,,,13,1.6,https://thirdhemisphere.agency/ai-authority-index/companies/visionflex-0d100e2b,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Lumary,,under_the_radar,,,,,,,11,1.3,https://thirdhemisphere.agency/ai-authority-index/companies/lumary-69cc55df,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+MyHealth1st,,under_the_radar,,,,,,,11,1.3,https://thirdhemisphere.agency/ai-authority-index/companies/myhealth1st-33b0c065,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Propell Health,,under_the_radar,,,,,,,11,1.3,https://thirdhemisphere.agency/ai-authority-index/companies/propell-health-1feb8feb,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+ShiftCare,,under_the_radar,,,,,,,11,1.3,https://thirdhemisphere.agency/ai-authority-index/companies/shiftcare-40d9aa69,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Elsevier,,under_the_radar,,,,,,,10,1.2,https://thirdhemisphere.agency/ai-authority-index/companies/elsevier-0a192f16,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+ScriptPad,,under_the_radar,,,,,,,10,1.2,https://thirdhemisphere.agency/ai-authority-index/companies/scriptpad-ff09aa08,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+13SICK,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/13sick-36ad6a77,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+BESTMED,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/bestmed-7cb3e6ae,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Health Metrics,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/health-metrics-367155c2,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Instant Consult,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/instant-consult-30f1b755,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Qoctor,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/qoctor-bfde1268,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Zoom,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/zoom-a65320fc,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+AutoMed Systems,,under_the_radar,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/automed-systems-14b05592,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Doctors on Demand,,under_the_radar,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/doctors-on-demand-4d1dc87b,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Mirus Australia,,under_the_radar,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/mirus-australia-595ed831,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Teladoc Health,,under_the_radar,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/teladoc-health-5bc106fa,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Carepatron,,under_the_radar,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/carepatron-bf6d9c62,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+D4W,,under_the_radar,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/d4w-398fb07b,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+DynaMed,,under_the_radar,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/dynamed-1ff44713,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Medilink,,under_the_radar,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/medilink-8907ef7d,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+PenCS,,under_the_radar,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/pen-cs-46f02b67,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Abby Health,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/abby-health-a2a49b3a,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Clevero,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/clevero-81fc81a5,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+FlowLogic,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/flowlogic-c35b08fe,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+GP Consults,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/gp-consults-6ee31492,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Halo Connect,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/halo-connect-c7a03860,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+hub.health,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/hub-health-706d02b6,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Philips,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/philips-bb6d9e5c,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Therapeutic Guidelines,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/therapeutic-guidelines-9e238eb1,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+BookedSolid,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/bookedsolid-40a70c58,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Civica,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/civica-216e2230,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Clinimetrix,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/clinimetrix-3c906ec7,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Eucalyptus,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/eucalyptus-d60db737,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+GP2U,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/gp2u-67d49fec,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+iinsight,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/iinsight-aa05bce4,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+InfoMedix,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/infomedix-1b592e3f,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+MedAdvisor,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/medadvisor-b10262fc,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Minfos,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/minfos-cfd209cb,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+MYP,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/myp-bba55949,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
+Upvio,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/upvio-4ebf803d,Digital Health,Edition 1,2026-11-03,2026-12-31,"Third Hemisphere, AI Authority Index™, Digital Health, Edition 1",https://thirdhemisphere.agency/ai-authority-index/digital-health,https://doi.org/10.5281/zenodo.24146532,CC BY 4.0
