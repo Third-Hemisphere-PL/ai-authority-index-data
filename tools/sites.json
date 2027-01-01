@@ -37,7 +37,8 @@
   "dataverse": "doi:10.7910/DVN/MVY4ZJ",
   "kaggle": "jeremyliddle/ai-authority-index-construction-software-edition-1",
   "huggingface": "jjliddle/ai-authority-index-construction-software-edition-1",
-  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+  "note": "Updated to the edition as published on 1 January 2027. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote.",
+  "notebook": "Which construction software do AI engines name"
  },
  "consumer-banking": {
   "slug": "consumer-banking",
@@ -80,7 +81,8 @@
   "dataverse": "doi:10.7910/DVN/R5YHUT",
   "kaggle": "jeremyliddle/ai-authority-index-digital-health-edition-1",
   "huggingface": "jjliddle/ai-authority-index-digital-health-edition-1",
-  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote."
+  "note": "Updated to the edition as published on 1 January 2027, which corrects the readings of companies whose website records were wrong. Adds a codebook of every column and a data package description.",
+  "notebook": "Which digital health companies do AI engines name"
  },
  "higher-education": {
   "slug": "higher-education",
@@ -150,7 +152,8 @@
   "dataverse": "doi:10.7910/DVN/2IZULX",
   "kaggle": "jeremyliddle/ai-authority-index-property-development-edition-1",
   "huggingface": "jjliddle/ai-authority-index-property-development-edition-1",
-  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+  "note": "Updated to the edition as published on 1 January 2027. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote.",
+  "notebook": "Which property developers do AI engines name"
  },
  "property-valuation": {
   "slug": "property-valuation",
