@@ -136,6 +136,24 @@ class T(unittest.TestCase):
                 else:
                     with self.assertRaises(u.Stop): list(u.prove("kaggle", {"x": {**S, "kaggle": "me/x"}}))
 
+    def test_kaggle_keeps_the_page_licence_name_and_changes_words_only_when_they_differ(self):
+        long = "Attribution 4.0 International (CC BY 4.0)"
+        meta = {"title": "New", "subtitle": "Same", "licenses": [{"name": "CC-BY-4.0"}]}
+        for now in ({"licenses": [{"name": long}], "keywords": ["business"]}, {"licenses": [{"name": "CC-BY-4.0"}]}):
+            out = u.kaggle_words(meta, now)
+            self.assertEqual(out["licenses"], now["licenses"]); self.assertEqual(out["keywords"], now.get("keywords") or [])
+        for bad in ([], [{"name": "CC0-1.0"}], [{"name": long}, {"name": "other"}]):
+            with self.assertRaises(u.Stop): u.kaggle_words(meta, {"licenses": bad})
+        files = {n: b"x" for n in u.DATA}
+        for title, updates in (("New", 0), ("Old", 1)):
+            ran = []
+            with mock.patch.object(u, "kaggle_run", lambda *a: ran.append(a) or ""), mock.patch.object(u, "token", lambda n: "SECRET"), \
+                 mock.patch.object(u, "listing", lambda *a: json.dumps(meta).encode()), mock.patch.object(u, "kaggle_remote", lambda r: dict(files)), \
+                 mock.patch.object(u, "kaggle_about", lambda r: {"title": title, "subtitle": "Same", "licenses": [{"name": long}]}), mock.patch.object(u.time, "sleep", lambda n: None):
+                list(u.kaggle("x", {**S, "kaggle": "me/x", "note": "n"}, files, {}, "check")); self.assertEqual(ran, [])
+                list(u.kaggle("x", {**S, "kaggle": "me/x", "note": "n"}, files, {}, "upload"))
+            self.assertEqual(len([a for a in ran if "--update" in a]), updates)
+
     def test_all_is_refused_for_the_permanent_step(self):
         with self.assertRaises(SystemExit): u.main(["zenodo", "publish-zenodo", "all"])
 

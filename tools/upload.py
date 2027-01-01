@@ -126,6 +126,24 @@ def kaggle_remote(ref):
         return {str(p.relative_to(d)): p.read_bytes() for p in pathlib.Path(d).rglob("*") if p.is_file()}
 
 
+def kaggle_about(ref):
+    """What the Kaggle page says about itself now: its title, subtitle, licence, and tags."""
+    with tempfile.TemporaryDirectory() as d:
+        kaggle_run("datasets", "metadata", ref, "-p", d)
+        m = json.loads((pathlib.Path(d) / "dataset-metadata.json").read_text("utf-8"))
+        if isinstance(m, str): m = json.loads(m)
+        return m.get("info") or m
+
+
+def kaggle_words(meta, now):
+    """The listing's words with Kaggle's own name for the licence it already shows.
+    A change of words refuses the short name that a new version accepts."""
+    names = [l.get("name", "") for l in now.get("licenses") or []]
+    if len(names) != 1 or not ("CC BY 4.0" in names[0] or names[0] == "CC-BY-4.0"):
+        raise Stop(f"the Kaggle page shows the licence {names}, not CC BY 4.0")
+    return {**meta, "licenses": [{"name": names[0]}], "keywords": now.get("keywords") or []}
+
+
 def kaggle(key, s, files, want, action):
     token("KAGGLE_API_TOKEN")
     meta = json.loads(listing(key, "kaggle.json", want)); meta["id"] = s["kaggle"]; meta["isPrivate"] = False
@@ -135,13 +153,18 @@ def kaggle(key, s, files, want, action):
     yield f"{len(todo)} of {len(data)} files differ from the Kaggle copy; it holds {sorted(have) or 'nothing yet'}"
     extra = sorted(set(have) - set(data))
     if extra: yield f"files only on Kaggle, which a new version would leave out: {extra}"
+    about = {} if s.get("new") else kaggle_about(s["kaggle"])
+    words = [f for f in ("title", "subtitle") if not s.get("new") and about.get(f) != meta[f]]
+    if about: yield f"the page's licence is {[l.get('name') for l in about.get('licenses') or []]}; words that differ: {words}"
     if action == "check": return
     with tempfile.TemporaryDirectory() as d:
         for n, b in data.items(): (pathlib.Path(d) / n).write_bytes(b)
         (pathlib.Path(d) / "dataset-metadata.json").write_text(json.dumps(meta, ensure_ascii=False), "utf-8")
         if s.get("new"): kaggle_run("datasets", "create", "-p", d, "--public")
         elif todo: kaggle_run("datasets", "version", "-p", d, "-m", s["note"])
-        if not s.get("new"): kaggle_run("datasets", "metadata", s["kaggle"], "--update", "-p", d)
+        if words:
+            (pathlib.Path(d) / "dataset-metadata.json").write_text(json.dumps(kaggle_words(meta, about), ensure_ascii=False), "utf-8")
+            kaggle_run("datasets", "metadata", s["kaggle"], "--update", "-p", d)
     for n in range(12):
         time.sleep(15)
         try: now = kaggle_remote(s["kaggle"])
