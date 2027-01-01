@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "upload_type": "dataset",
+    "title": "AI Authority Index: Personal Lending, Edition 1 (results)",
+    "creators": [
+      {
+        "name": "Third Hemisphere"
+      },
+      {
+        "name": "Liddle, Jeremy",
+        "affiliation": "Third Hemisphere"
+      }
+    ],
+    "description": "<p>The published results of Third Hemisphere's AI Authority Index™ for personal lending, Edition 1, published on 1 October 2026 and updated on 1 January 2027. Each row is a company the edition names: every company on its Leaderboard, with the Star Chart cell it sits in, its CRISP™ score, and the readings the edition page prints for it, and every company Under the Radar, with the answers that named it. All are read from 805 AI answers from ChatGPT, Claude, Copilot, Gemini, and Perplexity. The full edition, with what each cell means, is at https://thirdhemisphere.agency/ai-authority-index/personal-lending.</p><p>About the AI Authority Index™. Buyers now ask AI assistants which company to choose before they search, and the answer often settles the shortlist. The Index shows, market by market, which companies those answers put forward, which they caution against, and which they leave out. Each edition asks a market's own buyer questions of five AI engines, reads every answer, and places each company the engines name. Companies named in 30 or more answers form the Leaderboard, each scored on all five CRISP™ factors and placed on the Star Chart. Every other company named is listed Under the Radar, with the number of answers that named it. No company can pay to be included or to be placed, and Third Hemisphere's clients are measured on the same instrument as everyone else. An edition passes the publication gate before it publishes, and it stands until the next edition of that market replaces it. AI Authority Index™, defined: https://thirdhemisphere.agency/glossary/ai-authority-index</p><p>About CRISP™. CRISP™ takes its name from the initials of its five factors: Consensus, Reputation, Influence, Source, and Presence. CRISP™ breaks one question, how do AI engines treat this company, into five that can each be measured and acted on. Consensus asks whether the engines agree. Reputation asks whether they speak in the company's favour. Influence asks whether trusted third parties back what is said. Source asks whether the company's own site can be read and trusted. Presence asks whether the engines bring the company up at all. How CRISP™ is collected and scored: https://thirdhemisphere.agency/crisp-methodology</p><p>About the author: Jeremy Liddle. Jeremy Liddle is the Executive Chair of Third Hemisphere and the author of the AI Authority Index™. He designed CRISP™, Third Hemisphere's AI-visibility measurement software behind the Index, and leads its development. Jeremy Liddle, author of the AI Authority Index™: https://thirdhemisphere.agency/ai-authority-index/author</p><p>About Third Hemisphere. Third Hemisphere (thirdhemisphere.agency) is a tech-enabled AI Authority Agency running public relations, marketing, and investor relations since 2014. Its CRISP™ technology has collected over 200,000 AI answers from seven AI engines, has fully mapped 160 Australian sectors, and powers the AI Authority Index™. The agency has worked with over 150 clients and is a Certified B Corporation. Third Hemisphere: https://thirdhemisphere.agency/</p><p>Cite as: Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1.</p><p>CRISP™ (Application No. 2711100) and AI Authority Index™ (Application No. 2711101) are trade marks of Third Hemisphere Pty Ltd, with applications to register them filed with IP Australia.</p>",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "publication_date": "2026-10-01",
+    "version": "Edition 1",
+    "language": "eng",
+    "keywords": [
+      "AI Authority Index",
+      "AI visibility",
+      "AI SEO",
+      "generative engine optimisation",
+      "AI search",
+      "CRISP",
+      "Personal Lending"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://thirdhemisphere.agency/ai-authority-index/personal-lending",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-other"
+      },
+      {
+        "identifier": "https://thirdhemisphere.agency/crisp-methodology",
+        "relation": "isDocumentedBy",
+        "resource_type": "publication-other"
+      }
+    ]
+  }
+}

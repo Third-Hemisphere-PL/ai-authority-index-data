@@ -6,7 +6,8 @@
   "kaggle": "jeremyliddle/ai-authority-index-aged-care-and-home-care-ed1",
   "huggingface": "jjliddle/ai-authority-index-aged-care-and-home-care-edition-1",
   "new": true,
-  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+  "note": "First listing of the edition as published on 1 January 2027.",
+  "notebook": "Which home care providers do AI engines name"
  },
  "automotive": {
   "slug": "automotive",
@@ -130,7 +131,8 @@
   "dataverse": "doi:10.7910/DVN/ADFWAT",
   "kaggle": "jeremyliddle/ai-authority-index-personal-lending-edition-1",
   "huggingface": "jjliddle/ai-authority-index-personal-lending-edition-1",
-  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+  "note": "Updated to the edition as published on 1 January 2027. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote.",
+  "notebook": "Which personal lenders do AI engines name"
  },
  "private-health-insurance": {
   "slug": "private-health-insurance",
@@ -157,7 +159,8 @@
   "folder": "editions/property-valuation/edition-1",
   "kaggle": "jeremyliddle/ai-authority-index-property-valuation-edition-1",
   "huggingface": "jjliddle/ai-authority-index-property-valuation-edition-1",
-  "note": "First listing of the edition as published on 31 December 2026."
+  "note": "Updated to the edition as published on 1 January 2027, which corrects the readings of companies whose website records were wrong. Adds a codebook of every column and a data package description.",
+  "notebook": "Which property valuers do AI engines name"
  },
  "solar-and-batteries": {
   "slug": "solar-and-batteries",
