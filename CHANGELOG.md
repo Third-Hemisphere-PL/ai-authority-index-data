@@ -7,9 +7,9 @@ Dates are in Sydney. An edition's scores stand until it is updated or replaced, 
 - Nine editions copied as updated on 31 December 2026: supermarkets, digital health, business banking, consumer banking, higher education, cyber security services, cyber security software, property valuation, and payments. Higher education and property valuation are new here.
 - Every row in those nine now carries its market, edition, dates, credit, link, and licence.
 - Those nine gain four files: what the AI answers did on each topic (`topics.csv`), by engine (`topics-by-engine.csv`), by website cited (`topics-by-source.csv`), and as sentences ready to quote (`quotable-findings.csv`).
-- Eight of them gain a `codebook.csv` and a `datapackage.json`. Digital health follows with its next update.
-- Property valuation updated again the same day: the readings of companies whose website records were wrong are corrected. Use the files that say `2027-01-01` in `updated`.
-- Aged care and home care is new here, and personal lending is brought level with its edition page. Both carry every file above.
+- All nine gain a `codebook.csv` and a `datapackage.json`.
+- Digital health and property valuation updated again the same day: the readings of companies whose website records were wrong are corrected. Use the files that say `2027-01-01` in `updated`.
+- Aged care and home care is new here. Personal lending, property development, and construction software are brought level with their edition pages; the last two carry the same website corrections. All four have every file above.
 - New: working examples in Python, R, and SQL.
 
 The other editions here are still the files of 30 November 2026.

@@ -1,6 +1,6 @@
 # AI Authority Index™: Digital Health, Edition 1 (results)
 
-The published results of Third Hemisphere's AI Authority Index™ for digital health, Edition 1, published on 3 November 2026 and updated on 31 December 2026. Each row is a company the edition names: every company on its Leaderboard, with the Star Chart cell it sits in, its CRISP™ score, and the readings the edition page prints for it, and every company Under the Radar, with the answers that named it. All are read from 830 AI answers from ChatGPT, Claude, Copilot, Gemini, and Perplexity. The full edition, with what each cell means, is at https://thirdhemisphere.agency/ai-authority-index/digital-health.
+The published results of Third Hemisphere's AI Authority Index™ for digital health, Edition 1, published on 3 November 2026 and updated on 1 January 2027. Each row is a company the edition names: every company on its Leaderboard, with the Star Chart cell it sits in, its CRISP™ score, and the readings the edition page prints for it, and every company Under the Radar, with the answers that named it. All are read from 830 AI answers from ChatGPT, Claude, Copilot, Gemini, and Perplexity. The full edition, with what each cell means, is at https://thirdhemisphere.agency/ai-authority-index/digital-health.
 
 Every row names its market, edition, and date, and carries the credit to print. The live edition and its documentation are at https://thirdhemisphere.agency/ai-authority-index/digital-health.
 
@@ -9,7 +9,7 @@ Every row names its market, edition, and date, and carries the credit to print. 
 - Edition: Edition 1
 - Market: Digital Health
 - Published: 3 November 2026
-- Updated: 31 December 2026
+- Updated: 1 January 2027
 - Publisher: Third Hemisphere
 - The edition page: https://thirdhemisphere.agency/ai-authority-index/digital-health
 
@@ -72,6 +72,19 @@ On what buyers worry about, no company is named in any file. Read each percentag
 Every row of every file carries its market, edition, dates, credit, link, and licence, so a row you copy out still says where it came from.
 
 These are results only. The data describes what AI engines said in the edition's answers; it does not explain why, and a low reading passes no judgement on a company.
+
+## Method and limits
+
+- **What was asked.** Each edition puts one Australian market's own buyer questions to ChatGPT, Claude, Copilot, Gemini, and Perplexity. No question names a company, so every company in the data was brought up by an engine.
+- **What was counted.** A company is counted once for each answer that names it. `named_percent` is that count over every answer the edition read.
+- **Who is scored.** Only a company named in 30 or more answers carries a CRISP™ score. An empty score means too few answers to score, and never zero.
+- **Small counts.** Some topics have few answers. Report `answers` beside any percentage, and avoid comparing topics on a handful of answers.
+- **Overlap.** One answer can count on more than one topic, so topic counts must not be added together.
+- **Time.** AI answers change over time, and from one asking to the next. An edition describes the answers it read, up to the date in `published` or `updated`, and does not predict later ones.
+- **Scope.** The data describes what AI engines said about companies. It does not measure the companies' own quality, size, or conduct, and it does not explain why an engine answered as it did.
+- **Who made it.** Third Hemisphere, a public relations and marketing agency, designs, collects, and publishes the Index. Its clients are measured on the same instrument as every other company.
+
+The column definitions are in `codebook.csv`. The full method: https://thirdhemisphere.agency/crisp-methodology
 
 ## Always current: the live data
 
