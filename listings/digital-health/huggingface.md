@@ -1,6 +1,6 @@
 ---
 license: cc-by-4.0
-pretty_name: "AI Authority Index: Digital Health, Edition 1 (results)"
+pretty_name: "AI Authority Index™: Digital Health, Edition 1 (results)"
 language:
 - en
 tags:
