@@ -1,13 +1,13 @@
 # AI Authority Index: Digital Health, Edition 1 (results)
 
-The published results of Third Hemisphere's AI Authority Index™ for digital health, Edition 1, published on 3 November 2026 and updated on 31 December 2026. Each row is a company the edition names: every company on its Leaderboard, with the Star Chart cell it sits in, its CRISP™ score, and the readings the edition page prints for it, and every company Under the Radar, with the answers that named it. All are read from 830 AI answers from ChatGPT, Claude, Copilot, Gemini, and Perplexity. The full edition, with what each cell means, is at https://thirdhemisphere.agency/ai-authority-index/digital-health.
+The published results of Third Hemisphere's AI Authority Index™ for digital health, Edition 1, published on 3 November 2026 and updated on 1 January 2027. Each row is a company the edition names: every company on its Leaderboard, with the Star Chart cell it sits in, its CRISP™ score, and the readings the edition page prints for it, and every company Under the Radar, with the answers that named it. All are read from 830 AI answers from ChatGPT, Claude, Copilot, Gemini, and Perplexity. The full edition, with what each cell means, is at https://thirdhemisphere.agency/ai-authority-index/digital-health.
 
 ## The edition
 
 - Edition: Edition 1
 - Market: Digital Health
 - Published: 3 November 2026
-- Updated: 31 December 2026
+- Updated: 1 January 2027
 - Publisher: Third Hemisphere
 - The edition page: https://thirdhemisphere.agency/ai-authority-index/digital-health
 
@@ -83,7 +83,7 @@ Read from the live source to stay current, and cite it as below.
 
 ## Pro: every market, at full speed
 
-Reading and citing this data is free. Pro gives a key 600 calls a minute, 500,000 a day, whole markets of up to 5,000 companies in one call, and a named contact, by monthly subscription. The licence and the credit stay the same.
+Reading and citing this data is free. Pro gives a key 600 calls a minute, 500,000 a day, whole markets of up to 5,000 companies in one call, every company's results by topic, and a named contact, by monthly subscription. The files here stay free under the licence below. Company results by topic come under their own licence.
 
 See the price and get a key: https://thirdhemisphere.agency/ai-authority-index/data?utm_source=readme&utm_medium=index-data&utm_campaign=pro#pro
 
