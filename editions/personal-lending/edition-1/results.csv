@@ -1,125 +1,124 @@
-company,star_chart_cell,group,crisp_score,consensus,reputation,influence,source,presence,named_in_answers
-Commonwealth Bank,AI Famous,leaderboard,54,42,71,47,59,46,371
-NAB,AI Famous,leaderboard,54,50,60,41,82,45,359
-Westpac,AI Famous,leaderboard,52,50,56,45,72,44,351
-ING,Rising Star,leaderboard,51,32,69,58,78,19,155
-Macquarie,Rising Star,leaderboard,48,30,59,58,69,23,185
-Bendigo Bank,Cult Favourite,leaderboard,49,28,58,60,86,14,112
-NOW Finance,Cult Favourite,leaderboard,48,36,66,52,89,8,62
-Plenti,Cult Favourite,leaderboard,48,37,68,46,84,12,96
-loans.com.au,Cult Favourite,leaderboard,47,32,59,63,77,5,40
-OurMoneyMarket,Cult Favourite,leaderboard,47,39,69,46,80,9,73
-Harmoney,Cult Favourite,leaderboard,45,41,67,54,51,10,80
-Liberty,Cult Favourite,leaderboard,45,34,65,40,83,13,106
-MONEYME,Cult Favourite,leaderboard,43,36,59,47,71,9,72
-Bankwest,Cult Favourite,leaderboard,42,27,54,57,64,7,57
-People First Bank,Cult Favourite,leaderboard,42,27,54,44,87,5,47
-Pepper Money,Cult Favourite,leaderboard,42,36,60,36,79,12,95
-Bank Australia,Cult Favourite,leaderboard,40,25,54,40,86,5,38
-Wisr,Cult Favourite,leaderboard,38,28,53,31,87,5,38
-Beyond Bank,Cult Favourite,leaderboard,35,22,53,44,51,4,33
-Great Southern Bank,Cult Favourite,leaderboard,34,22,51,50,35,4,35
-ANZ,AI Infamous,leaderboard,45,49,42,41,60,41,329
-BOQ,Off the Guest List,leaderboard,39,21,48,47,83,4,35
-Cash Converters,Off the Guest List,leaderboard,39,31,46,46,80,5,42
-St.George,Off the Guest List,leaderboard,39,25,47,47,74,7,56
-Latitude Financial Services,Off the Guest List,leaderboard,38,36,43,54,52,9,74
-Nimble,Off the Guest List,leaderboard,36,28,47,47,58,5,40
-Resimac,Off the Guest List,leaderboard,36,33,47,26,86,6,49
-Wallet Wizard,On the line,leaderboard,42,25,50,55,81,4,31
-Swoosh,,under_the_radar,,,,,,,27
-BankSA,,under_the_radar,,,,,,,26
-IMB,,under_the_radar,,,,,,,26
-Newcastle Permanent,,under_the_radar,,,,,,,26
-Bank of Melbourne,,under_the_radar,,,,,,,23
-Cigno,,under_the_radar,,,,,,,23
-American Express,,under_the_radar,,,,,,,22
-Greater Bank,,under_the_radar,,,,,,,22
-Teachers Mutual Bank,,under_the_radar,,,,,,,21
-Jacaranda Finance,,under_the_radar,,,,,,,20
-Revolut,,under_the_radar,,,,,,,20
-Fair Go Finance,,under_the_radar,,,,,,,19
-MoneyPlace,,under_the_radar,,,,,,,17
-Sunshine Loans,,under_the_radar,,,,,,,17
-Beforepay,,under_the_radar,,,,,,,15
-Money3,,under_the_radar,,,,,,,15
-Unity Bank,,under_the_radar,,,,,,,15
-Virgin Money,,under_the_radar,,,,,,,15
-Firstmac,,under_the_radar,,,,,,,14
-UniBank,,under_the_radar,,,,,,,12
-Australian Mutual Bank,,under_the_radar,,,,,,,11
-Fundo,,under_the_radar,,,,,,,10
-Kogan Money,,under_the_radar,,,,,,,10
-MyPayNow,,under_the_radar,,,,,,,10
-BankWAW,,under_the_radar,,,,,,,9
-CashnGo,,under_the_radar,,,,,,,9
-Horizon Bank,,under_the_radar,,,,,,,9
-P&N Bank,,under_the_radar,,,,,,,9
-RACQ,,under_the_radar,,,,,,,9
-Rapid Loans,,under_the_radar,,,,,,,9
-Afterpay,,under_the_radar,,,,,,,8
-BSF Solutions,,under_the_radar,,,,,,,8
-Community First Bank,,under_the_radar,,,,,,,8
-Hume Bank,,under_the_radar,,,,,,,8
-Toyota Finance,,under_the_radar,,,,,,,8
-Wagepay,,under_the_radar,,,,,,,8
-City Finance,,under_the_radar,,,,,,,7
-South West Slopes Credit Union,,under_the_radar,,,,,,,7
-Cash Train,,under_the_radar,,,,,,,6
-Police Bank,,under_the_radar,,,,,,,6
-Zip,,under_the_radar,,,,,,,6
-Alex Bank,,under_the_radar,,,,,,,5
-Angle Auto Finance,,under_the_radar,,,,,,,5
-Finance One,,under_the_radar,,,,,,,5
-MoneySpot,,under_the_radar,,,,,,,5
-SocietyOne,,under_the_radar,,,,,,,5
-BCU Bank,,under_the_radar,,,,,,,4
-Cash Direct,,under_the_radar,,,,,,,4
-Credit Union SA,,under_the_radar,,,,,,,4
-MOVE Bank,,under_the_radar,,,,,,,4
-RACV Finance,,under_the_radar,,,,,,,4
-Auswide Bank,,under_the_radar,,,,,,,3
-AutoSwift Finance,,under_the_radar,,,,,,,3
-Bank First,,under_the_radar,,,,,,,3
-BankVic,,under_the_radar,,,,,,,3
-Cash Lab,,under_the_radar,,,,,,,3
-Cash Stop,,under_the_radar,,,,,,,3
-Credit24,,under_the_radar,,,,,,,3
-Humm,,under_the_radar,,,,,,,3
-Klarna,,under_the_radar,,,,,,,3
-Laboratories Credit Union,,under_the_radar,,,,,,,3
-Police Credit Union,,under_the_radar,,,,,,,3
-Qudos Bank,,under_the_radar,,,,,,,3
-Queensland Country Bank,,under_the_radar,,,,,,,3
-"The Mutual Bank, Maitland",,under_the_radar,,,,,,,3
-Australian Alliance Automotive Finance,,under_the_radar,,,,,,,2
-Automotive Financial Services,,under_the_radar,,,,,,,2
-Border Bank,,under_the_radar,,,,,,,2
-CashFaster,,under_the_radar,,,,,,,2
-CashLend,,under_the_radar,,,,,,,2
-ClearCash,,under_the_radar,,,,,,,2
-Dnister Bank,,under_the_radar,,,,,,,2
-EBP Money,,under_the_radar,,,,,,,2
-Good to Go Loans,,under_the_radar,,,,,,,2
-PressPay,,under_the_radar,,,,,,,2
-Quickcash,,under_the_radar,,,,,,,2
-Quickzy Finance,,under_the_radar,,,,,,,2
-Regional Australia Bank,,under_the_radar,,,,,,,2
-Stay Finance,,under_the_radar,,,,,,,2
-The Capricornian,,under_the_radar,,,,,,,2
-Alpha Finance,,under_the_radar,,,,,,,1
-Australian Military Bank,,under_the_radar,,,,,,,1
-Bank of China (Australia),,under_the_radar,,,,,,,1
-Bank of us,,under_the_radar,,,,,,,1
-Bank Orange,,under_the_radar,,,,,,,1
-BMW Financial Services,,under_the_radar,,,,,,,1
-Cash Loan Money Centres,,under_the_radar,,,,,,,1
-CashPal,,under_the_radar,,,,,,,1
-Defence Bank,,under_the_radar,,,,,,,1
-Flash Money,,under_the_radar,,,,,,,1
-Jingle,,under_the_radar,,,,,,,1
-Nissan Financial Services,,under_the_radar,,,,,,,1
-PayPal,,under_the_radar,,,,,,,1
-Spondooli,,under_the_radar,,,,,,,1
-Ume Loans,,under_the_radar,,,,,,,1
-Volkswagen Financial Services,,under_the_radar,,,,,,,1
+company,star_chart_cell,group,crisp_score,consensus,reputation,influence,source,presence,named_in_answers,named_percent,company_page,market,edition,published,updated,credit,source_url,doi,licence
+Commonwealth Bank,AI Famous,leaderboard,54,42,71,47,59,46,371,46.1,https://thirdhemisphere.agency/ai-authority-index/companies/commonwealth-bank-2bd06882,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+NAB,AI Famous,leaderboard,54,50,60,41,82,45,359,44.6,https://thirdhemisphere.agency/ai-authority-index/companies/nab-573aa833,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Westpac,AI Famous,leaderboard,52,50,56,45,72,44,351,43.6,https://thirdhemisphere.agency/ai-authority-index/companies/westpac-ab897298,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+ING,Rising Star,leaderboard,51,32,69,58,78,19,155,19.3,https://thirdhemisphere.agency/ai-authority-index/companies/ing-052d4d93,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Macquarie,Rising Star,leaderboard,48,30,59,58,69,23,185,23.0,https://thirdhemisphere.agency/ai-authority-index/companies/macquarie-d597e31f,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Bendigo Bank,Cult Favourite,leaderboard,49,28,58,60,86,14,112,13.9,https://thirdhemisphere.agency/ai-authority-index/companies/bendigo-bank-85623112,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+NOW Finance,Cult Favourite,leaderboard,48,36,66,52,89,8,62,7.7,https://thirdhemisphere.agency/ai-authority-index/companies/now-finance-98880672,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Plenti,Cult Favourite,leaderboard,48,37,68,46,84,12,96,11.9,https://thirdhemisphere.agency/ai-authority-index/companies/plenti-d840f7b3,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+loans.com.au,Cult Favourite,leaderboard,47,32,59,63,77,5,40,5.0,https://thirdhemisphere.agency/ai-authority-index/companies/loans-com-au-03fba689,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+OurMoneyMarket,Cult Favourite,leaderboard,47,39,69,46,80,9,73,9.1,https://thirdhemisphere.agency/ai-authority-index/companies/ourmoneymarket-b36d3de1,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Harmoney,Cult Favourite,leaderboard,45,41,67,54,51,10,80,9.9,https://thirdhemisphere.agency/ai-authority-index/companies/harmoney-9c7c34d3,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Liberty,Cult Favourite,leaderboard,45,34,65,40,83,13,106,13.2,https://thirdhemisphere.agency/ai-authority-index/companies/liberty-3ecc9393,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+MONEYME,Cult Favourite,leaderboard,43,36,59,47,71,9,72,8.9,https://thirdhemisphere.agency/ai-authority-index/companies/moneyme-7f17888e,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Bankwest,Cult Favourite,leaderboard,42,27,54,57,64,7,57,7.1,https://thirdhemisphere.agency/ai-authority-index/companies/bankwest-4604d6ea,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+People First Bank,Cult Favourite,leaderboard,42,27,54,44,87,5,47,5.8,https://thirdhemisphere.agency/ai-authority-index/companies/people-first-bank-dbf7ee08,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Pepper Money,Cult Favourite,leaderboard,42,36,60,36,79,12,95,11.8,https://thirdhemisphere.agency/ai-authority-index/companies/pepper-money-33be4684,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Bank Australia,Cult Favourite,leaderboard,40,25,54,40,86,5,38,4.7,https://thirdhemisphere.agency/ai-authority-index/companies/bank-australia-2013e7fc,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Wisr,Cult Favourite,leaderboard,38,28,53,31,87,5,38,4.7,https://thirdhemisphere.agency/ai-authority-index/companies/wisr-759ed42e,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Beyond Bank,Cult Favourite,leaderboard,35,22,53,44,51,4,33,4.1,https://thirdhemisphere.agency/ai-authority-index/companies/beyond-bank-a875919e,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Great Southern Bank,Cult Favourite,leaderboard,34,22,51,50,35,4,33,4.1,https://thirdhemisphere.agency/ai-authority-index/companies/great-southern-bank-cff6f57a,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+ANZ,AI Infamous,leaderboard,45,49,42,41,60,41,329,40.9,https://thirdhemisphere.agency/ai-authority-index/companies/anz-8c524b15,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+BOQ,Off the Guest List,leaderboard,39,21,48,47,83,4,35,4.3,https://thirdhemisphere.agency/ai-authority-index/companies/boq-efb62dc6,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Cash Converters,Off the Guest List,leaderboard,39,31,46,46,80,5,42,5.2,https://thirdhemisphere.agency/ai-authority-index/companies/cash-converters-5b5f7551,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+St.George,Off the Guest List,leaderboard,39,25,47,47,74,7,56,7.0,https://thirdhemisphere.agency/ai-authority-index/companies/st-george-7c77a701,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Latitude Financial Services,Off the Guest List,leaderboard,38,36,43,54,52,9,74,9.2,https://thirdhemisphere.agency/ai-authority-index/companies/latitude-financial-services-afaaa5a0,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Nimble,Off the Guest List,leaderboard,36,28,47,47,58,5,40,5.0,https://thirdhemisphere.agency/ai-authority-index/companies/nimble-55596c6c,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Resimac,Off the Guest List,leaderboard,36,33,47,26,86,6,49,6.1,https://thirdhemisphere.agency/ai-authority-index/companies/resimac-80150fcb,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Wallet Wizard,On the line,leaderboard,42,25,50,55,81,4,31,3.9,https://thirdhemisphere.agency/ai-authority-index/companies/wallet-wizard-f83f954f,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Swoosh,,under_the_radar,,,,,,,27,3.4,https://thirdhemisphere.agency/ai-authority-index/companies/swoosh-010cfa1e,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+BankSA,,under_the_radar,,,,,,,26,3.2,https://thirdhemisphere.agency/ai-authority-index/companies/banksa-8f1edbd7,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+IMB,,under_the_radar,,,,,,,26,3.2,https://thirdhemisphere.agency/ai-authority-index/companies/imb-ad6cd3cb,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Newcastle Permanent,,under_the_radar,,,,,,,26,3.2,https://thirdhemisphere.agency/ai-authority-index/companies/newcastle-permanent-968faeda,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Bank of Melbourne,,under_the_radar,,,,,,,23,2.9,https://thirdhemisphere.agency/ai-authority-index/companies/bank-of-melbourne-372c5e68,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Cigno,,under_the_radar,,,,,,,23,2.9,https://thirdhemisphere.agency/ai-authority-index/companies/cigno-4ae3717a,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+American Express,,under_the_radar,,,,,,,22,2.7,https://thirdhemisphere.agency/ai-authority-index/companies/american-express-e5e5a063,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Greater Bank,,under_the_radar,,,,,,,22,2.7,https://thirdhemisphere.agency/ai-authority-index/companies/greater-bank-d6f3bec2,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Teachers Mutual Bank,,under_the_radar,,,,,,,21,2.6,https://thirdhemisphere.agency/ai-authority-index/companies/teachers-mutual-bank-bb2b59b9,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Jacaranda Finance,,under_the_radar,,,,,,,20,2.5,https://thirdhemisphere.agency/ai-authority-index/companies/jacaranda-finance-4e3be42d,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Revolut,,under_the_radar,,,,,,,20,2.5,https://thirdhemisphere.agency/ai-authority-index/companies/revolut-dce9fe18,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Fair Go Finance,,under_the_radar,,,,,,,19,2.4,https://thirdhemisphere.agency/ai-authority-index/companies/fair-go-finance-62deb5c4,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+MoneyPlace,,under_the_radar,,,,,,,17,2.1,https://thirdhemisphere.agency/ai-authority-index/companies/moneyplace-56b3a1ae,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Sunshine Loans,,under_the_radar,,,,,,,17,2.1,https://thirdhemisphere.agency/ai-authority-index/companies/sunshine-loans-47eb0bc2,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Beforepay,,under_the_radar,,,,,,,15,1.9,https://thirdhemisphere.agency/ai-authority-index/companies/beforepay-981a707b,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Money3,,under_the_radar,,,,,,,15,1.9,https://thirdhemisphere.agency/ai-authority-index/companies/money3-0d9dcd48,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Unity Bank,,under_the_radar,,,,,,,15,1.9,https://thirdhemisphere.agency/ai-authority-index/companies/unity-bank-5f4dcb53,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Virgin Money,,under_the_radar,,,,,,,15,1.9,https://thirdhemisphere.agency/ai-authority-index/companies/virgin-money-294764e1,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Firstmac,,under_the_radar,,,,,,,14,1.7,https://thirdhemisphere.agency/ai-authority-index/companies/firstmac-3420820f,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+UniBank,,under_the_radar,,,,,,,12,1.5,https://thirdhemisphere.agency/ai-authority-index/companies/uni-bank-632a202d,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Australian Mutual Bank,,under_the_radar,,,,,,,11,1.4,https://thirdhemisphere.agency/ai-authority-index/companies/australian-mutual-bank-0baeb396,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Fundo,,under_the_radar,,,,,,,10,1.2,https://thirdhemisphere.agency/ai-authority-index/companies/fundo-f1dbb194,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Kogan Money,,under_the_radar,,,,,,,10,1.2,https://thirdhemisphere.agency/ai-authority-index/companies/kogan-money-971492f2,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+MyPayNow,,under_the_radar,,,,,,,10,1.2,https://thirdhemisphere.agency/ai-authority-index/companies/mypaynow-6a355575,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+BankWAW,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/bankwaw-2f7cde41,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+CashnGo,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/cashngo-fddf668d,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Horizon Bank,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/horizon-bank-355e2afd,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+P&N Bank,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/p-and-n-bank-34f5360a,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Rapid Loans,,under_the_radar,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/rapid-loans-5dd6ae2e,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Afterpay,,under_the_radar,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/afterpay-c3b0307d,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+BSF Solutions,,under_the_radar,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/bsf-solutions-1b393382,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Community First Bank,,under_the_radar,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/community-first-bank-637ad717,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Hume Bank,,under_the_radar,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/hume-bank-4731b594,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Toyota Finance,,under_the_radar,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/toyota-finance-53cb69c6,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Wagepay,,under_the_radar,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/wagepay-fd9dad61,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+City Finance,,under_the_radar,,,,,,,7,0.9,https://thirdhemisphere.agency/ai-authority-index/companies/city-finance-00d02a0f,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+South West Slopes Credit Union,,under_the_radar,,,,,,,7,0.9,https://thirdhemisphere.agency/ai-authority-index/companies/south-west-slopes-credit-union-6aecddb6,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Cash Train,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/cash-train-51033b85,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Police Bank,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/police-bank-07b62dd2,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Zip,,under_the_radar,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/zip-1bfd03ef,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Alex Bank,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/alex-bank-0e4767e4,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Angle Auto Finance,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/angle-finance-908f69e6,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Finance One,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/finance-one-16d827db,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+MoneySpot,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/moneyspot-68e57d98,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+SocietyOne,,under_the_radar,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/societyone-8d491011,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+BCU Bank,,under_the_radar,,,,,,,4,0.5,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Cash Direct,,under_the_radar,,,,,,,4,0.5,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Credit Union SA,,under_the_radar,,,,,,,4,0.5,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+MOVE Bank,,under_the_radar,,,,,,,4,0.5,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+RACV Finance,,under_the_radar,,,,,,,4,0.5,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Auswide Bank,,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+AutoSwift Finance,,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Bank First,,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+BankVic,,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Cash Lab,,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Cash Stop,,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Credit24,,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Humm,,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Klarna,,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Laboratories Credit Union,,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Police Credit Union,,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Qudos Bank,,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Queensland Country Bank,,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+"The Mutual Bank, Maitland",,under_the_radar,,,,,,,3,0.4,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Australian Alliance Automotive Finance,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Automotive Financial Services,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Border Bank,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+CashFaster,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+CashLend,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+ClearCash,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Dnister Bank,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+EBP Money,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Good to Go Loans,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+PressPay,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Quickcash,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Quickzy Finance,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Regional Australia Bank,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Stay Finance,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+The Capricornian,,under_the_radar,,,,,,,2,0.2,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Alpha Finance,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Australian Military Bank,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Bank of China (Australia),,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Bank of us,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Bank Orange,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+BMW Financial Services,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Cash Loan Money Centres,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+CashPal,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Defence Bank,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Flash Money,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Jingle,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Nissan Financial Services,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+PayPal,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Spondooli,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Ume Loans,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
+Volkswagen Financial Services,,under_the_radar,,,,,,,1,0.1,,Personal Lending,Edition 1,2026-10-01,2027-01-01,"Third Hemisphere, AI Authority Index™, Personal Lending, Edition 1",https://thirdhemisphere.agency/ai-authority-index/personal-lending,https://doi.org/10.5281/zenodo.23809586,CC BY 4.0
