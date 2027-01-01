@@ -186,6 +186,18 @@ class T(unittest.TestCase):
                     with self.assertRaises(u.Stop): go()
             self.assertEqual([a for a in ran if a[1] == "push"], [("kernels", "push")])
 
+    def test_the_first_notebook_is_repaired_or_left_alone(self):
+        say = lambda kind, text: {"cell_type": kind, "source": text.splitlines(keepends=True), "outputs": ["old"], "execution_count": 3}
+        book = lambda: {"cells": [say("markdown", "# The AI Authority Index™: x\nThe AI Authority Index, x. The edition was published on 19 October 2026.\nMONEYME is a Third Hemisphere client. A CRISP score, a CRISP™ score, crisp_score."),
+            say("code", "x = 1\nassert list(df.columns) == list(COLUMNS), \"The file's columns differ from the README's\"\ny = 2")]}
+        words, code = ["".join(c["source"]) for c in u.repaired(book())["cells"]]
+        self.assertIn("former Third Hemisphere client", words); self.assertIn("on 1 October 2026", words); self.assertEqual(words.count("AI Authority Index™"), 2); self.assertIn("A CRISP™ score, a CRISP™ score, crisp_score", words); self.assertNotIn("™™", words)
+        self.assertIn("set(COLUMNS) <= set(df.columns)", code); self.assertTrue(code.endswith("\ny = 2"))
+        twice = book(); twice["cells"].append(twice["cells"][0])
+        for other in ({"cells": []}, twice):
+            with self.assertRaises(u.Stop): u.repaired(other)
+        with self.assertRaises(SystemExit): u.main(["zenodo", "getting-started", "personal-lending"])
+
     def test_aws_is_read_as_the_public_reads_it_and_written_only_with_the_role(self):
         s = {"folder": "editions/supermarkets/edition-1"}; files = {n: b"1" for n in ("results.csv", "codebook.csv", "README.md")}
         held = {}
