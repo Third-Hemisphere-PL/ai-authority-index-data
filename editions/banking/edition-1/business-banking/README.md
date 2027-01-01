@@ -23,6 +23,7 @@ The published results of Third Hemisphere's AI Authority Index™ for business b
 - `reputation`: Reputation, out of 100.
 - `influence`: Influence, out of 100, printed only for a company scored on all five factors.
 - `source`: Source, out of 100, printed only for a company scored on all five factors.
+- `source_estimated`: Set only where the Source is estimated, because the company's own website was down when we read it: the note the edition page prints beside that Source, saying why and that a reading will replace it once the site is back. An estimated Source is the median Source of this Leaderboard's companies whose own sites we read for the same edition. Empty for every Source read from the company's own site.
 - `presence`: Presence, out of 100.
 - `named_in_answers`: How many of the edition's AI answers named the company.
 - `named_percent`: The same out of every answer the edition read.
@@ -83,7 +84,7 @@ Read from the live source to stay current, and cite it as below.
 
 ## Pro: every market, at full speed
 
-Reading and citing this data is free. Pro gives a key 600 calls a minute, 500,000 a day, whole markets of up to 5,000 companies in one call, and a named contact, by monthly subscription. The licence and the credit stay the same.
+Reading and citing this data is free. Pro gives a key 600 calls a minute, 500,000 a day, whole markets of up to 5,000 companies in one call, every company's results by topic, and a named contact, by monthly subscription. The files here stay free under the licence below. Company results by topic come under their own licence.
 
 See the price and get a key: https://thirdhemisphere.agency/ai-authority-index/data?utm_source=readme&utm_medium=index-data&utm_campaign=pro#pro
 
