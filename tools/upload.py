@@ -234,11 +234,11 @@ REPAIRS = [  # what it says now, and what it should say
 
 
 def repaired(book):
-    """The notebook with each repair made once. A notebook that reads differently is left alone."""
+    """The notebook with each repair made wherever the old words stand. A notebook without them is left alone."""
     for old, new in REPAIRS:
         cells = [c for c in book["cells"] if old in "".join(c["source"])]
-        if len(cells) != 1: raise Stop(f"found in {len(cells)} cells, not one: {old[:60]}")
-        cells[0]["source"] = "".join(cells[0]["source"]).replace(old, new).splitlines(keepends=True)
+        if not cells: raise Stop(f"not in the notebook: {old[:60]}")
+        for c in cells: c["source"] = "".join(c["source"]).replace(old, new).splitlines(keepends=True)
     for c in book["cells"]:
         c["source"] = re.sub(r"(AI Authority Index|\bCRISP)(?![™\w-])", r"\1™", "".join(c["source"])).splitlines(keepends=True)
         if c["cell_type"] == "code": compile("".join(c["source"]), "getting-started", "exec"); c["outputs"] = []; c["execution_count"] = None
