@@ -1,6 +1,6 @@
 ---
 license: cc-by-4.0
-pretty_name: "AI Authority Index: Cyber Security Services, Edition 1 (results)"
+pretty_name: "AI Authority Index™: Cyber Security Services, Edition 1 (results)"
 language:
 - en
 tags:
