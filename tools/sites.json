@@ -26,7 +26,8 @@
   "dataverse": "doi:10.7910/DVN/FNDIXS",
   "kaggle": "jeremyliddle/ai-authority-index-business-banking-edition-1",
   "huggingface": "jjliddle/ai-authority-index-business-banking-edition-1",
-  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote."
+  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote.",
+  "notebook": "Which business banks do AI engines name"
  },
  "construction-software": {
   "slug": "construction-software",
@@ -46,7 +47,8 @@
   "dataverse": "doi:10.7910/DVN/CBU1M4",
   "kaggle": "jeremyliddle/ai-authority-index-personal-banking-edition-1",
   "huggingface": "jjliddle/ai-authority-index-personal-banking-edition-1",
-  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote."
+  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote.",
+  "notebook": "Which banks do AI engines name"
  },
  "cyber-security-services": {
   "slug": "cyber-security-services",
@@ -56,7 +58,8 @@
   "dataverse": "doi:10.7910/DVN/WMCUSN",
   "kaggle": "jeremyliddle/ai-authority-index-cyber-security-services-ed1",
   "huggingface": "jjliddle/ai-authority-index-cyber-security-services-edition-1",
-  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote."
+  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote.",
+  "notebook": "Which cyber security firms do AI engines name"
  },
  "cyber-security-software": {
   "slug": "cyber-security-software",
@@ -66,7 +69,8 @@
   "dataverse": "doi:10.7910/DVN/OTB6KF",
   "kaggle": "jeremyliddle/ai-authority-index-cyber-security-software-ed1",
   "huggingface": "jjliddle/ai-authority-index-cyber-security-software-edition-1",
-  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote."
+  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote.",
+  "notebook": "Which cyber security software do AI engines name"
  },
  "digital-health": {
   "slug": "digital-health",
@@ -84,7 +88,8 @@
   "folder": "editions/higher-education/edition-1",
   "kaggle": "jeremyliddle/ai-authority-index-higher-education-edition-1",
   "huggingface": "jjliddle/ai-authority-index-higher-education-edition-1",
-  "note": "First listing of the edition as published on 31 December 2026."
+  "note": "First listing of the edition as published on 31 December 2026.",
+  "notebook": "Which universities do AI engines name"
  },
  "home-loans": {
   "slug": "home-loans",
@@ -114,7 +119,8 @@
   "dataverse": "doi:10.7910/DVN/P1VSH3",
   "kaggle": "jeremyliddle/ai-authority-index-payments-edition-1",
   "huggingface": "jjliddle/ai-authority-index-payments-edition-1",
-  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote."
+  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote.",
+  "notebook": "Which payments companies do AI engines name"
  },
  "personal-lending": {
   "slug": "personal-lending",
@@ -181,6 +187,7 @@
   "dataverse": "doi:10.7910/DVN/VT2VDG",
   "kaggle": "jeremyliddle/ai-authority-index-supermarkets-edition-1",
   "huggingface": "jjliddle/ai-authority-index-supermarkets-edition-1",
-  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote."
+  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote.",
+  "notebook": "Which supermarkets do AI engines name"
  }
 }

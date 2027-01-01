@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Copy each section's files to one outside data site, and prove they arrived.
 
-    python3 tools/upload.py <site> <key|check|upload|publish-zenodo> <sections|all>
+    python3 tools/upload.py <site> <key|check|upload|notebook|publish-zenodo> <sections|all>
 
 key             reads only: the site accepts the key, and its account owns each record.
 check           reads only: the local files, the live site, and the outside copy.
 upload          sends what differs. On Zenodo it stops at a private draft.
+notebook        puts the section's starter notebook on Kaggle, public, beside its data.
 publish-zenodo  publishes the Zenodo drafts that already hold these exact files.
                 A published Zenodo record cannot be taken back.
 
@@ -25,8 +26,10 @@ LIVE = "https://thirdhemisphere.agency/ai-authority-index"
 # The edge keeps a CSV for an hour, so a file is asked for afresh: what is copied is what the site serves now.
 FRESH = f"?fresh={int(time.time())}"
 DATA = ["results.csv", "topics.csv", "topics-by-engine.csv", "topics-by-source.csv", "quotable-findings.csv"]
-SITES = ("kaggle", "huggingface", "dataverse", "zenodo")
-ACTIONS = ("key", "check", "upload", "publish-zenodo")
+# What each column means, for the sites people download from to study the data. A section gets it when it is next suited.
+EXTRA = ["codebook.csv", "datapackage.json"]
+SITES = ("kaggle", "huggingface", "dataverse", "zenodo", "aws")
+ACTIONS = ("key", "check", "upload", "notebook", "publish-zenodo")
 
 
 class Stop(Exception):
@@ -96,6 +99,11 @@ def section_files(key, s, want):
         b = p.read_bytes()
         if want.get(rel) != sha(b): raise Stop(f"{rel} does not match SHA256SUMS")
         out[name] = b
+    for name in EXTRA:
+        rel = f"{s['folder']}/{name}"
+        if rel in want:
+            out[name] = (ROOT / rel).read_bytes()
+            if want[rel] != sha(out[name]): raise Stop(f"{rel} does not match SHA256SUMS")
     return out
 
 
@@ -141,7 +149,14 @@ def kaggle_words(meta, now):
     names = [l.get("name", "") for l in now.get("licenses") or []]
     if len(names) != 1 or not ("CC BY 4.0" in names[0] or names[0] == "CC-BY-4.0"):
         raise Stop(f"the Kaggle page shows the licence {names}, not CC BY 4.0")
-    return {**meta, "licenses": [{"name": names[0]}], "keywords": now.get("keywords") or []}
+    return {**meta, "licenses": [{"name": names[0]}], "keywords": meta.get("keywords") or now.get("keywords") or []}
+
+
+def kaggle_differs(meta, now, refused=()):
+    """The parts of the page that do not say what the listing says. A tag Kaggle doesn't know is not a difference twice."""
+    out = [f for f in ("title", "subtitle", "userSpecifiedSources") if meta.get(f) and (now.get(f) or "") != meta[f]]
+    if set(meta.get("keywords") or []) - set(now.get("keywords") or []) - set(refused): out.append("keywords")
+    return out
 
 
 def kaggle(key, s, files, want, action):
@@ -154,7 +169,8 @@ def kaggle(key, s, files, want, action):
     extra = sorted(set(have) - set(data))
     if extra: yield f"files only on Kaggle, which a new version would leave out: {extra}"
     about = {} if s.get("new") else kaggle_about(s["kaggle"])
-    words = [f for f in ("title", "subtitle") if not s.get("new") and about.get(f) != meta[f]]
+    words = [] if s.get("new") else kaggle_differs(meta, about)
+    cover = ROOT / f"listings/{key}/cover.png"
     if about: yield f"the page's licence is {[l.get('name') for l in about.get('licenses') or []]}; words that differ: {words}"
     if action == "check": return
     with tempfile.TemporaryDirectory() as d:
@@ -173,9 +189,59 @@ def kaggle(key, s, files, want, action):
     if words:
         with tempfile.TemporaryDirectory() as d:
             (pathlib.Path(d) / "dataset-metadata.json").write_text(json.dumps(kaggle_words(meta, about), ensure_ascii=False), "utf-8")
+            if cover.exists(): (pathlib.Path(d) / "dataset-cover-image.png").write_bytes(listing(key, "cover.png", want))
             kaggle_run("datasets", "metadata", s["kaggle"], "--update", "-p", d)
-        now = kaggle_about(s["kaggle"]); left = [f for f in words if now.get(f) != meta[f]]
+        now = kaggle_about(s["kaggle"]); kept = set(now.get("keywords") or [])
+        refused = set(meta.get("keywords") or []) - kept if kept else ()
+        if refused: yield f"tags Kaggle doesn't know, left off: {sorted(refused)}"
+        left = kaggle_differs(meta, now, refused)
         yield f"the page's words are changed: {words}" if not left else f"the page still shows its old words: {left}"
+
+
+def kaggle_notebook(key, s, files, want):
+    """One public notebook beside the data. Kaggle runs it, and it is only called done once that run has finished."""
+    token("KAGGLE_API_TOKEN")
+    title = s["notebook"]; ref = s["kaggle"].split("/")[0] + "/" + title.lower().replace(" ", "-")
+    with tempfile.TemporaryDirectory() as d:
+        (pathlib.Path(d) / "notebook.ipynb").write_bytes(listing(key, "notebook.ipynb", want))
+        (pathlib.Path(d) / "kernel-metadata.json").write_text(json.dumps({"id": ref, "title": title, "code_file": "notebook.ipynb", "language": "python", "kernel_type": "notebook",
+            "is_private": "false", "enable_gpu": "false", "enable_internet": "false", "dataset_sources": [s["kaggle"]], "competition_sources": [], "kernel_sources": []}), "utf-8")
+        yield kaggle_run("kernels", "push", "-p", d).strip().splitlines()[-1]
+    for _ in range(30):
+        time.sleep(20)
+        said = kaggle_run("kernels", "status", ref).strip().lower()
+        if "complete" in said: yield f"the notebook ran to its end on Kaggle: {ref}"; return
+        if "error" in said or "cancel" in said: raise Stop(f"the notebook did not finish: {said[-200:]}")
+    raise Stop("Kaggle has not finished running the notebook; look again later")
+
+
+# --- AWS -------------------------------------------------------------------
+
+BUCKET = "third-hemisphere-ai-authority-index"
+TYPES = {".csv": "text/csv; charset=utf-8", ".json": "application/json; charset=utf-8", ".md": "text/markdown; charset=utf-8"}
+
+
+def aws(key, s, files, want, action):
+    """The public bucket. It is read as anyone would read it, and written with a role that can only add these files."""
+    def read(path):
+        try: return call("GET", f"https://{BUCKET}.s3.amazonaws.com/{urllib.parse.quote(path)}{FRESH}")
+        except Stop as e:
+            if " 404:" in str(e) or " 403:" in str(e): return None
+            raise
+    send = {f"{s['folder']}/{n}": b for n, b in files.items() if n != "README.md"}
+    send[f"{s['folder']}/README.md"] = (ROOT / s["folder"] / "README.md").read_bytes()
+    todo = [p for p in send if read(p) != send[p]]
+    yield f"{len(todo)} of {len(send)} files differ from the AWS copy: {[p.rsplit('/', 1)[1] for p in todo]}"
+    if action == "check" or not todo: return
+    if not os.environ.get("AWS_ROLE_ARN"): raise Stop("the AWS role is not set up yet: see tools/aws-upload-role.yml")
+    with tempfile.TemporaryDirectory() as d:
+        for p in todo:
+            f = pathlib.Path(d) / "file"; f.write_bytes(send[p])
+            r = subprocess.run(["aws", "s3api", "put-object", "--bucket", BUCKET, "--key", p, "--body", str(f), "--content-type", TYPES[pathlib.Path(p).suffix]], capture_output=True, text=True, timeout=120)
+            if r.returncode: raise Stop(f"AWS refused {p}: {r.stderr.strip()[-200:]}")
+    wrong = [p for p in send if read(p) != send[p]]
+    if wrong: raise Stop(f"AWS does not serve what was sent: {wrong}")
+    yield "every file read back from AWS, byte for byte"
 
 
 # --- Hugging Face ----------------------------------------------------------
@@ -233,7 +299,7 @@ def dataverse(key, s, files, want, action):
         s = {**s, "dataverse": made["data"]["persistentId"]}
         yield f"made a draft dataset, {s['dataverse']}: add it to tools/sites.json before running again"
     pid = "persistentId=" + urllib.parse.quote(s["dataverse"], safe="")
-    send = {**{n: files[n] for n in DATA}, "README.md": files["README.md"]}
+    send = {**{n: files[n] for n in DATA}, "README.md": files["README.md"], **{n: files[n] for n in EXTRA[:1] if n in files}}
 
     def state(version=":latest"):
         v = get_json(f"{DV}/datasets/:persistentId/versions/{version}?{pid}", h)["data"]
@@ -275,7 +341,7 @@ ZN = "https://zenodo.org/api"
 def zenodo(key, s, files, want, action):
     h = {"Authorization": f"Bearer {token('ZENODO_TOKEN')}"}
     hj = {**h, "Content-Type": "application/json"}
-    send = {**{n: files[n] for n in DATA}, "README.md": files["README.md"]}
+    send = {**{n: files[n] for n in DATA}, "README.md": files["README.md"], **{n: files[n] for n in EXTRA[:1] if n in files}}
     meta = json.loads(listing(key, "zenodo.json", want))["metadata"]
     ours = [d for d in get_json(f"{ZN}/deposit/depositions?size=100&all_versions=false", h) if (d.get("title") or "").strip() == meta["title"] or str(d.get("conceptrecid")) == s.get("zenodo", "-")]
     drafts = [d for d in ours if not d.get("submitted")]
@@ -321,6 +387,15 @@ def zenodo(key, s, files, want, action):
 
 # --- the key ---------------------------------------------------------------
 
+def prove_aws():
+    call("GET", f"https://{BUCKET}.s3.amazonaws.com/README.md")
+    yield "the public bucket answers"
+    if not os.environ.get("AWS_ROLE_ARN"): raise Stop("the AWS role is not set up yet: see tools/aws-upload-role.yml")
+    r = subprocess.run(["aws", "sts", "get-caller-identity", "--query", "Arn", "--output", "text"], capture_output=True, text=True, timeout=60)
+    if r.returncode: raise Stop(f"AWS refused the role: {r.stderr.strip()[-200:]}")
+    yield "AWS accepts the role"
+
+
 def prove(site, known):
     """The site accepts the key, and its account may change every record the files belong to. Reads only, and prints no key and no address."""
     held = {k: s for k, s in known.items() if s.get(site) and not s.get("new")}
@@ -360,6 +435,7 @@ def main(argv):
     if len(argv) != 3 or argv[0] not in SITES or argv[1] not in ACTIONS: raise SystemExit(__doc__)
     site, action, chosen = argv
     if action == "publish-zenodo" and site != "zenodo": raise SystemExit("publish-zenodo is for zenodo only")
+    if action == "notebook" and site != "kaggle": raise SystemExit("notebook is for kaggle only")
     known = json.loads((ROOT / "tools/sites.json").read_text())
     keys = list(known) if chosen.strip() == "all" else [k.strip() for k in chosen.split(",") if k.strip()]
     unknown = [k for k in keys if k not in known]
@@ -368,7 +444,7 @@ def main(argv):
     if action == "publish-zenodo" and chosen.strip() == "all": raise SystemExit("Name the sections to publish on Zenodo.")
     if action == "key":
         try:
-            for line in prove(site, {k: known[k] for k in keys}): print(line)
+            for line in prove_aws() if site == "aws" else prove(site, {k: known[k] for k in keys}): print(line)
         except Stop as e: print(f"STOPPED: {e}"); return 1
         return 0
     want, failed = sums(), []
@@ -380,7 +456,7 @@ def main(argv):
             files = section_files(key, s, want)
             same_as_live(s, files)
             print("  the files are the ones the live site serves")
-            for line in globals()[site](key, s, files, want, action): print(f"  {line}")
+            for line in kaggle_notebook(key, s, files, want) if action == "notebook" else globals()[site](key, s, files, want, action): print(f"  {line}")
         except Stop as e: failed.append(key); print(f"  STOPPED: {e}")
     print(f"\n{len(keys) - len(failed)} of {len(keys)} sections finished" + (f"; stopped: {', '.join(failed)}" if failed else ""))
     return 1 if failed else 0

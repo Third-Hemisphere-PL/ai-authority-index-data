@@ -28,7 +28,21 @@ Every edition is published under CC BY 4.0. You may share and adapt the data for
 | Home Loans | Edition 1 | First published on 2 November 2026, updated 12 November 2026 | [results.csv](editions/home-loans/edition-1/results.csv) | [10.5281/zenodo.24146507](https://doi.org/10.5281/zenodo.24146507) | [thirdhemisphere.agency/ai-authority-index/home-loans](https://thirdhemisphere.agency/ai-authority-index/home-loans) |
 | Personal Lending | Edition 1 | First published on 1 October 2026, updated 4 November 2026 | [results.csv](editions/personal-lending/edition-1/results.csv) | [10.5281/zenodo.23809586](https://doi.org/10.5281/zenodo.23809586) | [thirdhemisphere.agency/ai-authority-index/personal-lending](https://thirdhemisphere.agency/ai-authority-index/personal-lending) |
 
-Each edition folder has its own README describing every column.
+Each edition folder has its own README describing every column. Editions updated since 31 December 2026 also carry a `codebook.csv`, and a `datapackage.json` that software can read.
+
+## Start here
+
+With Python and nothing to install:
+
+```python
+import csv, io, urllib.request
+
+url = "https://raw.githubusercontent.com/Third-Hemisphere-PL/ai-authority-index-data/main/editions/supermarkets/edition-1/results.csv"
+companies = list(csv.DictReader(io.TextIOWrapper(urllib.request.urlopen(url), "utf-8-sig")))
+print(companies[0]["company"], companies[0]["crisp_score"], "|", companies[0]["credit"])
+```
+
+More in [examples](examples): R, SQL across markets, the live API, and an AI assistant. What changed and when is in [CHANGELOG.md](CHANGELOG.md).
 
 
 ## Pro

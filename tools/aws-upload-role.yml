@@ -1,0 +1,49 @@
+# Lets this repository's upload job add files to the public data bucket, and nothing else.
+#
+# A person signed in to the AWS account that owns the bucket creates this stack once:
+# CloudFormation, Create stack, Upload a template file. It makes no key and holds no secret.
+# Its output, RoleArn, goes in this repository's Actions variables as AWS_ROLE_ARN.
+AWSTemplateFormatVersion: "2010-09-09"
+Description: AI Authority Index open data. Lets one GitHub repository's main branch add files to the public bucket.
+Parameters:
+  Bucket:
+    Type: String
+    Default: third-hemisphere-ai-authority-index
+  Repository:
+    Type: String
+    Default: Third-Hemisphere-PL/ai-authority-index-data
+Resources:
+  GitHub:
+    Type: AWS::IAM::OIDCProvider
+    Properties:
+      Url: https://token.actions.githubusercontent.com
+      ClientIdList: [sts.amazonaws.com]
+  UploadRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: ai-authority-index-data-upload
+      MaxSessionDuration: 3600
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Federated: !Ref GitHub }
+            Action: sts:AssumeRoleWithWebIdentity
+            Condition:
+              StringEquals:
+                token.actions.githubusercontent.com:aud: sts.amazonaws.com
+                token.actions.githubusercontent.com:sub: !Sub "repo:${Repository}:ref:refs/heads/main"
+      Policies:
+        - PolicyName: add-public-data-files
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: s3:PutObject
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:s3:::${Bucket}/editions/*"
+                  - !Sub "arn:${AWS::Partition}:s3:::${Bucket}/all-markets/*"
+Outputs:
+  RoleArn:
+    Description: Put this in the repository's Actions variables as AWS_ROLE_ARN
+    Value: !GetAtt UploadRole.Arn

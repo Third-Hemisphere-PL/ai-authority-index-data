@@ -3,6 +3,7 @@ import base64, json, os, sys, unittest
 from unittest import mock
 sys.path.insert(0, os.path.dirname(__file__)); sys.dont_write_bytecode = True
 import fetch as f
+import suit
 import upload as u
 
 FILES = {**{n: n.encode() for n in u.DATA}, "README.md": b"words"}
@@ -160,6 +161,63 @@ class T(unittest.TestCase):
              mock.patch.object(u, "kaggle_about", lambda r: {"title": "Old", "subtitle": "Same", "licenses": [{"name": long}]}), mock.patch.object(u.time, "sleep", lambda n: None):
             list(u.kaggle("x", {**S, "kaggle": "me/x", "note": "n"}, files, {}, "upload"))
         self.assertEqual(order, ["read", "files", "read", "read", "words"])
+
+    def test_kaggle_sends_tags_and_source_once_and_forgets_a_tag_kaggle_refused(self):
+        meta = {"title": "T", "subtitle": "S", "userSpecifiedSources": "from", "keywords": ["business", "made up"], "licenses": [{"name": "CC-BY-4.0"}]}
+        now = {"title": "T", "subtitle": "S", "licenses": [{"name": "CC-BY-4.0"}]}
+        self.assertEqual(u.kaggle_differs(meta, now), ["userSpecifiedSources", "keywords"])
+        now = {**now, "userSpecifiedSources": "from", "keywords": ["business"]}
+        self.assertEqual(u.kaggle_differs(meta, now), ["keywords"])
+        self.assertEqual(u.kaggle_differs(meta, now, {"made up"}), [])
+        self.assertEqual(u.kaggle_words(meta, now)["keywords"], ["business", "made up"])
+
+    def test_a_notebook_is_done_only_when_kaggle_has_run_it(self):
+        for end, fine in (("complete", True), ("error", False)):
+            ran = []
+            def fake(*a):
+                ran.append(a[:2])
+                if a[1] == "push":
+                    m = json.load(open(os.path.join(a[3], "kernel-metadata.json"))); self.assertEqual(m["id"], "me/which-banks-do-ai-engines-name"); self.assertEqual(m["dataset_sources"], ["me/x"]); self.assertEqual(m["is_private"], "false")
+                return f"status {end}"
+            with mock.patch.object(u, "kaggle_run", fake), mock.patch.object(u, "token", lambda n: "SECRET"), mock.patch.object(u, "listing", lambda *a: b"{}"), mock.patch.object(u.time, "sleep", lambda n: None):
+                go = lambda: list(u.kaggle_notebook("x", {"kaggle": "me/x", "notebook": "Which banks do AI engines name"}, {}, {}))
+                if fine: self.assertIn("ran to its end", go()[-1])
+                else:
+                    with self.assertRaises(u.Stop): go()
+            self.assertEqual([a for a in ran if a[1] == "push"], [("kernels", "push")])
+
+    def test_aws_is_read_as_the_public_reads_it_and_written_only_with_the_role(self):
+        s = {"folder": "editions/supermarkets/edition-1"}; files = {n: b"1" for n in ("results.csv", "codebook.csv", "README.md")}
+        held = {}
+        def read(method, url, **k):
+            self.assertEqual(method, "GET"); p = url.split(".com/")[1].split("?")[0]
+            if p not in held: raise u.Stop("GET x answered 404: no")
+            return held[p]
+        def put(cmd, **k):
+            held[cmd[cmd.index("--key") + 1]] = open(cmd[cmd.index("--body") + 1], "rb").read(); return mock.Mock(returncode=0)
+        with mock.patch.object(u, "call", read), mock.patch.object(u.subprocess, "run", put), mock.patch.dict(os.environ, {"AWS_ROLE_ARN": ""}):
+            self.assertIn("3 of 3", list(u.aws("x", s, files, {}, "check"))[0]); self.assertEqual(held, {})
+            with self.assertRaises(u.Stop): list(u.aws("x", s, files, {}, "upload"))
+            os.environ["AWS_ROLE_ARN"] = "arn"
+            self.assertIn("read back", list(u.aws("x", s, files, {}, "upload"))[-1])
+        self.assertEqual(held["editions/supermarkets/edition-1/results.csv"], b"1"); self.assertEqual(len(held), 3)
+
+    def test_suiting_twice_changes_nothing_and_names_every_column(self):
+        known = json.loads((u.ROOT / "tools/sites.json").read_text())
+        for key, s in known.items():
+            words = u.ROOT / "listings" / key
+            if not (words / "notebook.ipynb").exists(): continue
+            meta = json.loads((words / "kaggle.json").read_text("utf-8")); first = suit.rows((u.ROOT / s["folder"] / "results.csv").read_bytes())[0]
+            card = (words / "huggingface.md").read_text("utf-8")
+            self.assertEqual(suit.put(card, suit.load_it(s["huggingface"], first), "## Always current: the live data"), card)
+            self.assertEqual(suit.codebook(meta).encode(), (u.ROOT / s["folder"] / "codebook.csv").read_bytes())
+            self.assertLessEqual(len(s["notebook"]), 50)
+            book = json.loads((words / "notebook.ipynb").read_text("utf-8"))
+            for c in book["cells"]:
+                if c["cell_type"] == "code": compile("".join(c["source"]), key, "exec"); self.assertEqual(c["outputs"], [])
+            for n in u.DATA:
+                described = [f["name"] for f in next(r for r in meta["resources"] if r["path"] == n)["schema"]["fields"]]
+                self.assertEqual(described, list(suit.rows((u.ROOT / s["folder"] / n).read_bytes())[0]))
 
     def test_all_is_refused_for_the_permanent_step(self):
         with self.assertRaises(SystemExit): u.main(["zenodo", "publish-zenodo", "all"])

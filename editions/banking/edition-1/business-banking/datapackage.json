@@ -1,0 +1,548 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "ai-authority-index-business-banking-edition-1",
+  "title": "AI Authority Index™: Business Banking, Edition 1 (results)",
+  "homepage": "https://thirdhemisphere.agency/ai-authority-index/business-banking",
+  "version": "2026-12-31",
+  "id": "https://doi.org/10.5281/zenodo.24146522",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Third Hemisphere",
+      "path": "https://thirdhemisphere.agency/",
+      "roles": [
+        "publisher"
+      ]
+    },
+    {
+      "title": "Jeremy Liddle",
+      "path": "https://thirdhemisphere.agency/ai-authority-index/author",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "results",
+      "path": "results.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "The published results of Third Hemisphere's AI Authority Index™ for business banking, Edition 1, published on 3 November 2026 and updated on 31 December 2026. Each row is a company the edition names: every company on its Leaderboard, with the Star Chart cell it sits in, its CRISP™ score, and the readings the edition page prints for it, and every company Under the Radar, with the answers that named it. All are read from 830 AI answers from ChatGPT, Claude, Copilot, Gemini, and Perplexity. The full edition, with what each cell means, is at https://thirdhemisphere.agency/ai-authority-index/business-banking.",
+      "schema": {
+        "fields": [
+          {
+            "name": "company",
+            "type": "string",
+            "description": "The company's name, as the edition page prints it."
+          },
+          {
+            "name": "star_chart_cell",
+            "type": "string",
+            "description": "The Star Chart cell the edition places the company in; empty for a company Under the Radar the Star Chart does not place."
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "\"leaderboard\" for a company on the Leaderboard: named in enough answers to be scored on all five factors, with a CRISP™ score. \"under_the_radar\" for a company the engines named too rarely to score, listed with the answers that named it and no CRISP™ score."
+          },
+          {
+            "name": "crisp_score",
+            "type": "number",
+            "description": "The CRISP™ score out of 100, printed only for a company scored on all five factors; empty otherwise."
+          },
+          {
+            "name": "consensus",
+            "type": "number",
+            "description": "Consensus, out of 100, where the edition prints it."
+          },
+          {
+            "name": "reputation",
+            "type": "number",
+            "description": "Reputation, out of 100."
+          },
+          {
+            "name": "influence",
+            "type": "number",
+            "description": "Influence, out of 100, printed only for a company scored on all five factors."
+          },
+          {
+            "name": "source",
+            "type": "number",
+            "description": "Source, out of 100, printed only for a company scored on all five factors."
+          },
+          {
+            "name": "presence",
+            "type": "number",
+            "description": "Presence, out of 100."
+          },
+          {
+            "name": "named_in_answers",
+            "type": "integer",
+            "description": "How many of the edition's AI answers named the company."
+          },
+          {
+            "name": "named_percent",
+            "type": "number",
+            "description": "The same out of every answer the edition read."
+          },
+          {
+            "name": "company_page",
+            "type": "string",
+            "description": "The company's own page on the AI Authority Index™; empty where it has none."
+          },
+          {
+            "name": "market",
+            "type": "string",
+            "description": "The market the edition measured."
+          },
+          {
+            "name": "edition",
+            "type": "string",
+            "description": "The edition."
+          },
+          {
+            "name": "published",
+            "type": "date",
+            "description": "The day the edition was published, in Sydney."
+          },
+          {
+            "name": "updated",
+            "type": "date",
+            "description": "The day it was last updated, in Sydney; empty when it has not been."
+          },
+          {
+            "name": "credit",
+            "type": "string",
+            "description": "The credit to print beside any figure you use."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "The page to link the credit to."
+          },
+          {
+            "name": "doi",
+            "type": "string",
+            "description": "The dataset's DOI link, for an academic citation; empty until the edition has one."
+          },
+          {
+            "name": "licence",
+            "type": "string",
+            "description": "The licence the data is under."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "topics",
+      "path": "topics.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "What the answers did on each topic, and the company they named most.",
+      "schema": {
+        "fields": [
+          {
+            "name": "topic_group",
+            "type": "string",
+            "description": "The kind of topic: a product, what buyers look for, who is buying, what buyers worry about, or a buying step."
+          },
+          {
+            "name": "topic",
+            "type": "string",
+            "description": "The topic the questions were about."
+          },
+          {
+            "name": "question_side",
+            "type": "string",
+            "description": "\"what to choose\", or \"what to avoid\" on a topic buyers worry about."
+          },
+          {
+            "name": "answers",
+            "type": "integer",
+            "description": "How many answers were read on the topic. Read every percentage beside it: on ten answers, one answer is 10 percent."
+          },
+          {
+            "name": "answers_naming_a_company",
+            "type": "integer",
+            "description": "How many of them named at least one company the edition lists."
+          },
+          {
+            "name": "answers_naming_a_company_percent",
+            "type": "number",
+            "description": "The same out of every answer on the topic."
+          },
+          {
+            "name": "answers_recommending_a_company",
+            "type": "integer",
+            "description": "How many recommended at least one. Empty on what buyers worry about, where being named is no recommendation."
+          },
+          {
+            "name": "companies_named",
+            "type": "integer",
+            "description": "How many different companies they named."
+          },
+          {
+            "name": "companies_named_per_answer",
+            "type": "number",
+            "description": "Companies named in an answer, on average, counting answers that named none."
+          },
+          {
+            "name": "most_named_company",
+            "type": "string",
+            "description": "The company named in the most answers on the topic, or every company level on that count. Empty on what buyers worry about, where no company is named, and on an edition last updated before 31 December 2026."
+          },
+          {
+            "name": "most_named_company_answers",
+            "type": "integer",
+            "description": "How many answers named it."
+          },
+          {
+            "name": "most_named_company_percent",
+            "type": "number",
+            "description": "The same out of every answer on the topic."
+          },
+          {
+            "name": "market",
+            "type": "string",
+            "description": "The market the edition measured."
+          },
+          {
+            "name": "edition",
+            "type": "string",
+            "description": "The edition."
+          },
+          {
+            "name": "published",
+            "type": "date",
+            "description": "The day the edition was published, in Sydney."
+          },
+          {
+            "name": "updated",
+            "type": "date",
+            "description": "The day it was last updated, in Sydney; empty when it has not been."
+          },
+          {
+            "name": "credit",
+            "type": "string",
+            "description": "The credit to print beside any figure you use."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "The page to link the credit to."
+          },
+          {
+            "name": "doi",
+            "type": "string",
+            "description": "The dataset's DOI link, for an academic citation; empty until the edition has one."
+          },
+          {
+            "name": "licence",
+            "type": "string",
+            "description": "The licence the data is under."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "topics-by-engine",
+      "path": "topics-by-engine.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "The same counts for each AI engine.",
+      "schema": {
+        "fields": [
+          {
+            "name": "topic_group",
+            "type": "string",
+            "description": "The kind of topic: a product, what buyers look for, who is buying, what buyers worry about, or a buying step."
+          },
+          {
+            "name": "topic",
+            "type": "string",
+            "description": "The topic the questions were about."
+          },
+          {
+            "name": "question_side",
+            "type": "string",
+            "description": "\"what to choose\", or \"what to avoid\" on a topic buyers worry about."
+          },
+          {
+            "name": "engine",
+            "type": "string",
+            "description": "In topics-by-engine.csv, the AI engine."
+          },
+          {
+            "name": "answers",
+            "type": "integer",
+            "description": "How many answers were read on the topic. Read every percentage beside it: on ten answers, one answer is 10 percent."
+          },
+          {
+            "name": "answers_naming_a_company",
+            "type": "integer",
+            "description": "How many of them named at least one company the edition lists."
+          },
+          {
+            "name": "answers_naming_a_company_percent",
+            "type": "number",
+            "description": "The same out of every answer on the topic."
+          },
+          {
+            "name": "answers_recommending_a_company",
+            "type": "integer",
+            "description": "How many recommended at least one. Empty on what buyers worry about, where being named is no recommendation."
+          },
+          {
+            "name": "companies_named",
+            "type": "integer",
+            "description": "How many different companies they named."
+          },
+          {
+            "name": "companies_named_per_answer",
+            "type": "number",
+            "description": "Companies named in an answer, on average, counting answers that named none."
+          },
+          {
+            "name": "market",
+            "type": "string",
+            "description": "The market the edition measured."
+          },
+          {
+            "name": "edition",
+            "type": "string",
+            "description": "The edition."
+          },
+          {
+            "name": "published",
+            "type": "date",
+            "description": "The day the edition was published, in Sydney."
+          },
+          {
+            "name": "updated",
+            "type": "date",
+            "description": "The day it was last updated, in Sydney; empty when it has not been."
+          },
+          {
+            "name": "credit",
+            "type": "string",
+            "description": "The credit to print beside any figure you use."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "The page to link the credit to."
+          },
+          {
+            "name": "doi",
+            "type": "string",
+            "description": "The dataset's DOI link, for an academic citation; empty until the edition has one."
+          },
+          {
+            "name": "licence",
+            "type": "string",
+            "description": "The licence the data is under."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "topics-by-source",
+      "path": "topics-by-source.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "The comparison sites, media, and public bodies cited on each topic.",
+      "schema": {
+        "fields": [
+          {
+            "name": "topic_group",
+            "type": "string",
+            "description": "The kind of topic: a product, what buyers look for, who is buying, what buyers worry about, or a buying step."
+          },
+          {
+            "name": "topic",
+            "type": "string",
+            "description": "The topic the questions were about."
+          },
+          {
+            "name": "question_side",
+            "type": "string",
+            "description": "\"what to choose\", or \"what to avoid\" on a topic buyers worry about."
+          },
+          {
+            "name": "website",
+            "type": "string",
+            "description": "In topics-by-source.csv, a comparison site, media outlet, or public body the answers cited. Any other website is left out."
+          },
+          {
+            "name": "website_kind",
+            "type": "string",
+            "description": "In topics-by-source.csv, whether the website is a public body's, or a comparison, review, or media site."
+          },
+          {
+            "name": "cited_in_answers",
+            "type": "integer",
+            "description": "In topics-by-source.csv, how many answers on the topic cited the website."
+          },
+          {
+            "name": "answers",
+            "type": "integer",
+            "description": "How many answers were read on the topic. Read every percentage beside it: on ten answers, one answer is 10 percent."
+          },
+          {
+            "name": "cited_percent",
+            "type": "number",
+            "description": "The same out of every answer on the topic."
+          },
+          {
+            "name": "market",
+            "type": "string",
+            "description": "The market the edition measured."
+          },
+          {
+            "name": "edition",
+            "type": "string",
+            "description": "The edition."
+          },
+          {
+            "name": "published",
+            "type": "date",
+            "description": "The day the edition was published, in Sydney."
+          },
+          {
+            "name": "updated",
+            "type": "date",
+            "description": "The day it was last updated, in Sydney; empty when it has not been."
+          },
+          {
+            "name": "credit",
+            "type": "string",
+            "description": "The credit to print beside any figure you use."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "The page to link the credit to."
+          },
+          {
+            "name": "doi",
+            "type": "string",
+            "description": "The dataset's DOI link, for an academic citation; empty until the edition has one."
+          },
+          {
+            "name": "licence",
+            "type": "string",
+            "description": "The licence the data is under."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "quotable-findings",
+      "path": "quotable-findings.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One sentence for each topic, with its credit and link.",
+      "schema": {
+        "fields": [
+          {
+            "name": "topic_group",
+            "type": "string",
+            "description": "The kind of topic: a product, what buyers look for, who is buying, what buyers worry about, or a buying step."
+          },
+          {
+            "name": "topic",
+            "type": "string",
+            "description": "The topic the questions were about."
+          },
+          {
+            "name": "question_side",
+            "type": "string",
+            "description": "\"what to choose\", or \"what to avoid\" on a topic buyers worry about."
+          },
+          {
+            "name": "finding",
+            "type": "string",
+            "description": "In quotable-findings.csv, one sentence on the topic, ready to quote with its credit."
+          },
+          {
+            "name": "quote_with_credit",
+            "type": "string",
+            "description": "The sentence with its credit and link, ready to paste."
+          },
+          {
+            "name": "market",
+            "type": "string",
+            "description": "The market the edition measured."
+          },
+          {
+            "name": "edition",
+            "type": "string",
+            "description": "The edition."
+          },
+          {
+            "name": "published",
+            "type": "date",
+            "description": "The day the edition was published, in Sydney."
+          },
+          {
+            "name": "updated",
+            "type": "date",
+            "description": "The day it was last updated, in Sydney; empty when it has not been."
+          },
+          {
+            "name": "credit",
+            "type": "string",
+            "description": "The credit to print beside any figure you use."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "The page to link the credit to."
+          },
+          {
+            "name": "doi",
+            "type": "string",
+            "description": "The dataset's DOI link, for an academic citation; empty until the edition has one."
+          },
+          {
+            "name": "licence",
+            "type": "string",
+            "description": "The licence the data is under."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}
