@@ -11,7 +11,8 @@ Parameters:
     Default: third-hemisphere-ai-authority-index
   Repository:
     Type: String
-    Default: Third-Hemisphere-PL/ai-authority-index-data
+    # GitHub names a repository made after 15 July 2026 with its permanent ids, so no later owner of the name can use the role.
+    Default: Third-Hemisphere-PL@298154703/ai-authority-index-data@1439877072
 Resources:
   GitHub:
     Type: AWS::IAM::OIDCProvider
