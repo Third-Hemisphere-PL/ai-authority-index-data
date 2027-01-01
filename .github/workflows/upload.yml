@@ -13,11 +13,11 @@ on:
         required: true
         options: [kaggle, huggingface, dataverse, zenodo, aws]
       action:
-        description: "key and check change nothing. upload sends the files. notebook is for Kaggle. publish-zenodo is permanent."
+        description: "key and check change nothing. upload sends the files. notebook and getting-started are for Kaggle. publish-zenodo is permanent."
         type: choice
         required: true
         default: key
-        options: [key, check, upload, notebook, publish-zenodo]
+        options: [key, check, upload, notebook, getting-started, publish-zenodo]
       sections:
         description: "Sections, separated by commas, or all"
         type: string

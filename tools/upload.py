@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Copy each section's files to one outside data site, and prove they arrived.
 
-    python3 tools/upload.py <site> <key|check|upload|notebook|publish-zenodo> <sections|all>
+    python3 tools/upload.py <site> <key|check|upload|notebook|getting-started|publish-zenodo> <sections|all>
 
 key             reads only: the site accepts the key, and its account owns each record.
 check           reads only: the local files, the live site, and the outside copy.
 upload          sends what differs. On Zenodo it stops at a private draft.
 notebook        puts the section's starter notebook on Kaggle, public, beside its data.
+getting-started repairs the first notebook on Kaggle, which was made before the
+                files had their extra columns.
 publish-zenodo  publishes the Zenodo drafts that already hold these exact files.
                 A published Zenodo record cannot be taken back.
 
@@ -18,7 +20,7 @@ The files come from this repository: editions/<folder>/ holds the public files,
 and listings/<section>/ holds the words each site shows. tools/sites.json names
 the record each section already has. SHA256SUMS is what the files must be.
 """
-import base64, hashlib, json, os, pathlib, subprocess, sys, tempfile, time
+import base64, hashlib, json, os, pathlib, re, subprocess, sys, tempfile, time
 import urllib.error, urllib.parse, urllib.request, uuid
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -29,7 +31,7 @@ DATA = ["results.csv", "topics.csv", "topics-by-engine.csv", "topics-by-source.c
 # What each column means, for the sites people download from to study the data. A section gets it when it is next suited.
 EXTRA = ["codebook.csv", "datapackage.json"]
 SITES = ("kaggle", "huggingface", "dataverse", "zenodo", "aws")
-ACTIONS = ("key", "check", "upload", "notebook", "publish-zenodo")
+ACTIONS = ("key", "check", "upload", "notebook", "getting-started", "publish-zenodo")
 
 
 class Stop(Exception):
@@ -209,12 +211,51 @@ def kaggle_notebook(key, s, files, want):
         (pathlib.Path(d) / "kernel-metadata.json").write_text(json.dumps({"id": ref, "title": title, "code_file": "notebook.ipynb", "language": "python", "kernel_type": "notebook",
             "is_private": "false", "enable_gpu": "false", "enable_internet": "false", "dataset_sources": [s["kaggle"]], "competition_sources": [], "kernel_sources": []}), "utf-8")
         yield kaggle_run("kernels", "push", "-p", d).strip().splitlines()[-1]
+    yield from kaggle_finished(ref)
+
+
+def kaggle_finished(ref):
     for _ in range(30):
         time.sleep(20)
         said = kaggle_run("kernels", "status", ref).strip().lower()
         if "complete" in said: yield f"the notebook ran to its end on Kaggle: {ref}"; return
         if "error" in said or "cancel" in said: raise Stop(f"the notebook did not finish: {said[-200:]}")
     raise Stop("Kaggle has not finished running the notebook; look again later")
+
+
+# The first notebook, made in October 2026 for the ten columns the results had then.
+STARTER = "jeremyliddle/getting-started-with-the-ai-authority-index"
+REPAIRS = [  # what it says now, and what it should say
+    ("assert list(df.columns) == list(COLUMNS), \"The file's columns differ from the README's\"",
+     "assert set(COLUMNS) <= set(df.columns), \"The file is missing a column this notebook reads\""),
+    ("MONEYME is a Third Hemisphere client.", "MONEYME is a former Third Hemisphere client."),
+    ("The edition was published on 19 October 2026.", "The edition was published on 1 October 2026."),
+]
+
+
+def repaired(book):
+    """The notebook with each repair made once. A notebook that reads differently is left alone."""
+    for old, new in REPAIRS:
+        cells = [c for c in book["cells"] if old in "".join(c["source"])]
+        if len(cells) != 1: raise Stop(f"found in {len(cells)} cells, not one: {old[:60]}")
+        cells[0]["source"] = "".join(cells[0]["source"]).replace(old, new).splitlines(keepends=True)
+    for c in book["cells"]:
+        c["source"] = re.sub(r"(AI Authority Index|\bCRISP)(?![™\w-])", r"\1™", "".join(c["source"])).splitlines(keepends=True)
+        if c["cell_type"] == "code": compile("".join(c["source"]), "getting-started", "exec"); c["outputs"] = []; c["execution_count"] = None
+    return book
+
+
+def kaggle_starter(key, s):
+    if key != "personal-lending": raise Stop("the first notebook belongs to personal-lending")
+    token("KAGGLE_API_TOKEN")
+    with tempfile.TemporaryDirectory() as d:
+        kaggle_run("kernels", "pull", STARTER, "-p", d, "-m")
+        meta = json.loads((pathlib.Path(d) / "kernel-metadata.json").read_text("utf-8"))
+        if meta["id"] != STARTER or s["kaggle"] not in meta["dataset_sources"]: raise Stop("this is not the notebook that reads this section's files")
+        book = pathlib.Path(d) / meta["code_file"]
+        book.write_text(json.dumps(repaired(json.loads(book.read_text("utf-8"))), ensure_ascii=False, indent=1), "utf-8")
+        yield kaggle_run("kernels", "push", "-p", d).strip().splitlines()[-1]
+    yield from kaggle_finished(STARTER)
 
 
 # --- AWS -------------------------------------------------------------------
@@ -437,7 +478,7 @@ def main(argv):
     if len(argv) != 3 or argv[0] not in SITES or argv[1] not in ACTIONS: raise SystemExit(__doc__)
     site, action, chosen = argv
     if action == "publish-zenodo" and site != "zenodo": raise SystemExit("publish-zenodo is for zenodo only")
-    if action == "notebook" and site != "kaggle": raise SystemExit("notebook is for kaggle only")
+    if action in ("notebook", "getting-started") and site != "kaggle": raise SystemExit(f"{action} is for kaggle only")
     known = json.loads((ROOT / "tools/sites.json").read_text())
     keys = list(known) if chosen.strip() == "all" else [k.strip() for k in chosen.split(",") if k.strip()]
     unknown = [k for k in keys if k not in known]
@@ -458,7 +499,7 @@ def main(argv):
             files = section_files(key, s, want)
             same_as_live(s, files)
             print("  the files are the ones the live site serves")
-            for line in kaggle_notebook(key, s, files, want) if action == "notebook" else globals()[site](key, s, files, want, action): print(f"  {line}")
+            for line in kaggle_notebook(key, s, files, want) if action == "notebook" else kaggle_starter(key, s) if action == "getting-started" else globals()[site](key, s, files, want, action): print(f"  {line}")
         except Stop as e: failed.append(key); print(f"  STOPPED: {e}")
     print(f"\n{len(keys) - len(failed)} of {len(keys)} sections finished" + (f"; stopped: {', '.join(failed)}" if failed else ""))
     return 1 if failed else 0
