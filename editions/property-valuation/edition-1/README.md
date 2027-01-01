@@ -23,6 +23,7 @@ The published results of Third Hemisphere's AI Authority Index™ for property v
 - `reputation`: Reputation, out of 100.
 - `influence`: Influence, out of 100, printed only for a company scored on all five factors.
 - `source`: Source, out of 100, printed only for a company scored on all five factors.
+- `source_estimated`: Set only where the Source is estimated, because the company's own website was down when we read it: the note the edition page prints beside that Source, saying why and that a reading will replace it once the site is back. An estimated Source is the median Source of this Leaderboard's companies whose own sites we read for the same edition. Empty for every Source read from the company's own site.
 - `presence`: Presence, out of 100.
 - `named_in_answers`: How many of the edition's AI answers named the company.
 - `named_percent`: The same out of every answer the edition read.

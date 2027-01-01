@@ -1,81 +1,81 @@
-company,star_chart_cell,group,crisp_score,consensus,reputation,influence,source,presence,named_in_answers
-Endua,Rising Star,leaderboard,48,39,82,52,44,17,139
-Air Liquide Australia,Rising Star,leaderboard,47,40,84,23,84,16,129
-Australian Hydrogen Generation,Rising Star,leaderboard,47,48,80,17,88,17,145
-Coregas,Rising Star,leaderboard,45,43,84,26,50,24,198
-BOC (Linde),Rising Star,leaderboard,43,42,78,18,62,22,186
-Fortescue,Rising Star,leaderboard,37,29,56,33,54,16,129
-Optimal Group,Cult Favourite,leaderboard,53,27,82,63,87,4,34
-Hysata,Cult Favourite,leaderboard,49,45,82,35,83,12,100
-Energys,Cult Favourite,leaderboard,45,38,82,21,78,14,116
-HIFraser,Cult Favourite,leaderboard,44,38,85,32,58,9,71
-LAVO,Cult Favourite,leaderboard,43,35,78,24,83,6,51
-Atlas Copco Australia,Cult Favourite,leaderboard,42,46,79,27,66,5,43
-Aussie Fluid Power,Cult Favourite,leaderboard,39,29,81,22,56,7,56
-Elogen,Cult Favourite,leaderboard,39,39,68,15,84,7,62
-Hydrogen Fuels Australia,Cult Favourite,leaderboard,39,23,72,18,85,4,32
-Plug Power,Cult Favourite,leaderboard,39,25,67,31,70,6,47
-Hydrexia,Cult Favourite,leaderboard,38,30,74,6,90,5,42
-Pacific Energy,Cult Favourite,leaderboard,38,33,87,13,43,13,109
-Pure Hydrogen,Cult Favourite,leaderboard,38,28,75,10,75,12,98
-Hyundai,Cult Favourite,leaderboard,37,33,53,30,82,4,35
-H2H Energy,Cult Favourite,leaderboard,36,28,82,19,38,10,82
-Australian Gas Infrastructure Group (AGIG),Cult Favourite,leaderboard,35,24,70,16,68,4,30
-PAC (Pipeline Actuation Control),Cult Favourite,leaderboard,35,32,82,6,54,7,56
-Haskel,Cult Favourite,leaderboard,34,31,68,6,75,6,53
-Nel,Cult Favourite,leaderboard,34,24,70,17,56,4,32
-H2X Global,Cult Favourite,leaderboard,33,28,65,7,63,9,77
-Viva Energy,Cult Favourite,leaderboard,30,33,71,5,42,7,55
-Siemens Energy,Cult Favourite,leaderboard,27,28,68,11,26,4,31
-Toyota,On the line,leaderboard,32,31,50,34,45,6,46
-Hazer Group,,under_the_radar,,,,,,,28
-H2 Hauler,,under_the_radar,,,,,,,25
-Hexagon Purus,,under_the_radar,,,,,,,25
-H2G,,under_the_radar,,,,,,,23
-ITM Power,,under_the_radar,,,,,,,23
-Maximator Australia,,under_the_radar,,,,,,,23
-PDC Machines,,under_the_radar,,,,,,,22
-Powerbox,,under_the_radar,,,,,,,21
-HYDI,,under_the_radar,,,,,,,20
-SFC Energy,,under_the_radar,,,,,,,20
-Panasonic,,under_the_radar,,,,,,,19
-Neuman & Esser,,under_the_radar,,,,,,,18
-Australian Fluid Handling,,under_the_radar,,,,,,,16
-ErreDue,,under_the_radar,,,,,,,16
-thyssenkrupp nucera,,under_the_radar,,,,,,,16
-Jemena,,under_the_radar,,,,,,,15
-Burckhardt Compression,,under_the_radar,,,,,,,13
-Ballard Power Systems,,under_the_radar,,,,,,,12
-Chart Industries,,under_the_radar,,,,,,,12
-Emona Instruments,,under_the_radar,,,,,,,12
-EODev,,under_the_radar,,,,,,,12
-CS Energy,,under_the_radar,,,,,,,11
-Fabrum,,under_the_radar,,,,,,,11
-Nedstack,,under_the_radar,,,,,,,11
-Parker Hannifin,,under_the_radar,,,,,,,11
-Rux Energy,,under_the_radar,,,,,,,10
-Kawasaki Heavy Industries,,under_the_radar,,,,,,,9
-Sumitomo Corporation,,under_the_radar,,,,,,,9
-Carbon280,,under_the_radar,,,,,,,8
-Doosan Fuel Cell,,under_the_radar,,,,,,,8
-Electric Hydrogen,,under_the_radar,,,,,,,8
-Hadean Energy,,under_the_radar,,,,,,,8
-Ingersoll Rand,,under_the_radar,,,,,,,8
-Senza Hydrogen,,under_the_radar,,,,,,,8
-ABB,,under_the_radar,,,,,,,7
-Ampcontrol,,under_the_radar,,,,,,,7
-GreenRen Power,,under_the_radar,,,,,,,7
-HDrive,,under_the_radar,,,,,,,7
-Australian Gas Networks,,under_the_radar,,,,,,,6
-Enric,,under_the_radar,,,,,,,6
-FuelCell Energy,,under_the_radar,,,,,,,6
-Avid Group,,under_the_radar,,,,,,,5
-Baker Hughes,,under_the_radar,,,,,,,5
-GE Vernova,,under_the_radar,,,,,,,5
-Hydrogen Technologies,,under_the_radar,,,,,,,5
-Metaval,,under_the_radar,,,,,,,5
-Nippon Sanso Holdings,,under_the_radar,,,,,,,5
-OneH2,,under_the_radar,,,,,,,5
-SANY,,under_the_radar,,,,,,,5
-Skai Energies,,under_the_radar,,,,,,,5
-Sundyne,,under_the_radar,,,,,,,5
+company,star_chart_cell,group,crisp_score,consensus,reputation,influence,source,source_estimated,presence,named_in_answers,named_percent,company_page,market,edition,published,updated,credit,source_url,doi,licence
+Endua,Rising Star,leaderboard,48,39,82,52,44,,17,139,16.7,https://thirdhemisphere.agency/ai-authority-index/companies/endua-7defb419,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Air Liquide Australia,Rising Star,leaderboard,47,40,84,23,84,,16,129,15.5,https://thirdhemisphere.agency/ai-authority-index/companies/air-liquide-australia-da8c5a1b,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Australian Hydrogen Generation,Rising Star,leaderboard,47,48,80,17,88,,17,145,17.5,https://thirdhemisphere.agency/ai-authority-index/companies/australian-hydrogen-generation-874b97e1,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Coregas,Rising Star,leaderboard,45,43,84,26,50,,24,198,23.9,https://thirdhemisphere.agency/ai-authority-index/companies/coregas-75a361bd,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+BOC (Linde),Rising Star,leaderboard,43,42,78,18,62,,22,186,22.4,https://thirdhemisphere.agency/ai-authority-index/companies/boc-eca1e029,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Fortescue,Rising Star,leaderboard,37,29,56,33,54,,16,129,15.5,https://thirdhemisphere.agency/ai-authority-index/companies/fortescue-61078bda,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Optimal Group,Cult Favourite,leaderboard,53,27,82,63,87,,4,34,4.1,https://thirdhemisphere.agency/ai-authority-index/companies/optimal-group-401b5e04,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Hysata,Cult Favourite,leaderboard,49,45,82,35,83,,12,100,12.0,https://thirdhemisphere.agency/ai-authority-index/companies/hysata-bcd3ac31,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Energys,Cult Favourite,leaderboard,45,38,82,21,78,,14,116,14.0,https://thirdhemisphere.agency/ai-authority-index/companies/energys-f626dd56,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+HIFraser,Cult Favourite,leaderboard,44,38,85,32,58,,9,71,8.6,https://thirdhemisphere.agency/ai-authority-index/companies/hifraser-0f532fa3,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+LAVO,Cult Favourite,leaderboard,43,35,78,24,83,,6,51,6.1,https://thirdhemisphere.agency/ai-authority-index/companies/lavo-319a66f6,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Atlas Copco Australia,Cult Favourite,leaderboard,42,46,79,27,66,,5,43,5.2,https://thirdhemisphere.agency/ai-authority-index/companies/atlas-copco-australia-6c9f004e,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Aussie Fluid Power,Cult Favourite,leaderboard,39,29,81,22,56,,7,56,6.7,https://thirdhemisphere.agency/ai-authority-index/companies/aussie-fluid-power-ee79924a,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Elogen,Cult Favourite,leaderboard,39,39,68,15,84,,7,62,7.5,https://thirdhemisphere.agency/ai-authority-index/companies/elogen-8b1f3d45,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Hydrogen Fuels Australia,Cult Favourite,leaderboard,39,23,72,18,85,,4,32,3.9,https://thirdhemisphere.agency/ai-authority-index/companies/hydrogen-fuels-australia-5324efe2,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Plug Power,Cult Favourite,leaderboard,39,25,67,31,70,,6,47,5.7,https://thirdhemisphere.agency/ai-authority-index/companies/plug-power-24dfc536,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Hydrexia,Cult Favourite,leaderboard,38,30,74,6,90,,5,42,5.1,https://thirdhemisphere.agency/ai-authority-index/companies/hydrexia-eef4d849,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Pacific Energy,Cult Favourite,leaderboard,38,33,87,13,43,,13,109,13.1,https://thirdhemisphere.agency/ai-authority-index/companies/pacific-energy-b4bb3aa2,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Pure Hydrogen,Cult Favourite,leaderboard,38,28,75,10,75,,12,98,11.8,https://thirdhemisphere.agency/ai-authority-index/companies/pure-hydrogen-2960c3fb,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Hyundai,Cult Favourite,leaderboard,37,33,53,30,82,,4,35,4.2,,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+H2H Energy,Cult Favourite,leaderboard,36,28,82,19,38,,10,82,9.9,https://thirdhemisphere.agency/ai-authority-index/companies/h2h-energy-46eb264e,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Australian Gas Infrastructure Group (AGIG),Cult Favourite,leaderboard,35,24,70,16,68,,4,30,3.6,https://thirdhemisphere.agency/ai-authority-index/companies/agig-ec26ae7a,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+PAC (Pipeline Actuation Control),Cult Favourite,leaderboard,35,32,82,6,54,,7,56,6.7,https://thirdhemisphere.agency/ai-authority-index/companies/pac-95b61783,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Haskel,Cult Favourite,leaderboard,34,31,68,6,75,,6,53,6.4,https://thirdhemisphere.agency/ai-authority-index/companies/haskel-5a89496f,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Nel,Cult Favourite,leaderboard,34,24,70,17,56,,4,32,3.9,https://thirdhemisphere.agency/ai-authority-index/companies/nel-d9bb6997,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+H2X Global,Cult Favourite,leaderboard,33,28,65,7,63,,9,77,9.3,https://thirdhemisphere.agency/ai-authority-index/companies/h2x-global-0a1b4cfb,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Viva Energy,Cult Favourite,leaderboard,30,33,71,5,42,,7,55,6.6,https://thirdhemisphere.agency/ai-authority-index/companies/viva-energy-e1ca63e7,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Siemens Energy,Cult Favourite,leaderboard,27,28,68,11,26,,4,31,3.7,https://thirdhemisphere.agency/ai-authority-index/companies/siemens-energy-ee6f1366,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Toyota,On the line,leaderboard,32,31,50,34,45,,6,46,5.5,,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Hazer Group,,under_the_radar,,,,,,,,28,3.4,https://thirdhemisphere.agency/ai-authority-index/companies/hazer-group-4e52afe1,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+H2 Hauler,,under_the_radar,,,,,,,,25,3.0,https://thirdhemisphere.agency/ai-authority-index/companies/h2-hauler-dd15f76c,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Hexagon Purus,,under_the_radar,,,,,,,,25,3.0,https://thirdhemisphere.agency/ai-authority-index/companies/hexagon-purus-3ade11b3,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+H2G,,under_the_radar,,,,,,,,23,2.8,https://thirdhemisphere.agency/ai-authority-index/companies/h2g-efd1f6e7,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+ITM Power,,under_the_radar,,,,,,,,23,2.8,https://thirdhemisphere.agency/ai-authority-index/companies/itm-power-f56cc3a2,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Maximator Australia,,under_the_radar,,,,,,,,23,2.8,https://thirdhemisphere.agency/ai-authority-index/companies/maximator-australia-8181a9fb,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+PDC Machines,,under_the_radar,,,,,,,,22,2.7,https://thirdhemisphere.agency/ai-authority-index/companies/pdc-machines-4e2bb478,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Powerbox,,under_the_radar,,,,,,,,21,2.5,https://thirdhemisphere.agency/ai-authority-index/companies/powerbox-83272cff,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+HYDI,,under_the_radar,,,,,,,,20,2.4,https://thirdhemisphere.agency/ai-authority-index/companies/hydi-85fd1dbd,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+SFC Energy,,under_the_radar,,,,,,,,20,2.4,https://thirdhemisphere.agency/ai-authority-index/companies/sfc-energy-471fc0b9,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Panasonic,,under_the_radar,,,,,,,,19,2.3,https://thirdhemisphere.agency/ai-authority-index/companies/panasonic-27ac94b8,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Neuman & Esser,,under_the_radar,,,,,,,,18,2.2,https://thirdhemisphere.agency/ai-authority-index/companies/neuman-and-esser-edc87e72,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Australian Fluid Handling,,under_the_radar,,,,,,,,16,1.9,https://thirdhemisphere.agency/ai-authority-index/companies/australian-fluid-handling-ad605405,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+ErreDue,,under_the_radar,,,,,,,,16,1.9,https://thirdhemisphere.agency/ai-authority-index/companies/erredue-d8e0ffda,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+thyssenkrupp nucera,,under_the_radar,,,,,,,,16,1.9,https://thirdhemisphere.agency/ai-authority-index/companies/thyssenkrupp-nucera-61f301ba,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Jemena,,under_the_radar,,,,,,,,15,1.8,https://thirdhemisphere.agency/ai-authority-index/companies/jemena-ee1c218a,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Burckhardt Compression,,under_the_radar,,,,,,,,13,1.6,https://thirdhemisphere.agency/ai-authority-index/companies/burckhardt-compression-fbca7c87,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Ballard Power Systems,,under_the_radar,,,,,,,,12,1.4,https://thirdhemisphere.agency/ai-authority-index/companies/ballard-power-systems-1597e32a,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Chart Industries,,under_the_radar,,,,,,,,12,1.4,https://thirdhemisphere.agency/ai-authority-index/companies/chart-industries-a4886b98,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Emona Instruments,,under_the_radar,,,,,,,,12,1.4,https://thirdhemisphere.agency/ai-authority-index/companies/emona-instruments-a85f3edc,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+EODev,,under_the_radar,,,,,,,,12,1.4,https://thirdhemisphere.agency/ai-authority-index/companies/eodev-6269888c,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+CS Energy,,under_the_radar,,,,,,,,11,1.3,https://thirdhemisphere.agency/ai-authority-index/companies/cs-energy-65f4879b,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Fabrum,,under_the_radar,,,,,,,,11,1.3,https://thirdhemisphere.agency/ai-authority-index/companies/fabrum-dafa70e7,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Nedstack,,under_the_radar,,,,,,,,11,1.3,https://thirdhemisphere.agency/ai-authority-index/companies/nedstack-a69ad3ea,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Parker Hannifin,,under_the_radar,,,,,,,,11,1.3,https://thirdhemisphere.agency/ai-authority-index/companies/parker-358c3431,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Rux Energy,,under_the_radar,,,,,,,,10,1.2,https://thirdhemisphere.agency/ai-authority-index/companies/rux-energy-d8a79123,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Kawasaki Heavy Industries,,under_the_radar,,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/kawasaki-eb719385,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Sumitomo Corporation,,under_the_radar,,,,,,,,9,1.1,https://thirdhemisphere.agency/ai-authority-index/companies/sumitomo-corporation-66bb11be,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Doosan Fuel Cell,,under_the_radar,,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/doosan-fuel-cell-7a7851d3,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Electric Hydrogen,,under_the_radar,,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/electric-hydrogen-b4fd1ef2,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Hadean Energy,,under_the_radar,,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/hadean-energy-80f50e28,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Ingersoll Rand,,under_the_radar,,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/ingersoll-rand-402ef27d,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Senza Hydrogen,,under_the_radar,,,,,,,,8,1.0,https://thirdhemisphere.agency/ai-authority-index/companies/senza-hydrogen-8e152228,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+ABB,,under_the_radar,,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/abb-67e05560,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Ampcontrol,,under_the_radar,,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/ampcontrol-585e1889,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+GreenRen Power,,under_the_radar,,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/greenren-power-ea851a01,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+HDrive,,under_the_radar,,,,,,,,7,0.8,https://thirdhemisphere.agency/ai-authority-index/companies/hdrive-135eeb6b,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Australian Gas Networks,,under_the_radar,,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/australian-gas-networks-69794bb4,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Carbon280,,under_the_radar,,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/carbon280-6dedf127,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Enric,,under_the_radar,,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/enric-2aa7b83e,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+FuelCell Energy,,under_the_radar,,,,,,,,6,0.7,https://thirdhemisphere.agency/ai-authority-index/companies/fuelcell-energy-0810fc40,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Avid Group,,under_the_radar,,,,,,,,5,0.6,,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Baker Hughes,,under_the_radar,,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/baker-hughes-b6855eec,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+GE Vernova,,under_the_radar,,,,,,,,5,0.6,,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Hydrogen Technologies,,under_the_radar,,,,,,,,5,0.6,,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Metaval,,under_the_radar,,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/metaval-f6da679d,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Nippon Sanso Holdings,,under_the_radar,,,,,,,,5,0.6,,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+OneH2,,under_the_radar,,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/oneh2-69aaa477,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+SANY,,under_the_radar,,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/sany-956857ab,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Skai Energies,,under_the_radar,,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/skai-energies-dc61866a,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
+Sundyne,,under_the_radar,,,,,,,,5,0.6,https://thirdhemisphere.agency/ai-authority-index/companies/sundyne-7258e0ec,Hydrogen,Edition 1,2026-11-10,2027-01-01,"Third Hemisphere, AI Authority Index™, Hydrogen, Edition 1",https://thirdhemisphere.agency/ai-authority-index/hydrogen,https://doi.org/10.5281/zenodo.24146534,CC BY 4.0
