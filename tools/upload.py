@@ -175,7 +175,9 @@ def kaggle(key, s, files, want, action):
     if action == "check": return
     with tempfile.TemporaryDirectory() as d:
         for n, b in data.items(): (pathlib.Path(d) / n).write_bytes(b)
-        (pathlib.Path(d) / "dataset-metadata.json").write_text(json.dumps(meta, ensure_ascii=False), "utf-8")
+        # A new version adds its tags to the page's own, and six is Kaggle's limit. The change of words below replaces them instead.
+        send = meta if s.get("new") else {k: v for k, v in meta.items() if k != "keywords"}
+        (pathlib.Path(d) / "dataset-metadata.json").write_text(json.dumps(send, ensure_ascii=False), "utf-8")
         if s.get("new"): kaggle_run("datasets", "create", "-p", d, "--public")
         elif todo: kaggle_run("datasets", "version", "-p", d, "-m", s["note"])
     for n in range(12):
