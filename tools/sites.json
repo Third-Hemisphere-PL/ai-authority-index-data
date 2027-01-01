@@ -26,7 +26,7 @@
   "dataverse": "doi:10.7910/DVN/FNDIXS",
   "kaggle": "jeremyliddle/ai-authority-index-business-banking-edition-1",
   "huggingface": "jjliddle/ai-authority-index-business-banking-edition-1",
-  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote."
  },
  "construction-software": {
   "slug": "construction-software",
@@ -56,7 +56,7 @@
   "dataverse": "doi:10.7910/DVN/WMCUSN",
   "kaggle": "jeremyliddle/ai-authority-index-cyber-security-services-ed1",
   "huggingface": "jjliddle/ai-authority-index-cyber-security-services-edition-1",
-  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote."
  },
  "cyber-security-software": {
   "slug": "cyber-security-software",
@@ -76,7 +76,7 @@
   "dataverse": "doi:10.7910/DVN/R5YHUT",
   "kaggle": "jeremyliddle/ai-authority-index-digital-health-edition-1",
   "huggingface": "jjliddle/ai-authority-index-digital-health-edition-1",
-  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote."
  },
  "higher-education": {
   "slug": "higher-education",
@@ -85,7 +85,7 @@
   "kaggle": "jeremyliddle/ai-authority-index-higher-education-edition-1",
   "huggingface": "jjliddle/ai-authority-index-higher-education-edition-1",
   "new": true,
-  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+  "note": "First listing of the edition as published on 31 December 2026."
  },
  "home-loans": {
   "slug": "home-loans",
@@ -183,6 +183,6 @@
   "dataverse": "doi:10.7910/DVN/VT2VDG",
   "kaggle": "jeremyliddle/ai-authority-index-supermarkets-edition-1",
   "huggingface": "jjliddle/ai-authority-index-supermarkets-edition-1",
-  "note": "Republished 31 December 2026: credit in every row, and four topic files"
+  "note": "Updated to the edition as published on 31 December 2026. Adds the credit, link, date, and licence to every row, and four topic files: what the AI answers did on each topic, by engine, by website cited, and as sentences ready to quote."
  }
 }
