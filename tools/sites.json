@@ -5,7 +5,6 @@
   "folder": "editions/aged-care-and-home-care/edition-1",
   "kaggle": "jeremyliddle/ai-authority-index-aged-care-and-home-care-ed1",
   "huggingface": "jjliddle/ai-authority-index-aged-care-and-home-care-edition-1",
-  "new": true,
   "note": "First listing of the edition as published on 1 January 2027.",
   "notebook": "Which home care providers do AI engines name"
  },
