@@ -1,0 +1,88 @@
+file,column,type,what_it_means
+results.csv,company,string,"The company's name, as the edition page prints it."
+results.csv,star_chart_cell,string,The Star Chart cell the edition places the company in; empty for a company Under the Radar the Star Chart does not place.
+results.csv,group,string,"""leaderboard"" for a company on the Leaderboard: named in enough answers to be scored on all five factors, with a CRISP™ score. ""under_the_radar"" for a company the engines named too rarely to score, listed with the answers that named it and no CRISP™ score."
+results.csv,crisp_score,number,"The CRISP™ score out of 100, printed only for a company scored on all five factors; empty otherwise."
+results.csv,consensus,number,"Consensus, out of 100, where the edition prints it."
+results.csv,reputation,number,"Reputation, out of 100."
+results.csv,influence,number,"Influence, out of 100, printed only for a company scored on all five factors."
+results.csv,source,number,"Source, out of 100, printed only for a company scored on all five factors."
+results.csv,presence,number,"Presence, out of 100."
+results.csv,named_in_answers,integer,How many of the edition's AI answers named the company.
+results.csv,named_percent,number,The same out of every answer the edition read.
+results.csv,company_page,string,The company's own page on the AI Authority Index™; empty where it has none.
+results.csv,market,string,The market the edition measured.
+results.csv,edition,string,The edition.
+results.csv,published,date,"The day the edition was published, in Sydney."
+results.csv,updated,date,"The day it was last updated, in Sydney; empty when it has not been."
+results.csv,credit,string,The credit to print beside any figure you use.
+results.csv,source_url,string,The page to link the credit to.
+results.csv,doi,string,"The dataset's DOI link, for an academic citation; empty until the edition has one."
+results.csv,licence,string,The licence the data is under.
+topics.csv,topic_group,string,"The kind of topic: a product, what buyers look for, who is buying, what buyers worry about, or a buying step."
+topics.csv,topic,string,The topic the questions were about.
+topics.csv,question_side,string,"""what to choose"", or ""what to avoid"" on a topic buyers worry about."
+topics.csv,answers,integer,"How many answers were read on the topic. Read every percentage beside it: on ten answers, one answer is 10 percent."
+topics.csv,answers_naming_a_company,integer,How many of them named at least one company the edition lists.
+topics.csv,answers_naming_a_company_percent,number,The same out of every answer on the topic.
+topics.csv,answers_recommending_a_company,integer,"How many recommended at least one. Empty on what buyers worry about, where being named is no recommendation."
+topics.csv,companies_named,integer,How many different companies they named.
+topics.csv,companies_named_per_answer,number,"Companies named in an answer, on average, counting answers that named none."
+topics.csv,most_named_company,string,"The company named in the most answers on the topic, or every company level on that count. Empty on what buyers worry about, where no company is named, and on an edition last updated before 31 December 2026."
+topics.csv,most_named_company_answers,integer,How many answers named it.
+topics.csv,most_named_company_percent,number,The same out of every answer on the topic.
+topics.csv,market,string,The market the edition measured.
+topics.csv,edition,string,The edition.
+topics.csv,published,date,"The day the edition was published, in Sydney."
+topics.csv,updated,date,"The day it was last updated, in Sydney; empty when it has not been."
+topics.csv,credit,string,The credit to print beside any figure you use.
+topics.csv,source_url,string,The page to link the credit to.
+topics.csv,doi,string,"The dataset's DOI link, for an academic citation; empty until the edition has one."
+topics.csv,licence,string,The licence the data is under.
+topics-by-engine.csv,topic_group,string,"The kind of topic: a product, what buyers look for, who is buying, what buyers worry about, or a buying step."
+topics-by-engine.csv,topic,string,The topic the questions were about.
+topics-by-engine.csv,question_side,string,"""what to choose"", or ""what to avoid"" on a topic buyers worry about."
+topics-by-engine.csv,engine,string,"In topics-by-engine.csv, the AI engine."
+topics-by-engine.csv,answers,integer,"How many answers were read on the topic. Read every percentage beside it: on ten answers, one answer is 10 percent."
+topics-by-engine.csv,answers_naming_a_company,integer,How many of them named at least one company the edition lists.
+topics-by-engine.csv,answers_naming_a_company_percent,number,The same out of every answer on the topic.
+topics-by-engine.csv,answers_recommending_a_company,integer,"How many recommended at least one. Empty on what buyers worry about, where being named is no recommendation."
+topics-by-engine.csv,companies_named,integer,How many different companies they named.
+topics-by-engine.csv,companies_named_per_answer,number,"Companies named in an answer, on average, counting answers that named none."
+topics-by-engine.csv,market,string,The market the edition measured.
+topics-by-engine.csv,edition,string,The edition.
+topics-by-engine.csv,published,date,"The day the edition was published, in Sydney."
+topics-by-engine.csv,updated,date,"The day it was last updated, in Sydney; empty when it has not been."
+topics-by-engine.csv,credit,string,The credit to print beside any figure you use.
+topics-by-engine.csv,source_url,string,The page to link the credit to.
+topics-by-engine.csv,doi,string,"The dataset's DOI link, for an academic citation; empty until the edition has one."
+topics-by-engine.csv,licence,string,The licence the data is under.
+topics-by-source.csv,topic_group,string,"The kind of topic: a product, what buyers look for, who is buying, what buyers worry about, or a buying step."
+topics-by-source.csv,topic,string,The topic the questions were about.
+topics-by-source.csv,question_side,string,"""what to choose"", or ""what to avoid"" on a topic buyers worry about."
+topics-by-source.csv,website,string,"In topics-by-source.csv, a comparison site, media outlet, or public body the answers cited. Any other website is left out."
+topics-by-source.csv,website_kind,string,"In topics-by-source.csv, whether the website is a public body's, or a comparison, review, or media site."
+topics-by-source.csv,cited_in_answers,integer,"In topics-by-source.csv, how many answers on the topic cited the website."
+topics-by-source.csv,answers,integer,"How many answers were read on the topic. Read every percentage beside it: on ten answers, one answer is 10 percent."
+topics-by-source.csv,cited_percent,number,The same out of every answer on the topic.
+topics-by-source.csv,market,string,The market the edition measured.
+topics-by-source.csv,edition,string,The edition.
+topics-by-source.csv,published,date,"The day the edition was published, in Sydney."
+topics-by-source.csv,updated,date,"The day it was last updated, in Sydney; empty when it has not been."
+topics-by-source.csv,credit,string,The credit to print beside any figure you use.
+topics-by-source.csv,source_url,string,The page to link the credit to.
+topics-by-source.csv,doi,string,"The dataset's DOI link, for an academic citation; empty until the edition has one."
+topics-by-source.csv,licence,string,The licence the data is under.
+quotable-findings.csv,topic_group,string,"The kind of topic: a product, what buyers look for, who is buying, what buyers worry about, or a buying step."
+quotable-findings.csv,topic,string,The topic the questions were about.
+quotable-findings.csv,question_side,string,"""what to choose"", or ""what to avoid"" on a topic buyers worry about."
+quotable-findings.csv,finding,string,"In quotable-findings.csv, one sentence on the topic, ready to quote with its credit."
+quotable-findings.csv,quote_with_credit,string,"The sentence with its credit and link, ready to paste."
+quotable-findings.csv,market,string,The market the edition measured.
+quotable-findings.csv,edition,string,The edition.
+quotable-findings.csv,published,date,"The day the edition was published, in Sydney."
+quotable-findings.csv,updated,date,"The day it was last updated, in Sydney; empty when it has not been."
+quotable-findings.csv,credit,string,The credit to print beside any figure you use.
+quotable-findings.csv,source_url,string,The page to link the credit to.
+quotable-findings.csv,doi,string,"The dataset's DOI link, for an academic citation; empty until the edition has one."
+quotable-findings.csv,licence,string,The licence the data is under.

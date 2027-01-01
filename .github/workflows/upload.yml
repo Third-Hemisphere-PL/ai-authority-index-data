@@ -11,13 +11,13 @@ on:
         description: "Which site"
         type: choice
         required: true
-        options: [kaggle, huggingface, dataverse, zenodo]
+        options: [kaggle, huggingface, dataverse, zenodo, aws]
       action:
-        description: "key and check change nothing. upload sends the files. publish-zenodo is permanent."
+        description: "key and check change nothing. upload sends the files. notebook is for Kaggle. publish-zenodo is permanent."
         type: choice
         required: true
         default: key
-        options: [key, check, upload, publish-zenodo]
+        options: [key, check, upload, notebook, publish-zenodo]
       sections:
         description: "Sections, separated by commas, or all"
         type: string
@@ -39,7 +39,7 @@ jobs:
   kaggle:
     if: inputs.site == 'kaggle' && inputs.action != 'publish-zenodo' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
         with:
@@ -88,3 +88,26 @@ jobs:
       - env:
           ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
         run: python3 tools/upload.py zenodo "$ACTION" "$SECTIONS"
+
+  aws:
+    # No AWS key is kept anywhere. GitHub vouches for this job on main, and AWS lends it a role that can only add data files.
+    if: inputs.site == 'aws' && (inputs.action == 'key' || inputs.action == 'check' || inputs.action == 'upload') && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - env:
+          AWS_ROLE_ARN: ${{ vars.AWS_ROLE_ARN }}
+          AWS_REGION: us-east-1
+          AWS_ROLE_SESSION_NAME: ai-authority-index-data
+        run: |
+          if [ -n "$AWS_ROLE_ARN" ]; then
+            export AWS_WEB_IDENTITY_TOKEN_FILE="$RUNNER_TEMP/aws-token"
+            curl -sSf -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=sts.amazonaws.com" | jq -r .value > "$AWS_WEB_IDENTITY_TOKEN_FILE"
+          fi
+          python3 tools/upload.py aws "$ACTION" "$SECTIONS"

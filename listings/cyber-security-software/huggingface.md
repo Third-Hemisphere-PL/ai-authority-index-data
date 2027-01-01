@@ -102,6 +102,38 @@ Every row of every file carries its market, edition, dates, credit, link, and li
 
 These are results only. The data describes what AI engines said in the edition's answers; it does not explain why, and a low reading passes no judgement on a company.
 
+## Load it
+
+Each table is its own configuration. Load the company scores, then any topic table by name:
+
+```python
+from datasets import load_dataset
+
+repo = "jjliddle/ai-authority-index-cyber-security-software-edition-1"
+companies = load_dataset(repo, split="train")
+topics = load_dataset(repo, "topics", split="train")
+engines = load_dataset(repo, "topics-by-engine", split="train")
+websites = load_dataset(repo, "topics-by-source", split="train")
+findings = load_dataset(repo, "quotable-findings", split="train")
+
+# The companies with a CRISP™ score, highest first
+scored = companies.filter(lambda row: row["crisp_score"] is not None).sort("crisp_score", reverse=True)
+print(scored.select_columns(["company", "star_chart_cell", "crisp_score", "reputation", "named_percent"]).to_pandas())
+
+# The credit to print beside anything you use
+print(companies[0]["credit"], companies[0]["source_url"])
+```
+
+With pandas alone:
+
+```python
+import pandas as pd
+
+companies = pd.read_csv("hf://datasets/jjliddle/ai-authority-index-cyber-security-software-edition-1/results.csv")
+```
+
+To let an AI agent read the live Index instead, point it at the MCP server: https://thirdhemisphere.agency/mcp
+
 ## Always current: the live data
 
 This file is a snapshot. The current results, every market's Standing Reports, and each company's CRISP™ score and history are live at https://thirdhemisphere.agency/ai-authority-index/data, updated as each edition publishes and each market is measured again:

@@ -73,6 +73,19 @@ Every row of every file carries its market, edition, dates, credit, link, and li
 
 These are results only. The data describes what AI engines said in the edition's answers; it does not explain why, and a low reading passes no judgement on a company.
 
+## Method and limits
+
+- **What was asked.** Each edition puts one Australian market's own buyer questions to ChatGPT, Claude, Copilot, Gemini, and Perplexity. No question names a company, so every company in the data was brought up by an engine.
+- **What was counted.** A company is counted once for each answer that names it. `named_percent` is that count over every answer the edition read.
+- **Who is scored.** Only a company named in 30 or more answers carries a CRISP™ score. An empty score means too few answers to score, and never zero.
+- **Small counts.** Some topics have few answers. Report `answers` beside any percentage, and avoid comparing topics on a handful of answers.
+- **Overlap.** One answer can count on more than one topic, so topic counts must not be added together.
+- **Time.** AI answers change over time, and from one asking to the next. An edition describes the answers it read, up to the date in `published` or `updated`, and does not predict later ones.
+- **Scope.** The data describes what AI engines said about companies. It does not measure the companies' own quality, size, or conduct, and it does not explain why an engine answered as it did.
+- **Who made it.** Third Hemisphere, a public relations and marketing agency, designs, collects, and publishes the Index. Its clients are measured on the same instrument as every other company.
+
+The column definitions are in `codebook.csv`. The full method: https://thirdhemisphere.agency/crisp-methodology
+
 ## Always current: the live data
 
 This file is a snapshot. The current results, every market's Standing Reports, and each company's CRISP™ score and history are live at https://thirdhemisphere.agency/ai-authority-index/data, updated as each edition publishes and each market is measured again:
