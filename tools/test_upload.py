@@ -193,8 +193,9 @@ class T(unittest.TestCase):
         words, code = ["".join(c["source"]) for c in u.repaired(book())["cells"]]
         self.assertIn("former Third Hemisphere client", words); self.assertIn("on 1 October 2026", words); self.assertEqual(words.count("AI Authority Index™"), 2); self.assertIn("A CRISP™ score, a CRISP™ score, crisp_score", words); self.assertNotIn("™™", words)
         self.assertIn("set(COLUMNS) <= set(df.columns)", code); self.assertTrue(code.endswith("\ny = 2"))
-        twice = book(); twice["cells"].append(twice["cells"][0])
-        for other in ({"cells": []}, twice):
+        twice = book(); twice["cells"].append(say("markdown", "Cite this. MONEYME is a Third Hemisphere client."))
+        self.assertNotIn("is a Third Hemisphere client", json.dumps(u.repaired(twice)))
+        for other in ({"cells": []}, {"cells": book()["cells"][:1]}):
             with self.assertRaises(u.Stop): u.repaired(other)
         with self.assertRaises(SystemExit): u.main(["zenodo", "getting-started", "personal-lending"])
 
