@@ -496,10 +496,13 @@ def main(argv):
         print(f"\n{key}")
         if s.get("hold"): print(f"  HELD: {s['hold']}"); continue
         try:
+            if action == "getting-started":  # it sends no data, and reads the copy Kaggle already holds
+                for line in kaggle_starter(key, s): print(f"  {line}")
+                continue
             files = section_files(key, s, want)
             same_as_live(s, files)
             print("  the files are the ones the live site serves")
-            for line in kaggle_notebook(key, s, files, want) if action == "notebook" else kaggle_starter(key, s) if action == "getting-started" else globals()[site](key, s, files, want, action): print(f"  {line}")
+            for line in kaggle_notebook(key, s, files, want) if action == "notebook" else globals()[site](key, s, files, want, action): print(f"  {line}")
         except Stop as e: failed.append(key); print(f"  STOPPED: {e}")
     print(f"\n{len(keys) - len(failed)} of {len(keys)} sections finished" + (f"; stopped: {', '.join(failed)}" if failed else ""))
     return 1 if failed else 0
