@@ -162,16 +162,20 @@ def kaggle(key, s, files, want, action):
         (pathlib.Path(d) / "dataset-metadata.json").write_text(json.dumps(meta, ensure_ascii=False), "utf-8")
         if s.get("new"): kaggle_run("datasets", "create", "-p", d, "--public")
         elif todo: kaggle_run("datasets", "version", "-p", d, "-m", s["note"])
-        if words:
-            (pathlib.Path(d) / "dataset-metadata.json").write_text(json.dumps(kaggle_words(meta, about), ensure_ascii=False), "utf-8")
-            kaggle_run("datasets", "metadata", s["kaggle"], "--update", "-p", d)
     for n in range(12):
         time.sleep(15)
         try: now = kaggle_remote(s["kaggle"])
         except Stop: continue
-        if all(now.get(k) == v for k, v in data.items()):
-            yield "every file read back from Kaggle, byte for byte"; return
-    raise Stop("Kaggle does not yet serve the files that were sent; run check again later")
+        if all(now.get(k) == v for k, v in data.items()): break
+    else: raise Stop("Kaggle does not yet serve the files that were sent; run check again later")
+    yield "every file read back from Kaggle, byte for byte"
+    # Kaggle takes a while to unpack a new version, and refuses words about a file it has not unpacked.
+    if words:
+        with tempfile.TemporaryDirectory() as d:
+            (pathlib.Path(d) / "dataset-metadata.json").write_text(json.dumps(kaggle_words(meta, about), ensure_ascii=False), "utf-8")
+            kaggle_run("datasets", "metadata", s["kaggle"], "--update", "-p", d)
+        now = kaggle_about(s["kaggle"]); left = [f for f in words if now.get(f) != meta[f]]
+        yield f"the page's words are changed: {words}" if not left else f"the page still shows its old words: {left}"
 
 
 # --- Hugging Face ----------------------------------------------------------

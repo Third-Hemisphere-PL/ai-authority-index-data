@@ -153,6 +153,13 @@ class T(unittest.TestCase):
                 list(u.kaggle("x", {**S, "kaggle": "me/x", "note": "n"}, files, {}, "check")); self.assertEqual(ran, [])
                 list(u.kaggle("x", {**S, "kaggle": "me/x", "note": "n"}, files, {}, "upload"))
             self.assertEqual(len([a for a in ran if "--update" in a]), updates)
+        # New files are read back before the page's words change: Kaggle refuses words about a file it has not unpacked.
+        order, held = [], [{}, {}, files]
+        with mock.patch.object(u, "kaggle_run", lambda *a: order.append("words" if "--update" in a else "files") or ""), mock.patch.object(u, "token", lambda n: "SECRET"), \
+             mock.patch.object(u, "listing", lambda *a: json.dumps(meta).encode()), mock.patch.object(u, "kaggle_remote", lambda r: order.append("read") or dict(held.pop(0))), \
+             mock.patch.object(u, "kaggle_about", lambda r: {"title": "Old", "subtitle": "Same", "licenses": [{"name": long}]}), mock.patch.object(u.time, "sleep", lambda n: None):
+            list(u.kaggle("x", {**S, "kaggle": "me/x", "note": "n"}, files, {}, "upload"))
+        self.assertEqual(order, ["read", "files", "read", "read", "words"])
 
     def test_all_is_refused_for_the_permanent_step(self):
         with self.assertRaises(SystemExit): u.main(["zenodo", "publish-zenodo", "all"])
